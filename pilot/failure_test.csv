@@ -1,0 +1,7 @@
+experiment,instance,seed,n,t,priority,relationship,k_cpu,k_ram,C,R,algorithm,status,error_message,value,optimal,runtime_s,peak_mem_kb,nodes,passes,states,table_cells,needed_cells,lp_bound,reference,ref_source,ratio_to_ref
+E3,weak-independent-t0.50-n30-k10x10-s3000,3000,30,0.5,weak,independent,10,10,90,85,dp,ok,,930,True,0.042231,,122724,,63900,242606,,939.6087,930,optimum,1.0
+E3,weak-independent-t0.50-n30-k10x10-s3000,3000,30,0.5,weak,independent,10,10,90,85,brute_force,skipped,brute force refuses n = 30 > max_n = 25,,,8e-06,,,,,,,939.6087,930,optimum,
+E3,weak-independent-t0.50-n30-k100x100-s3000,3000,30,0.5,weak,independent,100,100,886,841,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.034824,,,,,,22405620,1040.0893,1040.0893428876352,lp_bound,
+E3,weak-independent-t0.50-n30-k100x100-s3000,3000,30,0.5,weak,independent,100,100,886,841,brute_force,skipped,brute force refuses n = 30 > max_n = 25,,,7e-06,,,,,,,1040.0893,1040.0893428876352,lp_bound,
+E3,weak-independent-t0.50-n30-k1000x1000-s3000,3000,30,0.5,weak,independent,1000,1000,7453,8217,dp,out_of_memory,DP Exceeded 1000000 stored states,,,0.726371,,,,,,1837709160,843.9271,843.927053312691,lp_bound,
+E3,weak-independent-t0.50-n30-k1000x1000-s3000,3000,30,0.5,weak,independent,1000,1000,7453,8217,brute_force,skipped,brute force refuses n = 30 > max_n = 25,,,8e-06,,,,,,,843.9271,843.927053312691,lp_bound,

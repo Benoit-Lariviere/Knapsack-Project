@@ -33,8 +33,9 @@ from .bounds import lp_bound
 from .instance import InputTooLarge
 
 COLUMNS = ["experiment", "instance", "seed", "n", "t", "priority", "relationship",
-           "k_cpu", "k_ram", "C", "R", "algorithm", "status", "value", "optimal",
-           "runtime_s", "peak_mem_kb", "nodes", "passes", "needed_cells",
+           "k_cpu", "k_ram", "C", "R", "algorithm", "status", "error_message", "value", "optimal",
+           "runtime_s", "peak_mem_kb", "nodes", "passes",
+           "states", "table_cells", "needed_cells",
            "lp_bound", "reference", "ref_source", "ratio_to_ref"]
 
 EXACT_NAMES = set(solvers.EXACT)
@@ -47,19 +48,23 @@ def measure(solve, inst, time_limit, memory=False):
     if memory:
         tracemalloc.start()
     t0 = time.perf_counter()
+    error_message = None
     try:
         res = solve(inst, time_limit=time_limit)
         err = None
-    except MemoryError:
+    except MemoryError as e:
         res, err = None, "out_of_memory"
-    except InputTooLarge:  # only a deliberate refusal; any other error is a bug and stops the run
+        error_message = str(e) or "MemoryError"
+    except InputTooLarge as e:  # only a deliberate refusal; any other error is a bug and stops the run
         res, err = None, "skipped"
-    elapsed = time.perf_counter() - t0
-    peak = None
-    if memory:
-        peak = tracemalloc.get_traced_memory()[1] / 1024
-        tracemalloc.stop()
-    return res, err, elapsed, peak
+        error_message = str(e) 
+    finally:    
+      elapsed = time.perf_counter() - t0
+      peak = None
+      if memory:
+          peak = tracemalloc.get_traced_memory()[1] / 1024
+          tracemalloc.stop()
+    return res, err, elapsed, peak, error_message
 
 
 def parse_name(name):
@@ -78,20 +83,25 @@ def run_instance(exp, inst, algos, time_limit, memory):
     rows = []
     meta = parse_name(inst.name)
     for name in algos:
-        res, err, elapsed, peak = measure(solvers.ALL[name], inst, time_limit, memory)
+        res, err, elapsed, peak, error_message = measure(solvers.ALL[name], inst, time_limit, memory)
         row = {"experiment": exp, "instance": inst.name, "seed": inst.seed, "n": inst.n,
                "C": inst.C, "R": inst.R, "algorithm": name, **meta,
                "runtime_s": round(elapsed, 6),
                "peak_mem_kb": None if peak is None else round(peak, 1)}
         if res is None:
             row["status"] = err
+            row["error_message"] = error_message
             if err == "out_of_memory":
                 row["needed_cells"] = inst.n * (inst.C + 1) * (inst.R + 1)
         else:
             timed_out = (name in EXACT_NAMES and not res.optimal) or res.info.get("timed_out")
-            row.update(status="timeout" if timed_out else "ok", value=res.value,
-                       optimal=res.optimal, nodes=res.info.get("nodes"),
-                       passes=res.info.get("passes"))
+            row.update(status="timeout" if timed_out else "ok",
+                       value=res.value,
+                       optimal=res.optimal,
+                       nodes=res.info.get("nodes"),
+                       passes=res.info.get("passes"),
+                       states=res.info.get("states"),
+                       table_cells=res.info.get("table_cells"))
         rows.append(row)
 
     # F4: reference value for this instance
