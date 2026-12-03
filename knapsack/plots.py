@@ -61,15 +61,33 @@ plt.rcParams.update({
 # ---------------------------------------------------------------- data
 def load(paths):
     rows = []
+
     for p in paths:
         with open(p, newline="") as f:
             rows += list(csv.DictReader(f))
+
     for r in rows:
         for k in ("n", "k_cpu", "C", "R"):
             r[k] = int(r[k])
+
         r["t"] = float(r["t"])
-        for k in ("value", "runtime_s", "nodes", "ratio_to_ref", "peak_mem_kb", "needed_cells"):
-            r[k] = float(r[k]) if r.get(k) not in (None, "") else None
+
+        for k in (
+            "value",
+            "runtime_s",
+            "nodes",
+            "ratio_to_ref",
+            "peak_mem_kb",
+            "needed_cells",
+            "states",
+            "table_cells"
+        ):
+            r[k] = (
+                float(r[k])
+                if r.get(k) not in (None, "")
+                else None
+            )
+
     return rows
 
 
@@ -207,43 +225,83 @@ def human(x):
 
 
 def fig_e3_dp(rows, out):
-    e3 = [r for r in rows if r["experiment"] == "E3"]
+    e3 = [
+        r for r in rows
+        if r["experiment"] == "E3"
+    ]
+
     if not e3:
         return None
+
     cells = defaultdict(list)
     seen = set()
+
+    # Calculate theoretical non-base states.
     for r in e3:
         if r["instance"] not in seen:
             seen.add(r["instance"])
-            cells[r["k_cpu"]].append(r["n"] * (r["C"] + 1) * (r["R"] + 1))
-    ks = sorted(cells)
-    dp = group(rows, "E3", "runtime_s")
-    has_dp = "dp" in dp
-    fig, axes = plt.subplots(1, 2 if has_dp else 1, figsize=(10 if has_dp else 7, 4.2), squeeze=False)
-    ax = axes[0][0]
-    ys = [st.median(cells[k]) for k in ks]
-    ax.plot(ks, ys, color=STYLE["dp"][1], lw=2, marker="s", ms=7, mec="white", mew=1.2, zorder=3)
-    for k, y in zip(ks, ys):
-        ax.annotate(human(y) + " cells", (k, y), xytext=(0, 9), textcoords="offset points", ha="center", fontsize=9, color=TEXT)
-    ax.axhline(2e8, color=REF, ls="--", lw=1.5)
-    ax.annotate("DP refuses tables over 2 × 10⁸ cells", (ks[0], 2e8), xytext=(0, 6), textcoords="offset points",
-                fontsize=9, color=TEXT2)
-    ax.set_xscale("log"); ax.set_yscale("log")
-    ax.set_xticks(ks, [str(k) for k in ks]); ax.minorticks_off()
-    title = "Same n, bigger numbers: the DP table explodes"
-    sub = "E3: n = 30 jobs; table cells n·(C+1)·(R+1) as the demand range K grows"
-    if has_dp:
-        ax2 = axes[0][1]
-        xs, yv = medians(dp, "dp")
-        line(ax2, "dp", xs, yv, label_end=False)
-        ax2.set_xscale("log"); ax2.set_yscale("log")
-        ax2.set_xticks(xs, [str(k) for k in xs]); ax2.minorticks_off()
-        ax2.set_title("DP runtime", color=TEXT, fontsize=11)
-        ax2.set_xlabel("Demand range K (CPU and RAM)"); ax2.set_ylabel("Runtime (s)")
-        ax2.grid(axis="x", visible=False)
-    return finish(fig, ax, out / "fig4_e3_dp_table.png", title, sub, "Demand range K (CPU and RAM)",
-                  "DP table cells (log scale)", legend=False)
 
+            theoretical = (
+                r["n"] * (r["C"] + 1) * (r["R"] + 1)
+            )
+
+            cells[r["k_cpu"]].append(theoretical)
+
+    ks = sorted(cells)
+
+    # Actual memoized states from successful DP runs.
+    states = group(rows, "E3", "states")
+
+    fig, ax = plt.subplots(figsize=(8, 4.5))
+
+    theoretical_medians = [
+        st.median(cells[k]) for k in ks
+    ]
+
+    ax.plot(
+        ks,
+        theoretical_medians,
+        color=STYLE["dp"][1],
+        marker="s",
+        lw=2,
+        label="Theoretical states"
+    )
+
+    if "dp" in states:
+        xs, ys = medians(states, "dp")
+
+        ax.plot(
+            xs,
+            ys,
+            color="#257de0",
+            marker="o",
+            lw=2,
+            label="Memoized states (successful runs)"
+        )
+
+    ax.axhline(
+        1_000_000,
+        color=REF,
+        ls="--",
+        lw=1.5,
+        label="Memoization state limit"
+    )
+
+    ax.set_xscale("log")
+    ax.set_yscale("log")
+
+    ax.set_xticks(ks, [str(k) for k in ks])
+    ax.minorticks_off()
+
+    return finish(
+        fig,
+        ax,
+        out / "fig4_e3_dp_table.png",
+        "Theoretical and actual DP state space",
+        "E3: 30 jobs with increasing resource magnitudes",
+        "Demand range K (CPU and RAM)",
+        "Number of states (log scale)"
+    )
 
 def fig_e4_quality(rows, out):
     g = group(rows, "E4", "ratio_to_ref")
@@ -390,27 +448,68 @@ def tables(rows, out):
                   "| Algorithm | Measure | log₂ slope per job | Growth factor per extra job |", "|---|---|---|---|"]
         lines += [f"| {a} | {f} | {s:.2f} | ×{g:.2f} |" for a, f, s, g in fits]
         lines.append("")
-    (out / "tables.md").write_text("\n".join(lines))
+        (out / "tables.md").write_text(
+            "\n".join(lines),
+            encoding="utf-8"
+        )
     if summary:
-        with (out / "summary.csv").open("w", newline="") as f:
+        with (out / "summary.csv").open(
+            "w", newline="", encoding="utf-8"
+        ) as f:
             w = csv.DictWriter(f, fieldnames=list(summary[0]))
             w.writeheader(); w.writerows(summary)
     return out / "tables.md"
 
 
 def main(argv=None):
-    ap = argparse.ArgumentParser(description="Figures and tables from results.csv")
-    ap.add_argument("results", nargs="+")
+    ap = argparse.ArgumentParser(
+        description="Figures and tables from benchmark results"
+    )
+
+    ap.add_argument(
+        "--runtime",
+        nargs="+",
+        required=True,
+        help="Runtime benchmark CSV files"
+    )
+
+    ap.add_argument(
+        "--memory",
+        nargs="+",
+        required=True,
+        help="Memory benchmark CSV files"
+    )
+
     ap.add_argument("--out", default="figures")
+
     a = ap.parse_args(argv)
+
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
-    rows = load(a.results)
-    made = [f(rows, out) for f in (fig_e1_runtime, fig_e1_nodes, fig_e2_scaling, fig_e3_dp,
-                                   fig_e4_quality, fig_e5_heatmaps, tables)]
+
+    runtime_rows = load(a.runtime)
+    memory_rows = load(a.memory)
+
+    print(f"Runtime records loaded: {len(runtime_rows)}")
+    print(f"Memory records loaded: {len(memory_rows)}")
+
+    made = [
+        f(runtime_rows, out)
+        for f in (
+            fig_e1_runtime,
+            fig_e1_nodes,
+            fig_e2_scaling,
+            fig_e3_dp,
+            fig_e4_quality,
+            fig_e5_heatmaps,
+            tables
+        )
+    ]
+
     for p in made:
         if p:
             print(f"wrote {p}")
+
     return [p for p in made if p]
 
 

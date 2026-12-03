@@ -1,0 +1,1081 @@
+experiment,instance,seed,n,t,priority,relationship,k_cpu,k_ram,C,R,algorithm,status,error_message,value,optimal,runtime_s,peak_mem_kb,nodes,passes,states,table_cells,needed_cells,lp_bound,reference,ref_source,ratio_to_ref
+E4,weak-independent-t0.10-n100-s4000,4000,100,0.1,weak,independent,16,64,86,323,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,664.7003,662,optimum,
+E4,weak-independent-t0.10-n100-s4000,4000,100,0.1,weak,independent,16,64,86,323,branch_and_bound,ok,,662,True,0.010742,,2032,,,,,664.7003,662,optimum,1.0
+E4,weak-independent-t0.10-n100-s4000,4000,100,0.1,weak,independent,16,64,86,323,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.147301,,,,,,2818800,664.7003,662,optimum,
+E4,weak-independent-t0.10-n100-s4000,4000,100,0.1,weak,independent,16,64,86,323,greedy_ratio,ok,,658,False,8.4e-05,,,,,,,664.7003,662,optimum,0.993958
+E4,weak-independent-t0.10-n100-s4000,4000,100,0.1,weak,independent,16,64,86,323,greedy_scarcity,ok,,658,False,0.000232,,,,,,,664.7003,662,optimum,0.993958
+E4,weak-independent-t0.10-n100-s4000,4000,100,0.1,weak,independent,16,64,86,323,local_search,ok,,658,False,0.000154,,,1,,,,664.7003,662,optimum,0.993958
+E4,weak-independent-t0.10-n100-s4001,4001,100,0.1,weak,independent,16,64,86,327,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1.1e-05,,,,,,,596.0309,593,optimum,
+E4,weak-independent-t0.10-n100-s4001,4001,100,0.1,weak,independent,16,64,86,327,branch_and_bound,ok,,593,True,0.006963,,1136,,,,,596.0309,593,optimum,1.0
+E4,weak-independent-t0.10-n100-s4001,4001,100,0.1,weak,independent,16,64,86,327,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.046934,,,,,,2853600,596.0309,593,optimum,
+E4,weak-independent-t0.10-n100-s4001,4001,100,0.1,weak,independent,16,64,86,327,greedy_ratio,ok,,588,False,7.5e-05,,,,,,,596.0309,593,optimum,0.991568
+E4,weak-independent-t0.10-n100-s4001,4001,100,0.1,weak,independent,16,64,86,327,greedy_scarcity,ok,,573,False,0.000229,,,,,,,596.0309,593,optimum,0.966273
+E4,weak-independent-t0.10-n100-s4001,4001,100,0.1,weak,independent,16,64,86,327,local_search,ok,,588,False,0.000133,,,1,,,,596.0309,593,optimum,0.991568
+E4,weak-independent-t0.10-n100-s4002,4002,100,0.1,weak,independent,16,64,84,336,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,599.8886,595,optimum,
+E4,weak-independent-t0.10-n100-s4002,4002,100,0.1,weak,independent,16,64,84,336,branch_and_bound,ok,,595,True,0.015062,,2804,,,,,599.8886,595,optimum,1.0
+E4,weak-independent-t0.10-n100-s4002,4002,100,0.1,weak,independent,16,64,84,336,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.07138,,,,,,2864500,599.8886,595,optimum,
+E4,weak-independent-t0.10-n100-s4002,4002,100,0.1,weak,independent,16,64,84,336,greedy_ratio,ok,,573,False,8.3e-05,,,,,,,599.8886,595,optimum,0.963025
+E4,weak-independent-t0.10-n100-s4002,4002,100,0.1,weak,independent,16,64,84,336,greedy_scarcity,ok,,589,False,0.000189,,,,,,,599.8886,595,optimum,0.989916
+E4,weak-independent-t0.10-n100-s4002,4002,100,0.1,weak,independent,16,64,84,336,local_search,ok,,589,False,0.000203,,,2,,,,599.8886,595,optimum,0.989916
+E4,weak-independent-t0.10-n100-s4003,4003,100,0.1,weak,independent,16,64,86,339,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,9e-06,,,,,,,617.2624,615,optimum,
+E4,weak-independent-t0.10-n100-s4003,4003,100,0.1,weak,independent,16,64,86,339,branch_and_bound,ok,,615,True,0.004098,,552,,,,,617.2624,615,optimum,1.0
+E4,weak-independent-t0.10-n100-s4003,4003,100,0.1,weak,independent,16,64,86,339,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.103308,,,,,,2958000,617.2624,615,optimum,
+E4,weak-independent-t0.10-n100-s4003,4003,100,0.1,weak,independent,16,64,86,339,greedy_ratio,ok,,610,False,8e-05,,,,,,,617.2624,615,optimum,0.99187
+E4,weak-independent-t0.10-n100-s4003,4003,100,0.1,weak,independent,16,64,86,339,greedy_scarcity,ok,,605,False,0.000229,,,,,,,617.2624,615,optimum,0.98374
+E4,weak-independent-t0.10-n100-s4003,4003,100,0.1,weak,independent,16,64,86,339,local_search,ok,,610,False,0.000129,,,1,,,,617.2624,615,optimum,0.99187
+E4,weak-independent-t0.10-n100-s4004,4004,100,0.1,weak,independent,16,64,84,342,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,589.1041,585,optimum,
+E4,weak-independent-t0.10-n100-s4004,4004,100,0.1,weak,independent,16,64,84,342,branch_and_bound,ok,,585,True,0.019155,,3239,,,,,589.1041,585,optimum,1.0
+E4,weak-independent-t0.10-n100-s4004,4004,100,0.1,weak,independent,16,64,84,342,dp,out_of_memory,DP Exceeded 1000000 stored states,,,0.935426,,,,,,2915500,589.1041,585,optimum,
+E4,weak-independent-t0.10-n100-s4004,4004,100,0.1,weak,independent,16,64,84,342,greedy_ratio,ok,,569,False,8.2e-05,,,,,,,589.1041,585,optimum,0.97265
+E4,weak-independent-t0.10-n100-s4004,4004,100,0.1,weak,independent,16,64,84,342,greedy_scarcity,ok,,579,False,0.000131,,,,,,,589.1041,585,optimum,0.989744
+E4,weak-independent-t0.10-n100-s4004,4004,100,0.1,weak,independent,16,64,84,342,local_search,ok,,569,False,9.9e-05,,,1,,,,589.1041,585,optimum,0.97265
+E4,weak-independent-t0.10-n100-s4005,4005,100,0.1,weak,independent,16,64,74,319,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,607.7411,604,optimum,
+E4,weak-independent-t0.10-n100-s4005,4005,100,0.1,weak,independent,16,64,74,319,branch_and_bound,ok,,604,True,0.035246,,6458,,,,,607.7411,604,optimum,1.0
+E4,weak-independent-t0.10-n100-s4005,4005,100,0.1,weak,independent,16,64,74,319,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.033671,,,,,,2400000,607.7411,604,optimum,
+E4,weak-independent-t0.10-n100-s4005,4005,100,0.1,weak,independent,16,64,74,319,greedy_ratio,ok,,587,False,8.4e-05,,,,,,,607.7411,604,optimum,0.971854
+E4,weak-independent-t0.10-n100-s4005,4005,100,0.1,weak,independent,16,64,74,319,greedy_scarcity,ok,,587,False,0.000257,,,,,,,607.7411,604,optimum,0.971854
+E4,weak-independent-t0.10-n100-s4005,4005,100,0.1,weak,independent,16,64,74,319,local_search,ok,,587,False,0.000155,,,1,,,,607.7411,604,optimum,0.971854
+E4,weak-independent-t0.10-n100-s4006,4006,100,0.1,weak,independent,16,64,83,307,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,551.8447,549,optimum,
+E4,weak-independent-t0.10-n100-s4006,4006,100,0.1,weak,independent,16,64,83,307,branch_and_bound,ok,,549,True,0.004711,,753,,,,,551.8447,549,optimum,1.0
+E4,weak-independent-t0.10-n100-s4006,4006,100,0.1,weak,independent,16,64,83,307,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.059609,,,,,,2587200,551.8447,549,optimum,
+E4,weak-independent-t0.10-n100-s4006,4006,100,0.1,weak,independent,16,64,83,307,greedy_ratio,ok,,542,False,8.8e-05,,,,,,,551.8447,549,optimum,0.98725
+E4,weak-independent-t0.10-n100-s4006,4006,100,0.1,weak,independent,16,64,83,307,greedy_scarcity,ok,,546,False,0.00021,,,,,,,551.8447,549,optimum,0.994536
+E4,weak-independent-t0.10-n100-s4006,4006,100,0.1,weak,independent,16,64,83,307,local_search,ok,,542,False,0.000116,,,1,,,,551.8447,549,optimum,0.98725
+E4,weak-independent-t0.10-n100-s4007,4007,100,0.1,weak,independent,16,64,85,336,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,5e-06,,,,,,,615.5714,614,optimum,
+E4,weak-independent-t0.10-n100-s4007,4007,100,0.1,weak,independent,16,64,85,336,branch_and_bound,ok,,614,True,0.081786,,12362,,,,,615.5714,614,optimum,1.0
+E4,weak-independent-t0.10-n100-s4007,4007,100,0.1,weak,independent,16,64,85,336,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.120163,,,,,,2898200,615.5714,614,optimum,
+E4,weak-independent-t0.10-n100-s4007,4007,100,0.1,weak,independent,16,64,85,336,greedy_ratio,ok,,495,False,8.2e-05,,,,,,,615.5714,614,optimum,0.806189
+E4,weak-independent-t0.10-n100-s4007,4007,100,0.1,weak,independent,16,64,85,336,greedy_scarcity,ok,,587,False,0.000201,,,,,,,615.5714,614,optimum,0.956026
+E4,weak-independent-t0.10-n100-s4007,4007,100,0.1,weak,independent,16,64,85,336,local_search,ok,,607,False,0.000295,,,4,,,,615.5714,614,optimum,0.988599
+E4,weak-independent-t0.10-n100-s4008,4008,100,0.1,weak,independent,16,64,89,295,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,588.3175,587,optimum,
+E4,weak-independent-t0.10-n100-s4008,4008,100,0.1,weak,independent,16,64,89,295,branch_and_bound,ok,,587,True,0.012241,,1787,,,,,588.3175,587,optimum,1.0
+E4,weak-independent-t0.10-n100-s4008,4008,100,0.1,weak,independent,16,64,89,295,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.098334,,,,,,2664000,588.3175,587,optimum,
+E4,weak-independent-t0.10-n100-s4008,4008,100,0.1,weak,independent,16,64,89,295,greedy_ratio,ok,,539,False,7.9e-05,,,,,,,588.3175,587,optimum,0.918228
+E4,weak-independent-t0.10-n100-s4008,4008,100,0.1,weak,independent,16,64,89,295,greedy_scarcity,ok,,571,False,0.000162,,,,,,,588.3175,587,optimum,0.972743
+E4,weak-independent-t0.10-n100-s4008,4008,100,0.1,weak,independent,16,64,89,295,local_search,ok,,587,False,0.000206,,,3,,,,588.3175,587,optimum,1.0
+E4,weak-independent-t0.10-n100-s4009,4009,100,0.1,weak,independent,16,64,78,317,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1.7e-05,,,,,,,578.9226,576,optimum,
+E4,weak-independent-t0.10-n100-s4009,4009,100,0.1,weak,independent,16,64,78,317,branch_and_bound,ok,,576,True,0.022126,,4021,,,,,578.9226,576,optimum,1.0
+E4,weak-independent-t0.10-n100-s4009,4009,100,0.1,weak,independent,16,64,78,317,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.042813,,,,,,2512200,578.9226,576,optimum,
+E4,weak-independent-t0.10-n100-s4009,4009,100,0.1,weak,independent,16,64,78,317,greedy_ratio,ok,,503,False,8.5e-05,,,,,,,578.9226,576,optimum,0.873264
+E4,weak-independent-t0.10-n100-s4009,4009,100,0.1,weak,independent,16,64,78,317,greedy_scarcity,ok,,567,False,0.000186,,,,,,,578.9226,576,optimum,0.984375
+E4,weak-independent-t0.10-n100-s4009,4009,100,0.1,weak,independent,16,64,78,317,local_search,ok,,571,False,0.000212,,,3,,,,578.9226,576,optimum,0.991319
+E4,weak-independent-t0.10-n100-s4010,4010,100,0.1,weak,independent,16,64,77,303,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,529.1358,527,optimum,
+E4,weak-independent-t0.10-n100-s4010,4010,100,0.1,weak,independent,16,64,77,303,branch_and_bound,ok,,527,True,0.010191,,1905,,,,,529.1358,527,optimum,1.0
+E4,weak-independent-t0.10-n100-s4010,4010,100,0.1,weak,independent,16,64,77,303,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.087385,,,,,,2371200,529.1358,527,optimum,
+E4,weak-independent-t0.10-n100-s4010,4010,100,0.1,weak,independent,16,64,77,303,greedy_ratio,ok,,512,False,8.6e-05,,,,,,,529.1358,527,optimum,0.971537
+E4,weak-independent-t0.10-n100-s4010,4010,100,0.1,weak,independent,16,64,77,303,greedy_scarcity,ok,,505,False,0.000182,,,,,,,529.1358,527,optimum,0.958254
+E4,weak-independent-t0.10-n100-s4010,4010,100,0.1,weak,independent,16,64,77,303,local_search,ok,,522,False,0.000159,,,2,,,,529.1358,527,optimum,0.990512
+E4,weak-independent-t0.10-n100-s4011,4011,100,0.1,weak,independent,16,64,90,304,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,625.3165,624,optimum,
+E4,weak-independent-t0.10-n100-s4011,4011,100,0.1,weak,independent,16,64,90,304,branch_and_bound,ok,,624,True,0.006543,,1040,,,,,625.3165,624,optimum,1.0
+E4,weak-independent-t0.10-n100-s4011,4011,100,0.1,weak,independent,16,64,90,304,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.04855,,,,,,2775500,625.3165,624,optimum,
+E4,weak-independent-t0.10-n100-s4011,4011,100,0.1,weak,independent,16,64,90,304,greedy_ratio,ok,,620,False,8.6e-05,,,,,,,625.3165,624,optimum,0.99359
+E4,weak-independent-t0.10-n100-s4011,4011,100,0.1,weak,independent,16,64,90,304,greedy_scarcity,ok,,598,False,0.000264,,,,,,,625.3165,624,optimum,0.958333
+E4,weak-independent-t0.10-n100-s4011,4011,100,0.1,weak,independent,16,64,90,304,local_search,ok,,620,False,0.000149,,,1,,,,625.3165,624,optimum,0.99359
+E4,weak-independent-t0.10-n100-s4012,4012,100,0.1,weak,independent,16,64,87,342,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,607.7097,603,optimum,
+E4,weak-independent-t0.10-n100-s4012,4012,100,0.1,weak,independent,16,64,87,342,branch_and_bound,ok,,603,True,0.009258,,1773,,,,,607.7097,603,optimum,1.0
+E4,weak-independent-t0.10-n100-s4012,4012,100,0.1,weak,independent,16,64,87,342,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.033508,,,,,,3018400,607.7097,603,optimum,
+E4,weak-independent-t0.10-n100-s4012,4012,100,0.1,weak,independent,16,64,87,342,greedy_ratio,ok,,593,False,8.5e-05,,,,,,,607.7097,603,optimum,0.983416
+E4,weak-independent-t0.10-n100-s4012,4012,100,0.1,weak,independent,16,64,87,342,greedy_scarcity,ok,,583,False,0.000158,,,,,,,607.7097,603,optimum,0.966833
+E4,weak-independent-t0.10-n100-s4012,4012,100,0.1,weak,independent,16,64,87,342,local_search,ok,,594,False,0.000172,,,2,,,,607.7097,603,optimum,0.985075
+E4,weak-independent-t0.10-n100-s4013,4013,100,0.1,weak,independent,16,64,86,345,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,586.5922,585,optimum,
+E4,weak-independent-t0.10-n100-s4013,4013,100,0.1,weak,independent,16,64,86,345,branch_and_bound,ok,,585,True,0.035138,,6358,,,,,586.5922,585,optimum,1.0
+E4,weak-independent-t0.10-n100-s4013,4013,100,0.1,weak,independent,16,64,86,345,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.116694,,,,,,3010200,586.5922,585,optimum,
+E4,weak-independent-t0.10-n100-s4013,4013,100,0.1,weak,independent,16,64,86,345,greedy_ratio,ok,,515,False,8.6e-05,,,,,,,586.5922,585,optimum,0.880342
+E4,weak-independent-t0.10-n100-s4013,4013,100,0.1,weak,independent,16,64,86,345,greedy_scarcity,ok,,564,False,0.000184,,,,,,,586.5922,585,optimum,0.964103
+E4,weak-independent-t0.10-n100-s4013,4013,100,0.1,weak,independent,16,64,86,345,local_search,ok,,577,False,0.000209,,,3,,,,586.5922,585,optimum,0.986325
+E4,weak-independent-t0.10-n100-s4014,4014,100,0.1,weak,independent,16,64,86,289,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,582.0647,578,optimum,
+E4,weak-independent-t0.10-n100-s4014,4014,100,0.1,weak,independent,16,64,86,289,branch_and_bound,ok,,578,True,0.029284,,5401,,,,,582.0647,578,optimum,1.0
+E4,weak-independent-t0.10-n100-s4014,4014,100,0.1,weak,independent,16,64,86,289,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.052159,,,,,,2523000,582.0647,578,optimum,
+E4,weak-independent-t0.10-n100-s4014,4014,100,0.1,weak,independent,16,64,86,289,greedy_ratio,ok,,544,False,8.9e-05,,,,,,,582.0647,578,optimum,0.941176
+E4,weak-independent-t0.10-n100-s4014,4014,100,0.1,weak,independent,16,64,86,289,greedy_scarcity,ok,,574,False,0.000238,,,,,,,582.0647,578,optimum,0.99308
+E4,weak-independent-t0.10-n100-s4014,4014,100,0.1,weak,independent,16,64,86,289,local_search,ok,,575,False,0.000196,,,2,,,,582.0647,578,optimum,0.99481
+E4,weak-independent-t0.10-n100-s4015,4015,100,0.1,weak,independent,16,64,79,304,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,551.5703,550,optimum,
+E4,weak-independent-t0.10-n100-s4015,4015,100,0.1,weak,independent,16,64,79,304,branch_and_bound,ok,,550,True,0.006854,,950,,,,,551.5703,550,optimum,1.0
+E4,weak-independent-t0.10-n100-s4015,4015,100,0.1,weak,independent,16,64,79,304,dp,out_of_memory,DP Exceeded 1000000 stored states,,,0.997177,,,,,,2440000,551.5703,550,optimum,
+E4,weak-independent-t0.10-n100-s4015,4015,100,0.1,weak,independent,16,64,79,304,greedy_ratio,ok,,542,False,8.7e-05,,,,,,,551.5703,550,optimum,0.985455
+E4,weak-independent-t0.10-n100-s4015,4015,100,0.1,weak,independent,16,64,79,304,greedy_scarcity,ok,,533,False,0.000244,,,,,,,551.5703,550,optimum,0.969091
+E4,weak-independent-t0.10-n100-s4015,4015,100,0.1,weak,independent,16,64,79,304,local_search,ok,,542,False,0.000138,,,1,,,,551.5703,550,optimum,0.985455
+E4,weak-independent-t0.10-n100-s4016,4016,100,0.1,weak,independent,16,64,84,314,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,9e-06,,,,,,,603.3166,602,optimum,
+E4,weak-independent-t0.10-n100-s4016,4016,100,0.1,weak,independent,16,64,84,314,branch_and_bound,ok,,602,True,0.006099,,1008,,,,,603.3166,602,optimum,1.0
+E4,weak-independent-t0.10-n100-s4016,4016,100,0.1,weak,independent,16,64,84,314,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.012929,,,,,,2677500,603.3166,602,optimum,
+E4,weak-independent-t0.10-n100-s4016,4016,100,0.1,weak,independent,16,64,84,314,greedy_ratio,ok,,584,False,9.5e-05,,,,,,,603.3166,602,optimum,0.9701
+E4,weak-independent-t0.10-n100-s4016,4016,100,0.1,weak,independent,16,64,84,314,greedy_scarcity,ok,,583,False,0.000255,,,,,,,603.3166,602,optimum,0.968439
+E4,weak-independent-t0.10-n100-s4016,4016,100,0.1,weak,independent,16,64,84,314,local_search,ok,,598,False,0.000212,,,2,,,,603.3166,602,optimum,0.993355
+E4,weak-independent-t0.10-n100-s4017,4017,100,0.1,weak,independent,16,64,80,336,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,605.1772,602,optimum,
+E4,weak-independent-t0.10-n100-s4017,4017,100,0.1,weak,independent,16,64,80,336,branch_and_bound,ok,,602,True,0.004868,,623,,,,,605.1772,602,optimum,1.0
+E4,weak-independent-t0.10-n100-s4017,4017,100,0.1,weak,independent,16,64,80,336,dp,out_of_memory,DP Exceeded 1000000 stored states,,,0.999795,,,,,,2729700,605.1772,602,optimum,
+E4,weak-independent-t0.10-n100-s4017,4017,100,0.1,weak,independent,16,64,80,336,greedy_ratio,ok,,591,False,9.5e-05,,,,,,,605.1772,602,optimum,0.981728
+E4,weak-independent-t0.10-n100-s4017,4017,100,0.1,weak,independent,16,64,80,336,greedy_scarcity,ok,,592,False,0.000153,,,,,,,605.1772,602,optimum,0.983389
+E4,weak-independent-t0.10-n100-s4017,4017,100,0.1,weak,independent,16,64,80,336,local_search,ok,,594,False,0.000159,,,2,,,,605.1772,602,optimum,0.986711
+E4,weak-independent-t0.10-n100-s4018,4018,100,0.1,weak,independent,16,64,90,353,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,614.5638,612,optimum,
+E4,weak-independent-t0.10-n100-s4018,4018,100,0.1,weak,independent,16,64,90,353,branch_and_bound,ok,,612,True,0.023649,,3762,,,,,614.5638,612,optimum,1.0
+E4,weak-independent-t0.10-n100-s4018,4018,100,0.1,weak,independent,16,64,90,353,dp,out_of_memory,DP Exceeded 1000000 stored states,,,0.99514,,,,,,3221400,614.5638,612,optimum,
+E4,weak-independent-t0.10-n100-s4018,4018,100,0.1,weak,independent,16,64,90,353,greedy_ratio,ok,,569,False,8.7e-05,,,,,,,614.5638,612,optimum,0.929739
+E4,weak-independent-t0.10-n100-s4018,4018,100,0.1,weak,independent,16,64,90,353,greedy_scarcity,ok,,602,False,0.000208,,,,,,,614.5638,612,optimum,0.98366
+E4,weak-independent-t0.10-n100-s4018,4018,100,0.1,weak,independent,16,64,90,353,local_search,ok,,605,False,0.000172,,,2,,,,614.5638,612,optimum,0.988562
+E4,weak-independent-t0.10-n100-s4019,4019,100,0.1,weak,independent,16,64,85,336,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,9e-06,,,,,,,587.7214,585,optimum,
+E4,weak-independent-t0.10-n100-s4019,4019,100,0.1,weak,independent,16,64,85,336,branch_and_bound,ok,,585,True,0.003367,,423,,,,,587.7214,585,optimum,1.0
+E4,weak-independent-t0.10-n100-s4019,4019,100,0.1,weak,independent,16,64,85,336,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.008599,,,,,,2898200,587.7214,585,optimum,
+E4,weak-independent-t0.10-n100-s4019,4019,100,0.1,weak,independent,16,64,85,336,greedy_ratio,ok,,583,False,8.4e-05,,,,,,,587.7214,585,optimum,0.996581
+E4,weak-independent-t0.10-n100-s4019,4019,100,0.1,weak,independent,16,64,85,336,greedy_scarcity,ok,,577,False,0.000268,,,,,,,587.7214,585,optimum,0.986325
+E4,weak-independent-t0.10-n100-s4019,4019,100,0.1,weak,independent,16,64,85,336,local_search,ok,,583,False,0.00014,,,1,,,,587.7214,585,optimum,0.996581
+E4,weak-independent-t0.20-n100-s4000,4000,100,0.2,weak,independent,16,64,172,646,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,1302.4,1301,optimum,
+E4,weak-independent-t0.20-n100-s4000,4000,100,0.2,weak,independent,16,64,172,646,branch_and_bound,ok,,1301,True,0.026761,,3721,,,,,1302.4,1301,optimum,1.0
+E4,weak-independent-t0.20-n100-s4000,4000,100,0.2,weak,independent,16,64,172,646,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.073269,,,,,,11193100,1302.4,1301,optimum,
+E4,weak-independent-t0.20-n100-s4000,4000,100,0.2,weak,independent,16,64,172,646,greedy_ratio,ok,,1236,False,8.9e-05,,,,,,,1302.4,1301,optimum,0.950038
+E4,weak-independent-t0.20-n100-s4000,4000,100,0.2,weak,independent,16,64,172,646,greedy_scarcity,ok,,1288,False,0.000382,,,,,,,1302.4,1301,optimum,0.990008
+E4,weak-independent-t0.20-n100-s4000,4000,100,0.2,weak,independent,16,64,172,646,local_search,ok,,1290,False,0.000399,,,3,,,,1302.4,1301,optimum,0.991545
+E4,weak-independent-t0.20-n100-s4001,4001,100,0.2,weak,independent,16,64,173,655,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,5e-06,,,,,,,1180.0247,1178,optimum,
+E4,weak-independent-t0.20-n100-s4001,4001,100,0.2,weak,independent,16,64,173,655,branch_and_bound,ok,,1178,True,0.019135,,3226,,,,,1180.0247,1178,optimum,1.0
+E4,weak-independent-t0.20-n100-s4001,4001,100,0.2,weak,independent,16,64,173,655,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.05014,,,,,,11414400,1180.0247,1178,optimum,
+E4,weak-independent-t0.20-n100-s4001,4001,100,0.2,weak,independent,16,64,173,655,greedy_ratio,ok,,1165,False,8.7e-05,,,,,,,1180.0247,1178,optimum,0.988964
+E4,weak-independent-t0.20-n100-s4001,4001,100,0.2,weak,independent,16,64,173,655,greedy_scarcity,ok,,1160,False,0.000357,,,,,,,1180.0247,1178,optimum,0.98472
+E4,weak-independent-t0.20-n100-s4001,4001,100,0.2,weak,independent,16,64,173,655,local_search,ok,,1175,False,0.000253,,,2,,,,1180.0247,1178,optimum,0.997453
+E4,weak-independent-t0.20-n100-s4002,4002,100,0.2,weak,independent,16,64,168,673,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,1175.6893,1171,optimum,
+E4,weak-independent-t0.20-n100-s4002,4002,100,0.2,weak,independent,16,64,168,673,branch_and_bound,ok,,1171,True,0.037798,,6320,,,,,1175.6893,1171,optimum,1.0
+E4,weak-independent-t0.20-n100-s4002,4002,100,0.2,weak,independent,16,64,168,673,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.064514,,,,,,11390600,1175.6893,1171,optimum,
+E4,weak-independent-t0.20-n100-s4002,4002,100,0.2,weak,independent,16,64,168,673,greedy_ratio,ok,,1164,False,8.7e-05,,,,,,,1175.6893,1171,optimum,0.994022
+E4,weak-independent-t0.20-n100-s4002,4002,100,0.2,weak,independent,16,64,168,673,greedy_scarcity,ok,,1164,False,0.000312,,,,,,,1175.6893,1171,optimum,0.994022
+E4,weak-independent-t0.20-n100-s4002,4002,100,0.2,weak,independent,16,64,168,673,local_search,ok,,1171,False,0.000235,,,2,,,,1175.6893,1171,optimum,1.0
+E4,weak-independent-t0.20-n100-s4003,4003,100,0.2,weak,independent,16,64,172,679,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,1207.3538,1205,optimum,
+E4,weak-independent-t0.20-n100-s4003,4003,100,0.2,weak,independent,16,64,172,679,branch_and_bound,ok,,1205,True,0.013929,,1817,,,,,1207.3538,1205,optimum,1.0
+E4,weak-independent-t0.20-n100-s4003,4003,100,0.2,weak,independent,16,64,172,679,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.070289,,,,,,11764000,1207.3538,1205,optimum,
+E4,weak-independent-t0.20-n100-s4003,4003,100,0.2,weak,independent,16,64,172,679,greedy_ratio,ok,,1194,False,9.2e-05,,,,,,,1207.3538,1205,optimum,0.990871
+E4,weak-independent-t0.20-n100-s4003,4003,100,0.2,weak,independent,16,64,172,679,greedy_scarcity,ok,,1192,False,0.000401,,,,,,,1207.3538,1205,optimum,0.989212
+E4,weak-independent-t0.20-n100-s4003,4003,100,0.2,weak,independent,16,64,172,679,local_search,ok,,1197,False,0.000298,,,2,,,,1207.3538,1205,optimum,0.993361
+E4,weak-independent-t0.20-n100-s4004,4004,100,0.2,weak,independent,16,64,168,685,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,1161.5557,1160,optimum,
+E4,weak-independent-t0.20-n100-s4004,4004,100,0.2,weak,independent,16,64,168,685,branch_and_bound,ok,,1160,True,0.011703,,1795,,,,,1161.5557,1160,optimum,1.0
+E4,weak-independent-t0.20-n100-s4004,4004,100,0.2,weak,independent,16,64,168,685,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.066115,,,,,,11593400,1161.5557,1160,optimum,
+E4,weak-independent-t0.20-n100-s4004,4004,100,0.2,weak,independent,16,64,168,685,greedy_ratio,ok,,1155,False,9e-05,,,,,,,1161.5557,1160,optimum,0.99569
+E4,weak-independent-t0.20-n100-s4004,4004,100,0.2,weak,independent,16,64,168,685,greedy_scarcity,ok,,1140,False,0.000306,,,,,,,1161.5557,1160,optimum,0.982759
+E4,weak-independent-t0.20-n100-s4004,4004,100,0.2,weak,independent,16,64,168,685,local_search,ok,,1159,False,0.000213,,,2,,,,1161.5557,1160,optimum,0.999138
+E4,weak-independent-t0.20-n100-s4005,4005,100,0.2,weak,independent,16,64,149,639,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,1195.589,1191,optimum,
+E4,weak-independent-t0.20-n100-s4005,4005,100,0.2,weak,independent,16,64,149,639,branch_and_bound,ok,,1191,True,0.014624,,2174,,,,,1195.589,1191,optimum,1.0
+E4,weak-independent-t0.20-n100-s4005,4005,100,0.2,weak,independent,16,64,149,639,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.038247,,,,,,9600000,1195.589,1191,optimum,
+E4,weak-independent-t0.20-n100-s4005,4005,100,0.2,weak,independent,16,64,149,639,greedy_ratio,ok,,1190,False,9.6e-05,,,,,,,1195.589,1191,optimum,0.99916
+E4,weak-independent-t0.20-n100-s4005,4005,100,0.2,weak,independent,16,64,149,639,greedy_scarcity,ok,,1180,False,0.000381,,,,,,,1195.589,1191,optimum,0.990764
+E4,weak-independent-t0.20-n100-s4005,4005,100,0.2,weak,independent,16,64,149,639,local_search,ok,,1190,False,0.000171,,,1,,,,1195.589,1191,optimum,0.99916
+E4,weak-independent-t0.20-n100-s4006,4006,100,0.2,weak,independent,16,64,166,615,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,1087.5452,1085,optimum,
+E4,weak-independent-t0.20-n100-s4006,4006,100,0.2,weak,independent,16,64,166,615,branch_and_bound,ok,,1085,True,0.00981,,1464,,,,,1087.5452,1085,optimum,1.0
+E4,weak-independent-t0.20-n100-s4006,4006,100,0.2,weak,independent,16,64,166,615,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.01326,,,,,,10287200,1087.5452,1085,optimum,
+E4,weak-independent-t0.20-n100-s4006,4006,100,0.2,weak,independent,16,64,166,615,greedy_ratio,ok,,1032,False,0.000119,,,,,,,1087.5452,1085,optimum,0.951152
+E4,weak-independent-t0.20-n100-s4006,4006,100,0.2,weak,independent,16,64,166,615,greedy_scarcity,ok,,1073,False,0.000328,,,,,,,1087.5452,1085,optimum,0.98894
+E4,weak-independent-t0.20-n100-s4006,4006,100,0.2,weak,independent,16,64,166,615,local_search,ok,,1077,False,0.000219,,,2,,,,1087.5452,1085,optimum,0.992627
+E4,weak-independent-t0.20-n100-s4007,4007,100,0.2,weak,independent,16,64,170,673,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,1213.112,1210,optimum,
+E4,weak-independent-t0.20-n100-s4007,4007,100,0.2,weak,independent,16,64,170,673,branch_and_bound,ok,,1210,True,0.136401,,17402,,,,,1213.112,1210,optimum,1.0
+E4,weak-independent-t0.20-n100-s4007,4007,100,0.2,weak,independent,16,64,170,673,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.037725,,,,,,11525400,1213.112,1210,optimum,
+E4,weak-independent-t0.20-n100-s4007,4007,100,0.2,weak,independent,16,64,170,673,greedy_ratio,ok,,1157,False,9.7e-05,,,,,,,1213.112,1210,optimum,0.956198
+E4,weak-independent-t0.20-n100-s4007,4007,100,0.2,weak,independent,16,64,170,673,greedy_scarcity,ok,,1200,False,0.000384,,,,,,,1213.112,1210,optimum,0.991736
+E4,weak-independent-t0.20-n100-s4007,4007,100,0.2,weak,independent,16,64,170,673,local_search,ok,,1203,False,0.000276,,,2,,,,1213.112,1210,optimum,0.994215
+E4,weak-independent-t0.20-n100-s4008,4008,100,0.2,weak,independent,16,64,178,591,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,1161.5261,1159,optimum,
+E4,weak-independent-t0.20-n100-s4008,4008,100,0.2,weak,independent,16,64,178,591,branch_and_bound,ok,,1159,True,0.018931,,2809,,,,,1161.5261,1159,optimum,1.0
+E4,weak-independent-t0.20-n100-s4008,4008,100,0.2,weak,independent,16,64,178,591,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.106724,,,,,,10596800,1161.5261,1159,optimum,
+E4,weak-independent-t0.20-n100-s4008,4008,100,0.2,weak,independent,16,64,178,591,greedy_ratio,ok,,1116,False,0.000106,,,,,,,1161.5261,1159,optimum,0.962899
+E4,weak-independent-t0.20-n100-s4008,4008,100,0.2,weak,independent,16,64,178,591,greedy_scarcity,ok,,1134,False,0.000303,,,,,,,1161.5261,1159,optimum,0.97843
+E4,weak-independent-t0.20-n100-s4008,4008,100,0.2,weak,independent,16,64,178,591,local_search,ok,,1151,False,0.000373,,,4,,,,1161.5261,1159,optimum,0.993097
+E4,weak-independent-t0.20-n100-s4009,4009,100,0.2,weak,independent,16,64,156,635,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,1139.8411,1138,optimum,
+E4,weak-independent-t0.20-n100-s4009,4009,100,0.2,weak,independent,16,64,156,635,branch_and_bound,ok,,1138,True,0.089101,,12005,,,,,1139.8411,1138,optimum,1.0
+E4,weak-independent-t0.20-n100-s4009,4009,100,0.2,weak,independent,16,64,156,635,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.081776,,,,,,9985200,1139.8411,1138,optimum,
+E4,weak-independent-t0.20-n100-s4009,4009,100,0.2,weak,independent,16,64,156,635,greedy_ratio,ok,,1016,False,0.000131,,,,,,,1139.8411,1138,optimum,0.892794
+E4,weak-independent-t0.20-n100-s4009,4009,100,0.2,weak,independent,16,64,156,635,greedy_scarcity,ok,,1127,False,0.000338,,,,,,,1139.8411,1138,optimum,0.990334
+E4,weak-independent-t0.20-n100-s4009,4009,100,0.2,weak,independent,16,64,156,635,local_search,ok,,1132,False,0.000389,,,4,,,,1139.8411,1138,optimum,0.994728
+E4,weak-independent-t0.20-n100-s4010,4010,100,0.2,weak,independent,16,64,154,607,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,1042.8223,1040,optimum,
+E4,weak-independent-t0.20-n100-s4010,4010,100,0.2,weak,independent,16,64,154,607,branch_and_bound,ok,,1040,True,0.065139,,9620,,,,,1042.8223,1040,optimum,1.0
+E4,weak-independent-t0.20-n100-s4010,4010,100,0.2,weak,independent,16,64,154,607,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.076373,,,,,,9424000,1042.8223,1040,optimum,
+E4,weak-independent-t0.20-n100-s4010,4010,100,0.2,weak,independent,16,64,154,607,greedy_ratio,ok,,1028,False,9.5e-05,,,,,,,1042.8223,1040,optimum,0.988462
+E4,weak-independent-t0.20-n100-s4010,4010,100,0.2,weak,independent,16,64,154,607,greedy_scarcity,ok,,1021,False,0.000296,,,,,,,1042.8223,1040,optimum,0.981731
+E4,weak-independent-t0.20-n100-s4010,4010,100,0.2,weak,independent,16,64,154,607,local_search,ok,,1028,False,0.000149,,,1,,,,1042.8223,1040,optimum,0.988462
+E4,weak-independent-t0.20-n100-s4011,4011,100,0.2,weak,independent,16,64,180,608,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,1211.0,1209,optimum,
+E4,weak-independent-t0.20-n100-s4011,4011,100,0.2,weak,independent,16,64,180,608,branch_and_bound,ok,,1209,True,0.050684,,7162,,,,,1211.0,1209,optimum,1.0
+E4,weak-independent-t0.20-n100-s4011,4011,100,0.2,weak,independent,16,64,180,608,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.067479,,,,,,11022900,1211.0,1209,optimum,
+E4,weak-independent-t0.20-n100-s4011,4011,100,0.2,weak,independent,16,64,180,608,greedy_ratio,ok,,1126,False,9.2e-05,,,,,,,1211.0,1209,optimum,0.931348
+E4,weak-independent-t0.20-n100-s4011,4011,100,0.2,weak,independent,16,64,180,608,greedy_scarcity,ok,,1200,False,0.000433,,,,,,,1211.0,1209,optimum,0.992556
+E4,weak-independent-t0.20-n100-s4011,4011,100,0.2,weak,independent,16,64,180,608,local_search,ok,,1199,False,0.000543,,,4,,,,1211.0,1209,optimum,0.991729
+E4,weak-independent-t0.20-n100-s4012,4012,100,0.2,weak,independent,16,64,175,684,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,1193.7471,1191,optimum,
+E4,weak-independent-t0.20-n100-s4012,4012,100,0.2,weak,independent,16,64,175,684,branch_and_bound,ok,,1191,True,0.02096,,3380,,,,,1193.7471,1191,optimum,1.0
+E4,weak-independent-t0.20-n100-s4012,4012,100,0.2,weak,independent,16,64,175,684,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.118365,,,,,,12056000,1193.7471,1191,optimum,
+E4,weak-independent-t0.20-n100-s4012,4012,100,0.2,weak,independent,16,64,175,684,greedy_ratio,ok,,1177,False,9.2e-05,,,,,,,1193.7471,1191,optimum,0.988245
+E4,weak-independent-t0.20-n100-s4012,4012,100,0.2,weak,independent,16,64,175,684,greedy_scarcity,ok,,1178,False,0.000305,,,,,,,1193.7471,1191,optimum,0.989085
+E4,weak-independent-t0.20-n100-s4012,4012,100,0.2,weak,independent,16,64,175,684,local_search,ok,,1178,False,0.000237,,,2,,,,1193.7471,1191,optimum,0.989085
+E4,weak-independent-t0.20-n100-s4013,4013,100,0.2,weak,independent,16,64,173,691,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,5e-06,,,,,,,1161.3383,1160,optimum,
+E4,weak-independent-t0.20-n100-s4013,4013,100,0.2,weak,independent,16,64,173,691,branch_and_bound,ok,,1160,True,0.043827,,6658,,,,,1161.3383,1160,optimum,1.0
+E4,weak-independent-t0.20-n100-s4013,4013,100,0.2,weak,independent,16,64,173,691,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.065634,,,,,,12040800,1161.3383,1160,optimum,
+E4,weak-independent-t0.20-n100-s4013,4013,100,0.2,weak,independent,16,64,173,691,greedy_ratio,ok,,1085,False,9.2e-05,,,,,,,1161.3383,1160,optimum,0.935345
+E4,weak-independent-t0.20-n100-s4013,4013,100,0.2,weak,independent,16,64,173,691,greedy_scarcity,ok,,1153,False,0.000324,,,,,,,1161.3383,1160,optimum,0.993966
+E4,weak-independent-t0.20-n100-s4013,4013,100,0.2,weak,independent,16,64,173,691,local_search,ok,,1159,False,0.000282,,,3,,,,1161.3383,1160,optimum,0.999138
+E4,weak-independent-t0.20-n100-s4014,4014,100,0.2,weak,independent,16,64,173,579,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,1143.1104,1142,optimum,
+E4,weak-independent-t0.20-n100-s4014,4014,100,0.2,weak,independent,16,64,173,579,branch_and_bound,ok,,1142,True,0.015784,,2256,,,,,1143.1104,1142,optimum,1.0
+E4,weak-independent-t0.20-n100-s4014,4014,100,0.2,weak,independent,16,64,173,579,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.043696,,,,,,10092000,1143.1104,1142,optimum,
+E4,weak-independent-t0.20-n100-s4014,4014,100,0.2,weak,independent,16,64,173,579,greedy_ratio,ok,,1116,False,9.8e-05,,,,,,,1143.1104,1142,optimum,0.977233
+E4,weak-independent-t0.20-n100-s4014,4014,100,0.2,weak,independent,16,64,173,579,greedy_scarcity,ok,,1122,False,0.000394,,,,,,,1143.1104,1142,optimum,0.982487
+E4,weak-independent-t0.20-n100-s4014,4014,100,0.2,weak,independent,16,64,173,579,local_search,ok,,1123,False,0.000383,,,3,,,,1143.1104,1142,optimum,0.983363
+E4,weak-independent-t0.20-n100-s4015,4015,100,0.2,weak,independent,16,64,158,608,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,1080.8718,1079,optimum,
+E4,weak-independent-t0.20-n100-s4015,4015,100,0.2,weak,independent,16,64,158,608,branch_and_bound,ok,,1079,True,0.090002,,11635,,,,,1080.8718,1079,optimum,1.0
+E4,weak-independent-t0.20-n100-s4015,4015,100,0.2,weak,independent,16,64,158,608,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.110942,,,,,,9683100,1080.8718,1079,optimum,
+E4,weak-independent-t0.20-n100-s4015,4015,100,0.2,weak,independent,16,64,158,608,greedy_ratio,ok,,1011,False,9.2e-05,,,,,,,1080.8718,1079,optimum,0.936979
+E4,weak-independent-t0.20-n100-s4015,4015,100,0.2,weak,independent,16,64,158,608,greedy_scarcity,ok,,1056,False,0.000365,,,,,,,1080.8718,1079,optimum,0.978684
+E4,weak-independent-t0.20-n100-s4015,4015,100,0.2,weak,independent,16,64,158,608,local_search,ok,,1078,False,0.000431,,,4,,,,1080.8718,1079,optimum,0.999073
+E4,weak-independent-t0.20-n100-s4016,4016,100,0.2,weak,independent,16,64,168,628,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,1183.9517,1182,optimum,
+E4,weak-independent-t0.20-n100-s4016,4016,100,0.2,weak,independent,16,64,168,628,branch_and_bound,ok,,1182,True,0.008212,,889,,,,,1183.9517,1182,optimum,1.0
+E4,weak-independent-t0.20-n100-s4016,4016,100,0.2,weak,independent,16,64,168,628,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.135653,,,,,,10630100,1183.9517,1182,optimum,
+E4,weak-independent-t0.20-n100-s4016,4016,100,0.2,weak,independent,16,64,168,628,greedy_ratio,ok,,1163,False,9.8e-05,,,,,,,1183.9517,1182,optimum,0.983926
+E4,weak-independent-t0.20-n100-s4016,4016,100,0.2,weak,independent,16,64,168,628,greedy_scarcity,ok,,1166,False,0.000407,,,,,,,1183.9517,1182,optimum,0.986464
+E4,weak-independent-t0.20-n100-s4016,4016,100,0.2,weak,independent,16,64,168,628,local_search,ok,,1177,False,0.000292,,,2,,,,1183.9517,1182,optimum,0.99577
+E4,weak-independent-t0.20-n100-s4017,4017,100,0.2,weak,independent,16,64,160,672,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,1183.8192,1181,optimum,
+E4,weak-independent-t0.20-n100-s4017,4017,100,0.2,weak,independent,16,64,160,672,branch_and_bound,ok,,1181,True,0.04712,,7835,,,,,1183.8192,1181,optimum,1.0
+E4,weak-independent-t0.20-n100-s4017,4017,100,0.2,weak,independent,16,64,160,672,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.096609,,,,,,10835300,1183.8192,1181,optimum,
+E4,weak-independent-t0.20-n100-s4017,4017,100,0.2,weak,independent,16,64,160,672,greedy_ratio,ok,,1130,False,9.3e-05,,,,,,,1183.8192,1181,optimum,0.956816
+E4,weak-independent-t0.20-n100-s4017,4017,100,0.2,weak,independent,16,64,160,672,greedy_scarcity,ok,,1152,False,0.000286,,,,,,,1183.8192,1181,optimum,0.975445
+E4,weak-independent-t0.20-n100-s4017,4017,100,0.2,weak,independent,16,64,160,672,local_search,ok,,1176,False,0.000336,,,4,,,,1183.8192,1181,optimum,0.995766
+E4,weak-independent-t0.20-n100-s4018,4018,100,0.2,weak,independent,16,64,180,706,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,1204.8805,1202,optimum,
+E4,weak-independent-t0.20-n100-s4018,4018,100,0.2,weak,independent,16,64,180,706,branch_and_bound,ok,,1202,True,0.03717,,4925,,,,,1204.8805,1202,optimum,1.0
+E4,weak-independent-t0.20-n100-s4018,4018,100,0.2,weak,independent,16,64,180,706,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.086004,,,,,,12796700,1204.8805,1202,optimum,
+E4,weak-independent-t0.20-n100-s4018,4018,100,0.2,weak,independent,16,64,180,706,greedy_ratio,ok,,1115,False,0.000105,,,,,,,1204.8805,1202,optimum,0.927621
+E4,weak-independent-t0.20-n100-s4018,4018,100,0.2,weak,independent,16,64,180,706,greedy_scarcity,ok,,1194,False,0.000342,,,,,,,1204.8805,1202,optimum,0.993344
+E4,weak-independent-t0.20-n100-s4018,4018,100,0.2,weak,independent,16,64,180,706,local_search,ok,,1196,False,0.000405,,,4,,,,1204.8805,1202,optimum,0.995008
+E4,weak-independent-t0.20-n100-s4019,4019,100,0.2,weak,independent,16,64,170,672,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,9e-06,,,,,,,1148.4787,1147,optimum,
+E4,weak-independent-t0.20-n100-s4019,4019,100,0.2,weak,independent,16,64,170,672,branch_and_bound,ok,,1147,True,0.094928,,14158,,,,,1148.4787,1147,optimum,1.0
+E4,weak-independent-t0.20-n100-s4019,4019,100,0.2,weak,independent,16,64,170,672,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.091674,,,,,,11508300,1148.4787,1147,optimum,
+E4,weak-independent-t0.20-n100-s4019,4019,100,0.2,weak,independent,16,64,170,672,greedy_ratio,ok,,1120,False,9.7e-05,,,,,,,1148.4787,1147,optimum,0.97646
+E4,weak-independent-t0.20-n100-s4019,4019,100,0.2,weak,independent,16,64,170,672,greedy_scarcity,ok,,1124,False,0.000398,,,,,,,1148.4787,1147,optimum,0.979948
+E4,weak-independent-t0.20-n100-s4019,4019,100,0.2,weak,independent,16,64,170,672,local_search,ok,,1144,False,0.000273,,,2,,,,1148.4787,1147,optimum,0.997384
+E4,weak-independent-t0.30-n100-s4000,4000,100,0.3,weak,independent,16,64,258,969,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,1930.9592,1928,optimum,
+E4,weak-independent-t0.30-n100-s4000,4000,100,0.3,weak,independent,16,64,258,969,branch_and_bound,ok,,1928,True,0.0162,,1985,,,,,1930.9592,1928,optimum,1.0
+E4,weak-independent-t0.30-n100-s4000,4000,100,0.3,weak,independent,16,64,258,969,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.126072,,,,,,25123000,1930.9592,1928,optimum,
+E4,weak-independent-t0.30-n100-s4000,4000,100,0.3,weak,independent,16,64,258,969,greedy_ratio,ok,,1914,False,9.8e-05,,,,,,,1930.9592,1928,optimum,0.992739
+E4,weak-independent-t0.30-n100-s4000,4000,100,0.3,weak,independent,16,64,258,969,greedy_scarcity,ok,,1906,False,0.000511,,,,,,,1930.9592,1928,optimum,0.988589
+E4,weak-independent-t0.30-n100-s4000,4000,100,0.3,weak,independent,16,64,258,969,local_search,ok,,1922,False,0.000344,,,2,,,,1930.9592,1928,optimum,0.996888
+E4,weak-independent-t0.30-n100-s4001,4001,100,0.3,weak,independent,16,64,259,982,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1e-05,,,,,,,1748.1171,1747,optimum,
+E4,weak-independent-t0.30-n100-s4001,4001,100,0.3,weak,independent,16,64,259,982,branch_and_bound,ok,,1747,True,0.01726,,2343,,,,,1748.1171,1747,optimum,1.0
+E4,weak-independent-t0.30-n100-s4001,4001,100,0.3,weak,independent,16,64,259,982,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.14534,,,,,,25558000,1748.1171,1747,optimum,
+E4,weak-independent-t0.30-n100-s4001,4001,100,0.3,weak,independent,16,64,259,982,greedy_ratio,ok,,1679,False,0.000106,,,,,,,1748.1171,1747,optimum,0.961076
+E4,weak-independent-t0.30-n100-s4001,4001,100,0.3,weak,independent,16,64,259,982,greedy_scarcity,ok,,1737,False,0.000472,,,,,,,1748.1171,1747,optimum,0.994276
+E4,weak-independent-t0.30-n100-s4001,4001,100,0.3,weak,independent,16,64,259,982,local_search,ok,,1740,False,0.00038,,,3,,,,1748.1171,1747,optimum,0.995993
+E4,weak-independent-t0.30-n100-s4002,4002,100,0.3,weak,independent,16,64,253,1010,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,1731.4468,1728,optimum,
+E4,weak-independent-t0.30-n100-s4002,4002,100,0.3,weak,independent,16,64,253,1010,branch_and_bound,ok,,1728,True,0.007998,,830,,,,,1731.4468,1728,optimum,1.0
+E4,weak-independent-t0.30-n100-s4002,4002,100,0.3,weak,independent,16,64,253,1010,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.15507,,,,,,25679400,1731.4468,1728,optimum,
+E4,weak-independent-t0.30-n100-s4002,4002,100,0.3,weak,independent,16,64,253,1010,greedy_ratio,ok,,1708,False,0.000107,,,,,,,1731.4468,1728,optimum,0.988426
+E4,weak-independent-t0.30-n100-s4002,4002,100,0.3,weak,independent,16,64,253,1010,greedy_scarcity,ok,,1714,False,0.000438,,,,,,,1731.4468,1728,optimum,0.991898
+E4,weak-independent-t0.30-n100-s4002,4002,100,0.3,weak,independent,16,64,253,1010,local_search,ok,,1708,False,0.000194,,,1,,,,1731.4468,1728,optimum,0.988426
+E4,weak-independent-t0.30-n100-s4003,4003,100,0.3,weak,independent,16,64,258,1019,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,9e-06,,,,,,,1784.267,1781,optimum,
+E4,weak-independent-t0.30-n100-s4003,4003,100,0.3,weak,independent,16,64,258,1019,branch_and_bound,ok,,1781,True,0.01334,,1649,,,,,1784.267,1781,optimum,1.0
+E4,weak-independent-t0.30-n100-s4003,4003,100,0.3,weak,independent,16,64,258,1019,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.177521,,,,,,26418000,1784.267,1781,optimum,
+E4,weak-independent-t0.30-n100-s4003,4003,100,0.3,weak,independent,16,64,258,1019,greedy_ratio,ok,,1769,False,9.8e-05,,,,,,,1784.267,1781,optimum,0.993262
+E4,weak-independent-t0.30-n100-s4003,4003,100,0.3,weak,independent,16,64,258,1019,greedy_scarcity,ok,,1779,False,0.000497,,,,,,,1784.267,1781,optimum,0.998877
+E4,weak-independent-t0.30-n100-s4003,4003,100,0.3,weak,independent,16,64,258,1019,local_search,ok,,1769,False,0.000209,,,1,,,,1784.267,1781,optimum,0.993262
+E4,weak-independent-t0.30-n100-s4004,4004,100,0.3,weak,independent,16,64,252,1027,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,1717.5827,1716,optimum,
+E4,weak-independent-t0.30-n100-s4004,4004,100,0.3,weak,independent,16,64,252,1027,branch_and_bound,ok,,1716,True,0.013373,,1579,,,,,1717.5827,1716,optimum,1.0
+E4,weak-independent-t0.30-n100-s4004,4004,100,0.3,weak,independent,16,64,252,1027,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.108804,,,,,,26008400,1717.5827,1716,optimum,
+E4,weak-independent-t0.30-n100-s4004,4004,100,0.3,weak,independent,16,64,252,1027,greedy_ratio,ok,,1683,False,9.6e-05,,,,,,,1717.5827,1716,optimum,0.980769
+E4,weak-independent-t0.30-n100-s4004,4004,100,0.3,weak,independent,16,64,252,1027,greedy_scarcity,ok,,1697,False,0.000422,,,,,,,1717.5827,1716,optimum,0.988928
+E4,weak-independent-t0.30-n100-s4004,4004,100,0.3,weak,independent,16,64,252,1027,local_search,ok,,1713,False,0.000382,,,3,,,,1717.5827,1716,optimum,0.998252
+E4,weak-independent-t0.30-n100-s4005,4005,100,0.3,weak,independent,16,64,224,958,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,5e-06,,,,,,,1757.4932,1757,optimum,
+E4,weak-independent-t0.30-n100-s4005,4005,100,0.3,weak,independent,16,64,224,958,branch_and_bound,ok,,1757,True,0.002419,,186,,,,,1757.4932,1757,optimum,1.0
+E4,weak-independent-t0.30-n100-s4005,4005,100,0.3,weak,independent,16,64,224,958,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.166828,,,,,,21577500,1757.4932,1757,optimum,
+E4,weak-independent-t0.30-n100-s4005,4005,100,0.3,weak,independent,16,64,224,958,greedy_ratio,ok,,1750,False,0.000106,,,,,,,1757.4932,1757,optimum,0.996016
+E4,weak-independent-t0.30-n100-s4005,4005,100,0.3,weak,independent,16,64,224,958,greedy_scarcity,ok,,1735,False,0.000509,,,,,,,1757.4932,1757,optimum,0.987479
+E4,weak-independent-t0.30-n100-s4005,4005,100,0.3,weak,independent,16,64,224,958,local_search,ok,,1750,False,0.000195,,,1,,,,1757.4932,1757,optimum,0.996016
+E4,weak-independent-t0.30-n100-s4006,4006,100,0.3,weak,independent,16,64,249,923,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1.7e-05,,,,,,,1609.436,1609,optimum,
+E4,weak-independent-t0.30-n100-s4006,4006,100,0.3,weak,independent,16,64,249,923,branch_and_bound,ok,,1609,True,0.004701,,521,,,,,1609.436,1609,optimum,1.0
+E4,weak-independent-t0.30-n100-s4006,4006,100,0.3,weak,independent,16,64,249,923,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.090896,,,,,,23100000,1609.436,1609,optimum,
+E4,weak-independent-t0.30-n100-s4006,4006,100,0.3,weak,independent,16,64,249,923,greedy_ratio,ok,,1580,False,9.5e-05,,,,,,,1609.436,1609,optimum,0.981976
+E4,weak-independent-t0.30-n100-s4006,4006,100,0.3,weak,independent,16,64,249,923,greedy_scarcity,ok,,1590,False,0.000459,,,,,,,1609.436,1609,optimum,0.988191
+E4,weak-independent-t0.30-n100-s4006,4006,100,0.3,weak,independent,16,64,249,923,local_search,ok,,1604,False,0.000285,,,2,,,,1609.436,1609,optimum,0.996892
+E4,weak-independent-t0.30-n100-s4007,4007,100,0.3,weak,independent,16,64,255,1010,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,1785.9365,1784,optimum,
+E4,weak-independent-t0.30-n100-s4007,4007,100,0.3,weak,independent,16,64,255,1010,branch_and_bound,ok,,1784,True,0.019887,,2358,,,,,1785.9365,1784,optimum,1.0
+E4,weak-independent-t0.30-n100-s4007,4007,100,0.3,weak,independent,16,64,255,1010,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.13377,,,,,,25881600,1785.9365,1784,optimum,
+E4,weak-independent-t0.30-n100-s4007,4007,100,0.3,weak,independent,16,64,255,1010,greedy_ratio,ok,,1775,False,0.0001,,,,,,,1785.9365,1784,optimum,0.994955
+E4,weak-independent-t0.30-n100-s4007,4007,100,0.3,weak,independent,16,64,255,1010,greedy_scarcity,ok,,1763,False,0.000528,,,,,,,1785.9365,1784,optimum,0.988229
+E4,weak-independent-t0.30-n100-s4007,4007,100,0.3,weak,independent,16,64,255,1010,local_search,ok,,1775,False,0.00021,,,1,,,,1785.9365,1784,optimum,0.994955
+E4,weak-independent-t0.30-n100-s4008,4008,100,0.3,weak,independent,16,64,267,886,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,1718.0513,1716,optimum,
+E4,weak-independent-t0.30-n100-s4008,4008,100,0.3,weak,independent,16,64,267,886,branch_and_bound,ok,,1716,True,0.01285,,1763,,,,,1718.0513,1716,optimum,1.0
+E4,weak-independent-t0.30-n100-s4008,4008,100,0.3,weak,independent,16,64,267,886,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.076019,,,,,,23771600,1718.0513,1716,optimum,
+E4,weak-independent-t0.30-n100-s4008,4008,100,0.3,weak,independent,16,64,267,886,greedy_ratio,ok,,1701,False,9.8e-05,,,,,,,1718.0513,1716,optimum,0.991259
+E4,weak-independent-t0.30-n100-s4008,4008,100,0.3,weak,independent,16,64,267,886,greedy_scarcity,ok,,1703,False,0.000433,,,,,,,1718.0513,1716,optimum,0.992424
+E4,weak-independent-t0.30-n100-s4008,4008,100,0.3,weak,independent,16,64,267,886,local_search,ok,,1701,False,0.000182,,,1,,,,1718.0513,1716,optimum,0.991259
+E4,weak-independent-t0.30-n100-s4009,4009,100,0.3,weak,independent,16,64,234,953,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,1685.2203,1684,optimum,
+E4,weak-independent-t0.30-n100-s4009,4009,100,0.3,weak,independent,16,64,234,953,branch_and_bound,ok,,1684,True,0.039223,,4722,,,,,1685.2203,1684,optimum,1.0
+E4,weak-independent-t0.30-n100-s4009,4009,100,0.3,weak,independent,16,64,234,953,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.154065,,,,,,22419000,1685.2203,1684,optimum,
+E4,weak-independent-t0.30-n100-s4009,4009,100,0.3,weak,independent,16,64,234,953,greedy_ratio,ok,,1526,False,9.9e-05,,,,,,,1685.2203,1684,optimum,0.906176
+E4,weak-independent-t0.30-n100-s4009,4009,100,0.3,weak,independent,16,64,234,953,greedy_scarcity,ok,,1674,False,0.000482,,,,,,,1685.2203,1684,optimum,0.994062
+E4,weak-independent-t0.30-n100-s4009,4009,100,0.3,weak,independent,16,64,234,953,local_search,ok,,1670,False,0.000547,,,5,,,,1685.2203,1684,optimum,0.991686
+E4,weak-independent-t0.30-n100-s4010,4010,100,0.3,weak,independent,16,64,231,910,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,1534.5184,1531,optimum,
+E4,weak-independent-t0.30-n100-s4010,4010,100,0.3,weak,independent,16,64,231,910,branch_and_bound,ok,,1531,True,0.843562,,107819,,,,,1534.5184,1531,optimum,1.0
+E4,weak-independent-t0.30-n100-s4010,4010,100,0.3,weak,independent,16,64,231,910,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.121594,,,,,,21135200,1534.5184,1531,optimum,
+E4,weak-independent-t0.30-n100-s4010,4010,100,0.3,weak,independent,16,64,231,910,greedy_ratio,ok,,1484,False,9.7e-05,,,,,,,1534.5184,1531,optimum,0.969301
+E4,weak-independent-t0.30-n100-s4010,4010,100,0.3,weak,independent,16,64,231,910,greedy_scarcity,ok,,1513,False,0.000434,,,,,,,1534.5184,1531,optimum,0.988243
+E4,weak-independent-t0.30-n100-s4010,4010,100,0.3,weak,independent,16,64,231,910,local_search,ok,,1526,False,0.000392,,,3,,,,1534.5184,1531,optimum,0.996734
+E4,weak-independent-t0.30-n100-s4011,4011,100,0.3,weak,independent,16,64,270,913,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,1778.3597,1777,optimum,
+E4,weak-independent-t0.30-n100-s4011,4011,100,0.3,weak,independent,16,64,270,913,branch_and_bound,ok,,1777,True,0.771456,,90737,,,,,1778.3597,1777,optimum,1.0
+E4,weak-independent-t0.30-n100-s4011,4011,100,0.3,weak,independent,16,64,270,913,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.12295,,,,,,24769400,1778.3597,1777,optimum,
+E4,weak-independent-t0.30-n100-s4011,4011,100,0.3,weak,independent,16,64,270,913,greedy_ratio,ok,,1632,False,9.9e-05,,,,,,,1778.3597,1777,optimum,0.918402
+E4,weak-independent-t0.30-n100-s4011,4011,100,0.3,weak,independent,16,64,270,913,greedy_scarcity,ok,,1771,False,0.000539,,,,,,,1778.3597,1777,optimum,0.996624
+E4,weak-independent-t0.30-n100-s4011,4011,100,0.3,weak,independent,16,64,270,913,local_search,ok,,1766,False,0.000865,,,6,,,,1778.3597,1777,optimum,0.99381
+E4,weak-independent-t0.30-n100-s4012,4012,100,0.3,weak,independent,16,64,262,1027,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1.1e-05,,,,,,,1762.6854,1760,optimum,
+E4,weak-independent-t0.30-n100-s4012,4012,100,0.3,weak,independent,16,64,262,1027,branch_and_bound,ok,,1760,True,0.026002,,3808,,,,,1762.6854,1760,optimum,1.0
+E4,weak-independent-t0.30-n100-s4012,4012,100,0.3,weak,independent,16,64,262,1027,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.098232,,,,,,27036400,1762.6854,1760,optimum,
+E4,weak-independent-t0.30-n100-s4012,4012,100,0.3,weak,independent,16,64,262,1027,greedy_ratio,ok,,1731,False,9.4e-05,,,,,,,1762.6854,1760,optimum,0.983523
+E4,weak-independent-t0.30-n100-s4012,4012,100,0.3,weak,independent,16,64,262,1027,greedy_scarcity,ok,,1732,False,0.000422,,,,,,,1762.6854,1760,optimum,0.984091
+E4,weak-independent-t0.30-n100-s4012,4012,100,0.3,weak,independent,16,64,262,1027,local_search,ok,,1736,False,0.000295,,,2,,,,1762.6854,1760,optimum,0.986364
+E4,weak-independent-t0.30-n100-s4013,4013,100,0.3,weak,independent,16,64,260,1037,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,5e-06,,,,,,,1724.8528,1723,optimum,
+E4,weak-independent-t0.30-n100-s4013,4013,100,0.3,weak,independent,16,64,260,1037,branch_and_bound,ok,,1723,True,0.036958,,5106,,,,,1724.8528,1723,optimum,1.0
+E4,weak-independent-t0.30-n100-s4013,4013,100,0.3,weak,independent,16,64,260,1037,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.115316,,,,,,27091800,1724.8528,1723,optimum,
+E4,weak-independent-t0.30-n100-s4013,4013,100,0.3,weak,independent,16,64,260,1037,greedy_ratio,ok,,1706,False,0.000122,,,,,,,1724.8528,1723,optimum,0.990133
+E4,weak-independent-t0.30-n100-s4013,4013,100,0.3,weak,independent,16,64,260,1037,greedy_scarcity,ok,,1706,False,0.000448,,,,,,,1724.8528,1723,optimum,0.990133
+E4,weak-independent-t0.30-n100-s4013,4013,100,0.3,weak,independent,16,64,260,1037,local_search,ok,,1721,False,0.000282,,,2,,,,1724.8528,1723,optimum,0.998839
+E4,weak-independent-t0.30-n100-s4014,4014,100,0.3,weak,independent,16,64,260,869,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,1689.8812,1689,optimum,
+E4,weak-independent-t0.30-n100-s4014,4014,100,0.3,weak,independent,16,64,260,869,branch_and_bound,ok,,1689,True,0.005464,,577,,,,,1689.8812,1689,optimum,1.0
+E4,weak-independent-t0.30-n100-s4014,4014,100,0.3,weak,independent,16,64,260,869,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.184385,,,,,,22707000,1689.8812,1689,optimum,
+E4,weak-independent-t0.30-n100-s4014,4014,100,0.3,weak,independent,16,64,260,869,greedy_ratio,ok,,1683,False,0.000104,,,,,,,1689.8812,1689,optimum,0.996448
+E4,weak-independent-t0.30-n100-s4014,4014,100,0.3,weak,independent,16,64,260,869,greedy_scarcity,ok,,1671,False,0.000467,,,,,,,1689.8812,1689,optimum,0.989343
+E4,weak-independent-t0.30-n100-s4014,4014,100,0.3,weak,independent,16,64,260,869,local_search,ok,,1683,False,0.000195,,,1,,,,1689.8812,1689,optimum,0.996448
+E4,weak-independent-t0.30-n100-s4015,4015,100,0.3,weak,independent,16,64,238,912,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,1608.7273,1607,optimum,
+E4,weak-independent-t0.30-n100-s4015,4015,100,0.3,weak,independent,16,64,238,912,branch_and_bound,ok,,1607,True,0.053363,,6213,,,,,1608.7273,1607,optimum,1.0
+E4,weak-independent-t0.30-n100-s4015,4015,100,0.3,weak,independent,16,64,238,912,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.126236,,,,,,21820700,1608.7273,1607,optimum,
+E4,weak-independent-t0.30-n100-s4015,4015,100,0.3,weak,independent,16,64,238,912,greedy_ratio,ok,,1540,False,0.000101,,,,,,,1608.7273,1607,optimum,0.958307
+E4,weak-independent-t0.30-n100-s4015,4015,100,0.3,weak,independent,16,64,238,912,greedy_scarcity,ok,,1590,False,0.000529,,,,,,,1608.7273,1607,optimum,0.989421
+E4,weak-independent-t0.30-n100-s4015,4015,100,0.3,weak,independent,16,64,238,912,local_search,ok,,1596,False,0.000397,,,3,,,,1608.7273,1607,optimum,0.993155
+E4,weak-independent-t0.30-n100-s4016,4016,100,0.3,weak,independent,16,64,252,942,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,5e-06,,,,,,,1753.1818,1750,optimum,
+E4,weak-independent-t0.30-n100-s4016,4016,100,0.3,weak,independent,16,64,252,942,branch_and_bound,ok,,1750,True,0.03247,,3622,,,,,1753.1818,1750,optimum,1.0
+E4,weak-independent-t0.30-n100-s4016,4016,100,0.3,weak,independent,16,64,252,942,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.134437,,,,,,23857900,1753.1818,1750,optimum,
+E4,weak-independent-t0.30-n100-s4016,4016,100,0.3,weak,independent,16,64,252,942,greedy_ratio,ok,,1741,False,0.000102,,,,,,,1753.1818,1750,optimum,0.994857
+E4,weak-independent-t0.30-n100-s4016,4016,100,0.3,weak,independent,16,64,252,942,greedy_scarcity,ok,,1729,False,0.000534,,,,,,,1753.1818,1750,optimum,0.988
+E4,weak-independent-t0.30-n100-s4016,4016,100,0.3,weak,independent,16,64,252,942,local_search,ok,,1741,False,0.000213,,,1,,,,1753.1818,1750,optimum,0.994857
+E4,weak-independent-t0.30-n100-s4017,4017,100,0.3,weak,independent,16,64,240,1008,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,1747.7663,1745,optimum,
+E4,weak-independent-t0.30-n100-s4017,4017,100,0.3,weak,independent,16,64,240,1008,branch_and_bound,ok,,1745,True,0.172401,,23179,,,,,1747.7663,1745,optimum,1.0
+E4,weak-independent-t0.30-n100-s4017,4017,100,0.3,weak,independent,16,64,240,1008,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.145436,,,,,,24316900,1747.7663,1745,optimum,
+E4,weak-independent-t0.30-n100-s4017,4017,100,0.3,weak,independent,16,64,240,1008,greedy_ratio,ok,,1677,False,9.8e-05,,,,,,,1747.7663,1745,optimum,0.961032
+E4,weak-independent-t0.30-n100-s4017,4017,100,0.3,weak,independent,16,64,240,1008,greedy_scarcity,ok,,1732,False,0.000404,,,,,,,1747.7663,1745,optimum,0.99255
+E4,weak-independent-t0.30-n100-s4017,4017,100,0.3,weak,independent,16,64,240,1008,local_search,ok,,1733,False,0.000507,,,5,,,,1747.7663,1745,optimum,0.993123
+E4,weak-independent-t0.30-n100-s4018,4018,100,0.3,weak,independent,16,64,270,1059,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,1768.2,1766,optimum,
+E4,weak-independent-t0.30-n100-s4018,4018,100,0.3,weak,independent,16,64,270,1059,branch_and_bound,ok,,1766,True,0.197603,,22651,,,,,1768.2,1766,optimum,1.0
+E4,weak-independent-t0.30-n100-s4018,4018,100,0.3,weak,independent,16,64,270,1059,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.201483,,,,,,28726000,1768.2,1766,optimum,
+E4,weak-independent-t0.30-n100-s4018,4018,100,0.3,weak,independent,16,64,270,1059,greedy_ratio,ok,,1680,False,0.000102,,,,,,,1768.2,1766,optimum,0.951302
+E4,weak-independent-t0.30-n100-s4018,4018,100,0.3,weak,independent,16,64,270,1059,greedy_scarcity,ok,,1749,False,0.000483,,,,,,,1768.2,1766,optimum,0.990374
+E4,weak-independent-t0.30-n100-s4018,4018,100,0.3,weak,independent,16,64,270,1059,local_search,ok,,1760,False,0.000506,,,4,,,,1768.2,1766,optimum,0.996602
+E4,weak-independent-t0.30-n100-s4019,4019,100,0.3,weak,independent,16,64,255,1008,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,1698.8144,1696,optimum,
+E4,weak-independent-t0.30-n100-s4019,4019,100,0.3,weak,independent,16,64,255,1008,branch_and_bound,ok,,1696,True,0.357647,,45453,,,,,1698.8144,1696,optimum,1.0
+E4,weak-independent-t0.30-n100-s4019,4019,100,0.3,weak,independent,16,64,255,1008,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.15997,,,,,,25830400,1698.8144,1696,optimum,
+E4,weak-independent-t0.30-n100-s4019,4019,100,0.3,weak,independent,16,64,255,1008,greedy_ratio,ok,,1687,False,0.000104,,,,,,,1698.8144,1696,optimum,0.994693
+E4,weak-independent-t0.30-n100-s4019,4019,100,0.3,weak,independent,16,64,255,1008,greedy_scarcity,ok,,1685,False,0.000514,,,,,,,1698.8144,1696,optimum,0.993514
+E4,weak-independent-t0.30-n100-s4019,4019,100,0.3,weak,independent,16,64,255,1008,local_search,ok,,1691,False,0.000483,,,3,,,,1698.8144,1696,optimum,0.997052
+E4,weak-independent-t0.40-n100-s4000,4000,100,0.4,weak,independent,16,64,345,1292,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1e-05,,,,,,,2539.3864,2538,optimum,
+E4,weak-independent-t0.40-n100-s4000,4000,100,0.4,weak,independent,16,64,345,1292,branch_and_bound,ok,,2538,True,0.002307,,117,,,,,2539.3864,2538,optimum,1.0
+E4,weak-independent-t0.40-n100-s4000,4000,100,0.4,weak,independent,16,64,345,1292,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.13893,,,,,,44737800,2539.3864,2538,optimum,
+E4,weak-independent-t0.40-n100-s4000,4000,100,0.4,weak,independent,16,64,345,1292,greedy_ratio,ok,,2523,False,0.000104,,,,,,,2539.3864,2538,optimum,0.99409
+E4,weak-independent-t0.40-n100-s4000,4000,100,0.4,weak,independent,16,64,345,1292,greedy_scarcity,ok,,2538,False,0.000579,,,,,,,2539.3864,2538,optimum,1.0
+E4,weak-independent-t0.40-n100-s4000,4000,100,0.4,weak,independent,16,64,345,1292,local_search,ok,,2524,False,0.000381,,,2,,,,2539.3864,2538,optimum,0.994484
+E4,weak-independent-t0.40-n100-s4001,4001,100,0.4,weak,independent,16,64,346,1310,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,2307.532,2305,optimum,
+E4,weak-independent-t0.40-n100-s4001,4001,100,0.4,weak,independent,16,64,346,1310,branch_and_bound,ok,,2305,True,0.020658,,2530,,,,,2307.532,2305,optimum,1.0
+E4,weak-independent-t0.40-n100-s4001,4001,100,0.4,weak,independent,16,64,346,1310,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.108353,,,,,,45491700,2307.532,2305,optimum,
+E4,weak-independent-t0.40-n100-s4001,4001,100,0.4,weak,independent,16,64,346,1310,greedy_ratio,ok,,2287,False,0.000106,,,,,,,2307.532,2305,optimum,0.992191
+E4,weak-independent-t0.40-n100-s4001,4001,100,0.4,weak,independent,16,64,346,1310,greedy_scarcity,ok,,2294,False,0.000587,,,,,,,2307.532,2305,optimum,0.995228
+E4,weak-independent-t0.40-n100-s4001,4001,100,0.4,weak,independent,16,64,346,1310,local_search,ok,,2288,False,0.000369,,,2,,,,2307.532,2305,optimum,0.992625
+E4,weak-independent-t0.40-n100-s4002,4002,100,0.4,weak,independent,16,64,337,1347,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,2259.3422,2257,optimum,
+E4,weak-independent-t0.40-n100-s4002,4002,100,0.4,weak,independent,16,64,337,1347,branch_and_bound,ok,,2257,True,0.006094,,502,,,,,2259.3422,2257,optimum,1.0
+E4,weak-independent-t0.40-n100-s4002,4002,100,0.4,weak,independent,16,64,337,1347,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.152653,,,,,,45562400,2259.3422,2257,optimum,
+E4,weak-independent-t0.40-n100-s4002,4002,100,0.4,weak,independent,16,64,337,1347,greedy_ratio,ok,,2232,False,0.000117,,,,,,,2259.3422,2257,optimum,0.988923
+E4,weak-independent-t0.40-n100-s4002,4002,100,0.4,weak,independent,16,64,337,1347,greedy_scarcity,ok,,2232,False,0.000659,,,,,,,2259.3422,2257,optimum,0.988923
+E4,weak-independent-t0.40-n100-s4002,4002,100,0.4,weak,independent,16,64,337,1347,local_search,ok,,2241,False,0.000363,,,2,,,,2259.3422,2257,optimum,0.992911
+E4,weak-independent-t0.40-n100-s4003,4003,100,0.4,weak,independent,16,64,344,1359,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1.2e-05,,,,,,,2344.1172,2342,optimum,
+E4,weak-independent-t0.40-n100-s4003,4003,100,0.4,weak,independent,16,64,344,1359,branch_and_bound,ok,,2342,True,0.015551,,1835,,,,,2344.1172,2342,optimum,1.0
+E4,weak-independent-t0.40-n100-s4003,4003,100,0.4,weak,independent,16,64,344,1359,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.111957,,,,,,46920000,2344.1172,2342,optimum,
+E4,weak-independent-t0.40-n100-s4003,4003,100,0.4,weak,independent,16,64,344,1359,greedy_ratio,ok,,2326,False,0.000161,,,,,,,2344.1172,2342,optimum,0.993168
+E4,weak-independent-t0.40-n100-s4003,4003,100,0.4,weak,independent,16,64,344,1359,greedy_scarcity,ok,,2323,False,0.00072,,,,,,,2344.1172,2342,optimum,0.991887
+E4,weak-independent-t0.40-n100-s4003,4003,100,0.4,weak,independent,16,64,344,1359,local_search,ok,,2333,False,0.000367,,,2,,,,2344.1172,2342,optimum,0.996157
+E4,weak-independent-t0.40-n100-s4004,4004,100,0.4,weak,independent,16,64,336,1370,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,2260.8075,2260,optimum,
+E4,weak-independent-t0.40-n100-s4004,4004,100,0.4,weak,independent,16,64,336,1370,branch_and_bound,ok,,2260,True,0.01138,,1283,,,,,2260.8075,2260,optimum,1.0
+E4,weak-independent-t0.40-n100-s4004,4004,100,0.4,weak,independent,16,64,336,1370,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.117207,,,,,,46202700,2260.8075,2260,optimum,
+E4,weak-independent-t0.40-n100-s4004,4004,100,0.4,weak,independent,16,64,336,1370,greedy_ratio,ok,,2170,False,0.000106,,,,,,,2260.8075,2260,optimum,0.960177
+E4,weak-independent-t0.40-n100-s4004,4004,100,0.4,weak,independent,16,64,336,1370,greedy_scarcity,ok,,2254,False,0.000721,,,,,,,2260.8075,2260,optimum,0.997345
+E4,weak-independent-t0.40-n100-s4004,4004,100,0.4,weak,independent,16,64,336,1370,local_search,ok,,2250,False,0.000577,,,4,,,,2260.8075,2260,optimum,0.995575
+E4,weak-independent-t0.40-n100-s4005,4005,100,0.4,weak,independent,16,64,299,1278,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,2293.4302,2291,optimum,
+E4,weak-independent-t0.40-n100-s4005,4005,100,0.4,weak,independent,16,64,299,1278,branch_and_bound,ok,,2291,True,0.010582,,1252,,,,,2293.4302,2291,optimum,1.0
+E4,weak-independent-t0.40-n100-s4005,4005,100,0.4,weak,independent,16,64,299,1278,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.083541,,,,,,38370000,2293.4302,2291,optimum,
+E4,weak-independent-t0.40-n100-s4005,4005,100,0.4,weak,independent,16,64,299,1278,greedy_ratio,ok,,2281,False,0.000111,,,,,,,2293.4302,2291,optimum,0.995635
+E4,weak-independent-t0.40-n100-s4005,4005,100,0.4,weak,independent,16,64,299,1278,greedy_scarcity,ok,,2277,False,0.000607,,,,,,,2293.4302,2291,optimum,0.993889
+E4,weak-independent-t0.40-n100-s4005,4005,100,0.4,weak,independent,16,64,299,1278,local_search,ok,,2281,False,0.000215,,,1,,,,2293.4302,2291,optimum,0.995635
+E4,weak-independent-t0.40-n100-s4006,4006,100,0.4,weak,independent,16,64,332,1231,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,2118.9653,2117,optimum,
+E4,weak-independent-t0.40-n100-s4006,4006,100,0.4,weak,independent,16,64,332,1231,branch_and_bound,ok,,2117,True,0.012176,,1364,,,,,2118.9653,2117,optimum,1.0
+E4,weak-independent-t0.40-n100-s4006,4006,100,0.4,weak,independent,16,64,332,1231,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.120519,,,,,,41025600,2118.9653,2117,optimum,
+E4,weak-independent-t0.40-n100-s4006,4006,100,0.4,weak,independent,16,64,332,1231,greedy_ratio,ok,,2108,False,0.000103,,,,,,,2118.9653,2117,optimum,0.995749
+E4,weak-independent-t0.40-n100-s4006,4006,100,0.4,weak,independent,16,64,332,1231,greedy_scarcity,ok,,2103,False,0.000554,,,,,,,2118.9653,2117,optimum,0.993387
+E4,weak-independent-t0.40-n100-s4006,4006,100,0.4,weak,independent,16,64,332,1231,local_search,ok,,2108,False,0.000204,,,1,,,,2118.9653,2117,optimum,0.995749
+E4,weak-independent-t0.40-n100-s4007,4007,100,0.4,weak,independent,16,64,340,1346,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,2344.7544,2342,optimum,
+E4,weak-independent-t0.40-n100-s4007,4007,100,0.4,weak,independent,16,64,340,1346,branch_and_bound,ok,,2342,True,0.036559,,4605,,,,,2344.7544,2342,optimum,1.0
+E4,weak-independent-t0.40-n100-s4007,4007,100,0.4,weak,independent,16,64,340,1346,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.139719,,,,,,45932700,2344.7544,2342,optimum,
+E4,weak-independent-t0.40-n100-s4007,4007,100,0.4,weak,independent,16,64,340,1346,greedy_ratio,ok,,2328,False,0.000104,,,,,,,2344.7544,2342,optimum,0.994022
+E4,weak-independent-t0.40-n100-s4007,4007,100,0.4,weak,independent,16,64,340,1346,greedy_scarcity,ok,,2331,False,0.000624,,,,,,,2344.7544,2342,optimum,0.995303
+E4,weak-independent-t0.40-n100-s4007,4007,100,0.4,weak,independent,16,64,340,1346,local_search,ok,,2337,False,0.000371,,,2,,,,2344.7544,2342,optimum,0.997865
+E4,weak-independent-t0.40-n100-s4008,4008,100,0.4,weak,independent,16,64,356,1182,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,2255.1987,2252,optimum,
+E4,weak-independent-t0.40-n100-s4008,4008,100,0.4,weak,independent,16,64,356,1182,branch_and_bound,ok,,2252,True,0.022388,,2830,,,,,2255.1987,2252,optimum,1.0
+E4,weak-independent-t0.40-n100-s4008,4008,100,0.4,weak,independent,16,64,356,1182,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.166923,,,,,,42233100,2255.1987,2252,optimum,
+E4,weak-independent-t0.40-n100-s4008,4008,100,0.4,weak,independent,16,64,356,1182,greedy_ratio,ok,,2243,False,0.000115,,,,,,,2255.1987,2252,optimum,0.996004
+E4,weak-independent-t0.40-n100-s4008,4008,100,0.4,weak,independent,16,64,356,1182,greedy_scarcity,ok,,2247,False,0.000559,,,,,,,2255.1987,2252,optimum,0.99778
+E4,weak-independent-t0.40-n100-s4008,4008,100,0.4,weak,independent,16,64,356,1182,local_search,ok,,2247,False,0.000355,,,2,,,,2255.1987,2252,optimum,0.99778
+E4,weak-independent-t0.40-n100-s4009,4009,100,0.4,weak,independent,16,64,312,1271,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,2212.9913,2211,optimum,
+E4,weak-independent-t0.40-n100-s4009,4009,100,0.4,weak,independent,16,64,312,1271,branch_and_bound,ok,,2211,True,0.024278,,2554,,,,,2212.9913,2211,optimum,1.0
+E4,weak-independent-t0.40-n100-s4009,4009,100,0.4,weak,independent,16,64,312,1271,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.11121,,,,,,39813600,2212.9913,2211,optimum,
+E4,weak-independent-t0.40-n100-s4009,4009,100,0.4,weak,independent,16,64,312,1271,greedy_ratio,ok,,2092,False,0.000101,,,,,,,2212.9913,2211,optimum,0.946178
+E4,weak-independent-t0.40-n100-s4009,4009,100,0.4,weak,independent,16,64,312,1271,greedy_scarcity,ok,,2207,False,0.000565,,,,,,,2212.9913,2211,optimum,0.998191
+E4,weak-independent-t0.40-n100-s4009,4009,100,0.4,weak,independent,16,64,312,1271,local_search,ok,,2206,False,0.000661,,,4,,,,2212.9913,2211,optimum,0.997739
+E4,weak-independent-t0.40-n100-s4010,4010,100,0.4,weak,independent,16,64,308,1214,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,2008.3412,2006,optimum,
+E4,weak-independent-t0.40-n100-s4010,4010,100,0.4,weak,independent,16,64,308,1214,branch_and_bound,ok,,2006,True,5.987083,,570427,,,,,2008.3412,2006,optimum,1.0
+E4,weak-independent-t0.40-n100-s4010,4010,100,0.4,weak,independent,16,64,308,1214,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.122744,,,,,,37543500,2008.3412,2006,optimum,
+E4,weak-independent-t0.40-n100-s4010,4010,100,0.4,weak,independent,16,64,308,1214,greedy_ratio,ok,,1943,False,0.000117,,,,,,,2008.3412,2006,optimum,0.968594
+E4,weak-independent-t0.40-n100-s4010,4010,100,0.4,weak,independent,16,64,308,1214,greedy_scarcity,ok,,1995,False,0.000556,,,,,,,2008.3412,2006,optimum,0.994516
+E4,weak-independent-t0.40-n100-s4010,4010,100,0.4,weak,independent,16,64,308,1214,local_search,ok,,1988,False,0.000495,,,3,,,,2008.3412,2006,optimum,0.991027
+E4,weak-independent-t0.40-n100-s4011,4011,100,0.4,weak,independent,16,64,360,1217,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,2333.8199,2332,optimum,
+E4,weak-independent-t0.40-n100-s4011,4011,100,0.4,weak,independent,16,64,360,1217,branch_and_bound,ok,,2332,True,1.608544,,161321,,,,,2333.8199,2332,optimum,1.0
+E4,weak-independent-t0.40-n100-s4011,4011,100,0.4,weak,independent,16,64,360,1217,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.029302,,,,,,43969800,2333.8199,2332,optimum,
+E4,weak-independent-t0.40-n100-s4011,4011,100,0.4,weak,independent,16,64,360,1217,greedy_ratio,ok,,2302,False,0.000105,,,,,,,2333.8199,2332,optimum,0.987136
+E4,weak-independent-t0.40-n100-s4011,4011,100,0.4,weak,independent,16,64,360,1217,greedy_scarcity,ok,,2323,False,0.000649,,,,,,,2333.8199,2332,optimum,0.996141
+E4,weak-independent-t0.40-n100-s4011,4011,100,0.4,weak,independent,16,64,360,1217,local_search,ok,,2322,False,0.000561,,,3,,,,2333.8199,2332,optimum,0.995712
+E4,weak-independent-t0.40-n100-s4012,4012,100,0.4,weak,independent,16,64,350,1369,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,2313.6025,2311,optimum,
+E4,weak-independent-t0.40-n100-s4012,4012,100,0.4,weak,independent,16,64,350,1369,branch_and_bound,ok,,2311,True,0.013177,,1351,,,,,2313.6025,2311,optimum,1.0
+E4,weak-independent-t0.40-n100-s4012,4012,100,0.4,weak,independent,16,64,350,1369,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.119239,,,,,,48087000,2313.6025,2311,optimum,
+E4,weak-independent-t0.40-n100-s4012,4012,100,0.4,weak,independent,16,64,350,1369,greedy_ratio,ok,,2285,False,0.000104,,,,,,,2313.6025,2311,optimum,0.988749
+E4,weak-independent-t0.40-n100-s4012,4012,100,0.4,weak,independent,16,64,350,1369,greedy_scarcity,ok,,2301,False,0.000542,,,,,,,2313.6025,2311,optimum,0.995673
+E4,weak-independent-t0.40-n100-s4012,4012,100,0.4,weak,independent,16,64,350,1369,local_search,ok,,2285,False,0.000214,,,1,,,,2313.6025,2311,optimum,0.988749
+E4,weak-independent-t0.40-n100-s4013,4013,100,0.4,weak,independent,16,64,347,1383,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,2273.4971,2272,optimum,
+E4,weak-independent-t0.40-n100-s4013,4013,100,0.4,weak,independent,16,64,347,1383,branch_and_bound,ok,,2272,True,0.004745,,410,,,,,2273.4971,2272,optimum,1.0
+E4,weak-independent-t0.40-n100-s4013,4013,100,0.4,weak,independent,16,64,347,1383,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.219271,,,,,,48163200,2273.4971,2272,optimum,
+E4,weak-independent-t0.40-n100-s4013,4013,100,0.4,weak,independent,16,64,347,1383,greedy_ratio,ok,,2210,False,0.000105,,,,,,,2273.4971,2272,optimum,0.972711
+E4,weak-independent-t0.40-n100-s4013,4013,100,0.4,weak,independent,16,64,347,1383,greedy_scarcity,ok,,2257,False,0.000574,,,,,,,2273.4971,2272,optimum,0.993398
+E4,weak-independent-t0.40-n100-s4013,4013,100,0.4,weak,independent,16,64,347,1383,local_search,ok,,2258,False,0.000594,,,3,,,,2273.4971,2272,optimum,0.993838
+E4,weak-independent-t0.40-n100-s4014,4014,100,0.4,weak,independent,16,64,347,1158,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,0.000178,,,,,,,2207.2386,2206,optimum,
+E4,weak-independent-t0.40-n100-s4014,4014,100,0.4,weak,independent,16,64,347,1158,branch_and_bound,ok,,2206,True,0.012725,,1209,,,,,2207.2386,2206,optimum,1.0
+E4,weak-independent-t0.40-n100-s4014,4014,100,0.4,weak,independent,16,64,347,1158,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.362292,,,,,,40333200,2207.2386,2206,optimum,
+E4,weak-independent-t0.40-n100-s4014,4014,100,0.4,weak,independent,16,64,347,1158,greedy_ratio,ok,,2153,False,0.000103,,,,,,,2207.2386,2206,optimum,0.975975
+E4,weak-independent-t0.40-n100-s4014,4014,100,0.4,weak,independent,16,64,347,1158,greedy_scarcity,ok,,2185,False,0.000596,,,,,,,2207.2386,2206,optimum,0.990481
+E4,weak-independent-t0.40-n100-s4014,4014,100,0.4,weak,independent,16,64,347,1158,local_search,ok,,2199,False,0.000471,,,3,,,,2207.2386,2206,optimum,0.996827
+E4,weak-independent-t0.40-n100-s4015,4015,100,0.4,weak,independent,16,64,317,1216,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1.5e-05,,,,,,,2115.9326,2113,optimum,
+E4,weak-independent-t0.40-n100-s4015,4015,100,0.4,weak,independent,16,64,317,1216,branch_and_bound,ok,,2113,True,0.031801,,2789,,,,,2115.9326,2113,optimum,1.0
+E4,weak-independent-t0.40-n100-s4015,4015,100,0.4,weak,independent,16,64,317,1216,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.295143,,,,,,38700600,2115.9326,2113,optimum,
+E4,weak-independent-t0.40-n100-s4015,4015,100,0.4,weak,independent,16,64,317,1216,greedy_ratio,ok,,2040,False,0.000107,,,,,,,2115.9326,2113,optimum,0.965452
+E4,weak-independent-t0.40-n100-s4015,4015,100,0.4,weak,independent,16,64,317,1216,greedy_scarcity,ok,,2113,False,0.00061,,,,,,,2115.9326,2113,optimum,1.0
+E4,weak-independent-t0.40-n100-s4015,4015,100,0.4,weak,independent,16,64,317,1216,local_search,ok,,2104,False,0.000474,,,3,,,,2115.9326,2113,optimum,0.995741
+E4,weak-independent-t0.40-n100-s4016,4016,100,0.4,weak,independent,16,64,336,1256,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1.3e-05,,,,,,,2301.3883,2299,optimum,
+E4,weak-independent-t0.40-n100-s4016,4016,100,0.4,weak,independent,16,64,336,1256,branch_and_bound,ok,,2299,True,0.00723,,470,,,,,2301.3883,2299,optimum,1.0
+E4,weak-independent-t0.40-n100-s4016,4016,100,0.4,weak,independent,16,64,336,1256,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.363301,,,,,,42360900,2301.3883,2299,optimum,
+E4,weak-independent-t0.40-n100-s4016,4016,100,0.4,weak,independent,16,64,336,1256,greedy_ratio,ok,,2299,False,0.000108,,,,,,,2301.3883,2299,optimum,1.0
+E4,weak-independent-t0.40-n100-s4016,4016,100,0.4,weak,independent,16,64,336,1256,greedy_scarcity,ok,,2286,False,0.000651,,,,,,,2301.3883,2299,optimum,0.994345
+E4,weak-independent-t0.40-n100-s4016,4016,100,0.4,weak,independent,16,64,336,1256,local_search,ok,,2299,False,0.000235,,,1,,,,2301.3883,2299,optimum,1.0
+E4,weak-independent-t0.40-n100-s4017,4017,100,0.4,weak,independent,16,64,320,1344,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,2300.0622,2297,optimum,
+E4,weak-independent-t0.40-n100-s4017,4017,100,0.4,weak,independent,16,64,320,1344,branch_and_bound,ok,,2297,True,0.11933,,11805,,,,,2300.0622,2297,optimum,1.0
+E4,weak-independent-t0.40-n100-s4017,4017,100,0.4,weak,independent,16,64,320,1344,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.301277,,,,,,43174500,2300.0622,2297,optimum,
+E4,weak-independent-t0.40-n100-s4017,4017,100,0.4,weak,independent,16,64,320,1344,greedy_ratio,ok,,2184,False,0.000101,,,,,,,2300.0622,2297,optimum,0.950805
+E4,weak-independent-t0.40-n100-s4017,4017,100,0.4,weak,independent,16,64,320,1344,greedy_scarcity,ok,,2280,False,0.000509,,,,,,,2300.0622,2297,optimum,0.992599
+E4,weak-independent-t0.40-n100-s4017,4017,100,0.4,weak,independent,16,64,320,1344,local_search,ok,,2287,False,0.000489,,,4,,,,2300.0622,2297,optimum,0.995646
+E4,weak-independent-t0.40-n100-s4018,4018,100,0.4,weak,independent,16,64,360,1412,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,9e-06,,,,,,,2313.5171,2310,optimum,
+E4,weak-independent-t0.40-n100-s4018,4018,100,0.4,weak,independent,16,64,360,1412,branch_and_bound,ok,,2310,True,2.402141,,227328,,,,,2313.5171,2310,optimum,1.0
+E4,weak-independent-t0.40-n100-s4018,4018,100,0.4,weak,independent,16,64,360,1412,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.248834,,,,,,51009300,2313.5171,2310,optimum,
+E4,weak-independent-t0.40-n100-s4018,4018,100,0.4,weak,independent,16,64,360,1412,greedy_ratio,ok,,2136,False,0.0001,,,,,,,2313.5171,2310,optimum,0.924675
+E4,weak-independent-t0.40-n100-s4018,4018,100,0.4,weak,independent,16,64,360,1412,greedy_scarcity,ok,,2302,False,0.000585,,,,,,,2313.5171,2310,optimum,0.996537
+E4,weak-independent-t0.40-n100-s4018,4018,100,0.4,weak,independent,16,64,360,1412,local_search,ok,,2296,False,0.000914,,,7,,,,2313.5171,2310,optimum,0.993939
+E4,weak-independent-t0.40-n100-s4019,4019,100,0.4,weak,independent,16,64,340,1345,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,2236.6289,2235,optimum,
+E4,weak-independent-t0.40-n100-s4019,4019,100,0.4,weak,independent,16,64,340,1345,branch_and_bound,ok,,2235,True,0.088279,,9233,,,,,2236.6289,2235,optimum,1.0
+E4,weak-independent-t0.40-n100-s4019,4019,100,0.4,weak,independent,16,64,340,1345,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.285323,,,,,,45898600,2236.6289,2235,optimum,
+E4,weak-independent-t0.40-n100-s4019,4019,100,0.4,weak,independent,16,64,340,1345,greedy_ratio,ok,,2214,False,0.000104,,,,,,,2236.6289,2235,optimum,0.990604
+E4,weak-independent-t0.40-n100-s4019,4019,100,0.4,weak,independent,16,64,340,1345,greedy_scarcity,ok,,2215,False,0.000614,,,,,,,2236.6289,2235,optimum,0.991051
+E4,weak-independent-t0.40-n100-s4019,4019,100,0.4,weak,independent,16,64,340,1345,local_search,ok,,2229,False,0.00036,,,2,,,,2236.6289,2235,optimum,0.997315
+E4,weak-independent-t0.50-n100-s4000,4000,100,0.5,weak,independent,16,64,431,1616,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,0.000427,,,,,,,3127.6506,3125,optimum,
+E4,weak-independent-t0.50-n100-s4000,4000,100,0.5,weak,independent,16,64,431,1616,branch_and_bound,ok,,3125,True,0.045811,,5015,,,,,3127.6506,3125,optimum,1.0
+E4,weak-independent-t0.50-n100-s4000,4000,100,0.5,weak,independent,16,64,431,1616,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.335685,,,,,,69854400,3127.6506,3125,optimum,
+E4,weak-independent-t0.50-n100-s4000,4000,100,0.5,weak,independent,16,64,431,1616,greedy_ratio,ok,,3122,False,0.000104,,,,,,,3127.6506,3125,optimum,0.99904
+E4,weak-independent-t0.50-n100-s4000,4000,100,0.5,weak,independent,16,64,431,1616,greedy_scarcity,ok,,3101,False,0.00071,,,,,,,3127.6506,3125,optimum,0.99232
+E4,weak-independent-t0.50-n100-s4000,4000,100,0.5,weak,independent,16,64,431,1616,local_search,ok,,3122,False,0.000237,,,1,,,,3127.6506,3125,optimum,0.99904
+E4,weak-independent-t0.50-n100-s4001,4001,100,0.5,weak,independent,16,64,433,1638,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,2854.2533,2853,optimum,
+E4,weak-independent-t0.50-n100-s4001,4001,100,0.5,weak,independent,16,64,433,1638,branch_and_bound,ok,,2853,True,0.007688,,706,,,,,2854.2533,2853,optimum,1.0
+E4,weak-independent-t0.50-n100-s4001,4001,100,0.5,weak,independent,16,64,433,1638,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.206208,,,,,,71132600,2854.2533,2853,optimum,
+E4,weak-independent-t0.50-n100-s4001,4001,100,0.5,weak,independent,16,64,433,1638,greedy_ratio,ok,,2846,False,0.000109,,,,,,,2854.2533,2853,optimum,0.997546
+E4,weak-independent-t0.50-n100-s4001,4001,100,0.5,weak,independent,16,64,433,1638,greedy_scarcity,ok,,2849,False,0.000721,,,,,,,2854.2533,2853,optimum,0.998598
+E4,weak-independent-t0.50-n100-s4001,4001,100,0.5,weak,independent,16,64,433,1638,local_search,ok,,2846,False,0.000221,,,1,,,,2854.2533,2853,optimum,0.997546
+E4,weak-independent-t0.50-n100-s4002,4002,100,0.5,weak,independent,16,64,422,1684,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,2777.3263,2775,optimum,
+E4,weak-independent-t0.50-n100-s4002,4002,100,0.5,weak,independent,16,64,422,1684,branch_and_bound,ok,,2775,True,0.024104,,2758,,,,,2777.3263,2775,optimum,1.0
+E4,weak-independent-t0.50-n100-s4002,4002,100,0.5,weak,independent,16,64,422,1684,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.140424,,,,,,71275500,2777.3263,2775,optimum,
+E4,weak-independent-t0.50-n100-s4002,4002,100,0.5,weak,independent,16,64,422,1684,greedy_ratio,ok,,2772,False,0.0001,,,,,,,2777.3263,2775,optimum,0.998919
+E4,weak-independent-t0.50-n100-s4002,4002,100,0.5,weak,independent,16,64,422,1684,greedy_scarcity,ok,,2764,False,0.000661,,,,,,,2777.3263,2775,optimum,0.996036
+E4,weak-independent-t0.50-n100-s4002,4002,100,0.5,weak,independent,16,64,422,1684,local_search,ok,,2772,False,0.000213,,,1,,,,2777.3263,2775,optimum,0.998919
+E4,weak-independent-t0.50-n100-s4003,4003,100,0.5,weak,independent,16,64,430,1699,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,5e-06,,,,,,,2890.6667,2889,optimum,
+E4,weak-independent-t0.50-n100-s4003,4003,100,0.5,weak,independent,16,64,430,1699,branch_and_bound,ok,,2889,True,0.030446,,3159,,,,,2890.6667,2889,optimum,1.0
+E4,weak-independent-t0.50-n100-s4003,4003,100,0.5,weak,independent,16,64,430,1699,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.180296,,,,,,73270000,2890.6667,2889,optimum,
+E4,weak-independent-t0.50-n100-s4003,4003,100,0.5,weak,independent,16,64,430,1699,greedy_ratio,ok,,2878,False,0.000102,,,,,,,2890.6667,2889,optimum,0.996192
+E4,weak-independent-t0.50-n100-s4003,4003,100,0.5,weak,independent,16,64,430,1699,greedy_scarcity,ok,,2882,False,0.000688,,,,,,,2890.6667,2889,optimum,0.997577
+E4,weak-independent-t0.50-n100-s4003,4003,100,0.5,weak,independent,16,64,430,1699,local_search,ok,,2881,False,0.000373,,,2,,,,2890.6667,2889,optimum,0.997231
+E4,weak-independent-t0.50-n100-s4004,4004,100,0.5,weak,independent,16,64,421,1712,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,2788.9122,2786,optimum,
+E4,weak-independent-t0.50-n100-s4004,4004,100,0.5,weak,independent,16,64,421,1712,branch_and_bound,ok,,2786,True,0.022708,,2471,,,,,2788.9122,2786,optimum,1.0
+E4,weak-independent-t0.50-n100-s4004,4004,100,0.5,weak,independent,16,64,421,1712,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.181463,,,,,,72288600,2788.9122,2786,optimum,
+E4,weak-independent-t0.50-n100-s4004,4004,100,0.5,weak,independent,16,64,421,1712,greedy_ratio,ok,,2777,False,0.0001,,,,,,,2788.9122,2786,optimum,0.99677
+E4,weak-independent-t0.50-n100-s4004,4004,100,0.5,weak,independent,16,64,421,1712,greedy_scarcity,ok,,2754,False,0.000649,,,,,,,2788.9122,2786,optimum,0.988514
+E4,weak-independent-t0.50-n100-s4004,4004,100,0.5,weak,independent,16,64,421,1712,local_search,ok,,2784,False,0.000352,,,2,,,,2788.9122,2786,optimum,0.999282
+E4,weak-independent-t0.50-n100-s4005,4005,100,0.5,weak,independent,16,64,374,1598,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,2808.0196,2805,optimum,
+E4,weak-independent-t0.50-n100-s4005,4005,100,0.5,weak,independent,16,64,374,1598,branch_and_bound,ok,,2805,True,0.011711,,1164,,,,,2808.0196,2805,optimum,1.0
+E4,weak-independent-t0.50-n100-s4005,4005,100,0.5,weak,independent,16,64,374,1598,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.131951,,,,,,59962500,2808.0196,2805,optimum,
+E4,weak-independent-t0.50-n100-s4005,4005,100,0.5,weak,independent,16,64,374,1598,greedy_ratio,ok,,2793,False,0.000108,,,,,,,2808.0196,2805,optimum,0.995722
+E4,weak-independent-t0.50-n100-s4005,4005,100,0.5,weak,independent,16,64,374,1598,greedy_scarcity,ok,,2791,False,0.000726,,,,,,,2808.0196,2805,optimum,0.995009
+E4,weak-independent-t0.50-n100-s4005,4005,100,0.5,weak,independent,16,64,374,1598,local_search,ok,,2793,False,0.000239,,,1,,,,2808.0196,2805,optimum,0.995722
+E4,weak-independent-t0.50-n100-s4006,4006,100,0.5,weak,independent,16,64,416,1539,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,2616.5402,2614,optimum,
+E4,weak-independent-t0.50-n100-s4006,4006,100,0.5,weak,independent,16,64,416,1539,branch_and_bound,ok,,2614,True,0.028945,,2825,,,,,2616.5402,2614,optimum,1.0
+E4,weak-independent-t0.50-n100-s4006,4006,100,0.5,weak,independent,16,64,416,1539,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.144104,,,,,,64218000,2616.5402,2614,optimum,
+E4,weak-independent-t0.50-n100-s4006,4006,100,0.5,weak,independent,16,64,416,1539,greedy_ratio,ok,,2575,False,0.000105,,,,,,,2616.5402,2614,optimum,0.98508
+E4,weak-independent-t0.50-n100-s4006,4006,100,0.5,weak,independent,16,64,416,1539,greedy_scarcity,ok,,2594,False,0.00067,,,,,,,2616.5402,2614,optimum,0.992349
+E4,weak-independent-t0.50-n100-s4006,4006,100,0.5,weak,independent,16,64,416,1539,local_search,ok,,2609,False,0.000583,,,3,,,,2616.5402,2614,optimum,0.998087
+E4,weak-independent-t0.50-n100-s4007,4007,100,0.5,weak,independent,16,64,425,1683,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,2891.4023,2888,optimum,
+E4,weak-independent-t0.50-n100-s4007,4007,100,0.5,weak,independent,16,64,425,1683,branch_and_bound,ok,,2888,True,0.027161,,2901,,,,,2891.4023,2888,optimum,1.0
+E4,weak-independent-t0.50-n100-s4007,4007,100,0.5,weak,independent,16,64,425,1683,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.209822,,,,,,71738400,2891.4023,2888,optimum,
+E4,weak-independent-t0.50-n100-s4007,4007,100,0.5,weak,independent,16,64,425,1683,greedy_ratio,ok,,2885,False,0.000105,,,,,,,2891.4023,2888,optimum,0.998961
+E4,weak-independent-t0.50-n100-s4007,4007,100,0.5,weak,independent,16,64,425,1683,greedy_scarcity,ok,,2878,False,0.000717,,,,,,,2891.4023,2888,optimum,0.996537
+E4,weak-independent-t0.50-n100-s4007,4007,100,0.5,weak,independent,16,64,425,1683,local_search,ok,,2885,False,0.000227,,,1,,,,2891.4023,2888,optimum,0.998961
+E4,weak-independent-t0.50-n100-s4008,4008,100,0.5,weak,independent,16,64,445,1478,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,2774.7448,2772,optimum,
+E4,weak-independent-t0.50-n100-s4008,4008,100,0.5,weak,independent,16,64,445,1478,branch_and_bound,ok,,2772,True,0.005288,,399,,,,,2774.7448,2772,optimum,1.0
+E4,weak-independent-t0.50-n100-s4008,4008,100,0.5,weak,independent,16,64,445,1478,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.19306,,,,,,65963400,2774.7448,2772,optimum,
+E4,weak-independent-t0.50-n100-s4008,4008,100,0.5,weak,independent,16,64,445,1478,greedy_ratio,ok,,2767,False,0.000103,,,,,,,2774.7448,2772,optimum,0.998196
+E4,weak-independent-t0.50-n100-s4008,4008,100,0.5,weak,independent,16,64,445,1478,greedy_scarcity,ok,,2759,False,0.000701,,,,,,,2774.7448,2772,optimum,0.99531
+E4,weak-independent-t0.50-n100-s4008,4008,100,0.5,weak,independent,16,64,445,1478,local_search,ok,,2771,False,0.000354,,,2,,,,2774.7448,2772,optimum,0.999639
+E4,weak-independent-t0.50-n100-s4009,4009,100,0.5,weak,independent,16,64,391,1589,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,9e-06,,,,,,,2727.439,2725,optimum,
+E4,weak-independent-t0.50-n100-s4009,4009,100,0.5,weak,independent,16,64,391,1589,branch_and_bound,ok,,2725,True,0.02871,,2947,,,,,2727.439,2725,optimum,1.0
+E4,weak-independent-t0.50-n100-s4009,4009,100,0.5,weak,independent,16,64,391,1589,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.112441,,,,,,62328000,2727.439,2725,optimum,
+E4,weak-independent-t0.50-n100-s4009,4009,100,0.5,weak,independent,16,64,391,1589,greedy_ratio,ok,,2591,False,9.9e-05,,,,,,,2727.439,2725,optimum,0.950826
+E4,weak-independent-t0.50-n100-s4009,4009,100,0.5,weak,independent,16,64,391,1589,greedy_scarcity,ok,,2720,False,0.000658,,,,,,,2727.439,2725,optimum,0.998165
+E4,weak-independent-t0.50-n100-s4009,4009,100,0.5,weak,independent,16,64,391,1589,local_search,ok,,2720,False,0.000703,,,5,,,,2727.439,2725,optimum,0.998165
+E4,weak-independent-t0.50-n100-s4010,4010,100,0.5,weak,independent,16,64,386,1517,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,2469.1421,2466,optimum,
+E4,weak-independent-t0.50-n100-s4010,4010,100,0.5,weak,independent,16,64,386,1517,branch_and_bound,ok,,2466,True,7.274932,,630351,,,,,2469.1421,2466,optimum,1.0
+E4,weak-independent-t0.50-n100-s4010,4010,100,0.5,weak,independent,16,64,386,1517,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.003727,,,,,,58746600,2469.1421,2466,optimum,
+E4,weak-independent-t0.50-n100-s4010,4010,100,0.5,weak,independent,16,64,386,1517,greedy_ratio,ok,,2328,False,0.000104,,,,,,,2469.1421,2466,optimum,0.944039
+E4,weak-independent-t0.50-n100-s4010,4010,100,0.5,weak,independent,16,64,386,1517,greedy_scarcity,ok,,2452,False,0.000645,,,,,,,2469.1421,2466,optimum,0.994323
+E4,weak-independent-t0.50-n100-s4010,4010,100,0.5,weak,independent,16,64,386,1517,local_search,ok,,2461,False,0.00069,,,5,,,,2469.1421,2466,optimum,0.997972
+E4,weak-independent-t0.50-n100-s4011,4011,100,0.5,weak,independent,16,64,451,1522,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,5e-06,,,,,,,2879.6473,2878,optimum,
+E4,weak-independent-t0.50-n100-s4011,4011,100,0.5,weak,independent,16,64,451,1522,branch_and_bound,ok,,2878,True,0.156547,,13458,,,,,2879.6473,2878,optimum,1.0
+E4,weak-independent-t0.50-n100-s4011,4011,100,0.5,weak,independent,16,64,451,1522,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.086784,,,,,,68839600,2879.6473,2878,optimum,
+E4,weak-independent-t0.50-n100-s4011,4011,100,0.5,weak,independent,16,64,451,1522,greedy_ratio,ok,,2810,False,0.000104,,,,,,,2879.6473,2878,optimum,0.976372
+E4,weak-independent-t0.50-n100-s4011,4011,100,0.5,weak,independent,16,64,451,1522,greedy_scarcity,ok,,2849,False,0.000731,,,,,,,2879.6473,2878,optimum,0.989924
+E4,weak-independent-t0.50-n100-s4011,4011,100,0.5,weak,independent,16,64,451,1522,local_search,ok,,2865,False,0.000525,,,3,,,,2879.6473,2878,optimum,0.995483
+E4,weak-independent-t0.50-n100-s4012,4012,100,0.5,weak,independent,16,64,438,1712,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,2846.8421,2843,optimum,
+E4,weak-independent-t0.50-n100-s4012,4012,100,0.5,weak,independent,16,64,438,1712,branch_and_bound,ok,,2843,True,0.03303,,3461,,,,,2846.8421,2843,optimum,1.0
+E4,weak-independent-t0.50-n100-s4012,4012,100,0.5,weak,independent,16,64,438,1712,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.157054,,,,,,75200700,2846.8421,2843,optimum,
+E4,weak-independent-t0.50-n100-s4012,4012,100,0.5,weak,independent,16,64,438,1712,greedy_ratio,ok,,2835,False,0.000102,,,,,,,2846.8421,2843,optimum,0.997186
+E4,weak-independent-t0.50-n100-s4012,4012,100,0.5,weak,independent,16,64,438,1712,greedy_scarcity,ok,,2836,False,0.000645,,,,,,,2846.8421,2843,optimum,0.997538
+E4,weak-independent-t0.50-n100-s4012,4012,100,0.5,weak,independent,16,64,438,1712,local_search,ok,,2835,False,0.000214,,,1,,,,2846.8421,2843,optimum,0.997186
+E4,weak-independent-t0.50-n100-s4013,4013,100,0.5,weak,independent,16,64,434,1729,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,0.000462,,,,,,,2809.4488,2807,optimum,
+E4,weak-independent-t0.50-n100-s4013,4013,100,0.5,weak,independent,16,64,434,1729,branch_and_bound,ok,,2807,True,0.011561,,1125,,,,,2809.4488,2807,optimum,1.0
+E4,weak-independent-t0.50-n100-s4013,4013,100,0.5,weak,independent,16,64,434,1729,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.10516,,,,,,75255000,2809.4488,2807,optimum,
+E4,weak-independent-t0.50-n100-s4013,4013,100,0.5,weak,independent,16,64,434,1729,greedy_ratio,ok,,2777,False,0.000107,,,,,,,2809.4488,2807,optimum,0.989312
+E4,weak-independent-t0.50-n100-s4013,4013,100,0.5,weak,independent,16,64,434,1729,greedy_scarcity,ok,,2798,False,0.000648,,,,,,,2809.4488,2807,optimum,0.996794
+E4,weak-independent-t0.50-n100-s4013,4013,100,0.5,weak,independent,16,64,434,1729,local_search,ok,,2798,False,0.000486,,,3,,,,2809.4488,2807,optimum,0.996794
+E4,weak-independent-t0.50-n100-s4014,4014,100,0.5,weak,independent,16,64,434,1448,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,2710.7169,2707,optimum,
+E4,weak-independent-t0.50-n100-s4014,4014,100,0.5,weak,independent,16,64,434,1448,branch_and_bound,ok,,2707,True,0.025605,,2634,,,,,2710.7169,2707,optimum,1.0
+E4,weak-independent-t0.50-n100-s4014,4014,100,0.5,weak,independent,16,64,434,1448,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.1274,,,,,,63031500,2710.7169,2707,optimum,
+E4,weak-independent-t0.50-n100-s4014,4014,100,0.5,weak,independent,16,64,434,1448,greedy_ratio,ok,,2677,False,0.000107,,,,,,,2710.7169,2707,optimum,0.988918
+E4,weak-independent-t0.50-n100-s4014,4014,100,0.5,weak,independent,16,64,434,1448,greedy_scarcity,ok,,2703,False,0.000659,,,,,,,2710.7169,2707,optimum,0.998522
+E4,weak-independent-t0.50-n100-s4014,4014,100,0.5,weak,independent,16,64,434,1448,local_search,ok,,2699,False,0.000336,,,2,,,,2710.7169,2707,optimum,0.997045
+E4,weak-independent-t0.50-n100-s4015,4015,100,0.5,weak,independent,16,64,397,1520,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,2600.1667,2599,optimum,
+E4,weak-independent-t0.50-n100-s4015,4015,100,0.5,weak,independent,16,64,397,1520,branch_and_bound,ok,,2599,True,0.072655,,6590,,,,,2600.1667,2599,optimum,1.0
+E4,weak-independent-t0.50-n100-s4015,4015,100,0.5,weak,independent,16,64,397,1520,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.178941,,,,,,60535800,2600.1667,2599,optimum,
+E4,weak-independent-t0.50-n100-s4015,4015,100,0.5,weak,independent,16,64,397,1520,greedy_ratio,ok,,2529,False,0.000102,,,,,,,2600.1667,2599,optimum,0.973067
+E4,weak-independent-t0.50-n100-s4015,4015,100,0.5,weak,independent,16,64,397,1520,greedy_scarcity,ok,,2588,False,0.000699,,,,,,,2600.1667,2599,optimum,0.995768
+E4,weak-independent-t0.50-n100-s4015,4015,100,0.5,weak,independent,16,64,397,1520,local_search,ok,,2591,False,0.0005,,,3,,,,2600.1667,2599,optimum,0.996922
+E4,weak-independent-t0.50-n100-s4016,4016,100,0.5,weak,independent,16,64,421,1571,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1e-05,,,,,,,2832.1328,2831,optimum,
+E4,weak-independent-t0.50-n100-s4016,4016,100,0.5,weak,independent,16,64,421,1571,branch_and_bound,ok,,2831,True,0.006968,,537,,,,,2832.1328,2831,optimum,1.0
+E4,weak-independent-t0.50-n100-s4016,4016,100,0.5,weak,independent,16,64,421,1571,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.225493,,,,,,66338400,2832.1328,2831,optimum,
+E4,weak-independent-t0.50-n100-s4016,4016,100,0.5,weak,independent,16,64,421,1571,greedy_ratio,ok,,2818,False,0.000105,,,,,,,2832.1328,2831,optimum,0.995408
+E4,weak-independent-t0.50-n100-s4016,4016,100,0.5,weak,independent,16,64,421,1571,greedy_scarcity,ok,,2825,False,0.000718,,,,,,,2832.1328,2831,optimum,0.997881
+E4,weak-independent-t0.50-n100-s4016,4016,100,0.5,weak,independent,16,64,421,1571,local_search,ok,,2823,False,0.000397,,,2,,,,2832.1328,2831,optimum,0.997174
+E4,weak-independent-t0.50-n100-s4017,4017,100,0.5,weak,independent,16,64,400,1681,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,5e-06,,,,,,,2839.9246,2835,optimum,
+E4,weak-independent-t0.50-n100-s4017,4017,100,0.5,weak,independent,16,64,400,1681,branch_and_bound,ok,,2835,True,0.044675,,5103,,,,,2839.9246,2835,optimum,1.0
+E4,weak-independent-t0.50-n100-s4017,4017,100,0.5,weak,independent,16,64,400,1681,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.17392,,,,,,67448200,2839.9246,2835,optimum,
+E4,weak-independent-t0.50-n100-s4017,4017,100,0.5,weak,independent,16,64,400,1681,greedy_ratio,ok,,2773,False,0.000106,,,,,,,2839.9246,2835,optimum,0.978131
+E4,weak-independent-t0.50-n100-s4017,4017,100,0.5,weak,independent,16,64,400,1681,greedy_scarcity,ok,,2817,False,0.000629,,,,,,,2839.9246,2835,optimum,0.993651
+E4,weak-independent-t0.50-n100-s4017,4017,100,0.5,weak,independent,16,64,400,1681,local_search,ok,,2828,False,0.000438,,,3,,,,2839.9246,2835,optimum,0.997531
+E4,weak-independent-t0.50-n100-s4018,4018,100,0.5,weak,independent,16,64,450,1765,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,2843.625,2841,optimum,
+E4,weak-independent-t0.50-n100-s4018,4018,100,0.5,weak,independent,16,64,450,1765,branch_and_bound,ok,,2841,True,1.576334,,132284,,,,,2843.625,2841,optimum,1.0
+E4,weak-independent-t0.50-n100-s4018,4018,100,0.5,weak,independent,16,64,450,1765,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.165279,,,,,,79646600,2843.625,2841,optimum,
+E4,weak-independent-t0.50-n100-s4018,4018,100,0.5,weak,independent,16,64,450,1765,greedy_ratio,ok,,2735,False,0.000156,,,,,,,2843.625,2841,optimum,0.962689
+E4,weak-independent-t0.50-n100-s4018,4018,100,0.5,weak,independent,16,64,450,1765,greedy_scarcity,ok,,2831,False,0.000727,,,,,,,2843.625,2841,optimum,0.99648
+E4,weak-independent-t0.50-n100-s4018,4018,100,0.5,weak,independent,16,64,450,1765,local_search,ok,,2825,False,0.000627,,,4,,,,2843.625,2841,optimum,0.994368
+E4,weak-independent-t0.50-n100-s4019,4019,100,0.5,weak,independent,16,64,425,1681,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,2761.2708,2759,optimum,
+E4,weak-independent-t0.50-n100-s4019,4019,100,0.5,weak,independent,16,64,425,1681,branch_and_bound,ok,,2759,True,0.023933,,2485,,,,,2761.2708,2759,optimum,1.0
+E4,weak-independent-t0.50-n100-s4019,4019,100,0.5,weak,independent,16,64,425,1681,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.219069,,,,,,71653200,2761.2708,2759,optimum,
+E4,weak-independent-t0.50-n100-s4019,4019,100,0.5,weak,independent,16,64,425,1681,greedy_ratio,ok,,2755,False,9.9e-05,,,,,,,2761.2708,2759,optimum,0.99855
+E4,weak-independent-t0.50-n100-s4019,4019,100,0.5,weak,independent,16,64,425,1681,greedy_scarcity,ok,,2741,False,0.000718,,,,,,,2761.2708,2759,optimum,0.993476
+E4,weak-independent-t0.50-n100-s4019,4019,100,0.5,weak,independent,16,64,425,1681,local_search,ok,,2757,False,0.000373,,,2,,,,2761.2708,2759,optimum,0.999275
+E4,weak-independent-t0.60-n100-s4000,4000,100,0.6,weak,independent,16,64,517,1939,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,2.7e-05,,,,,,,3692.3077,3691,optimum,
+E4,weak-independent-t0.60-n100-s4000,4000,100,0.6,weak,independent,16,64,517,1939,branch_and_bound,ok,,3691,True,0.056611,,5030,,,,,3692.3077,3691,optimum,1.0
+E4,weak-independent-t0.60-n100-s4000,4000,100,0.6,weak,independent,16,64,517,1939,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.171997,,,,,,100492000,3692.3077,3691,optimum,
+E4,weak-independent-t0.60-n100-s4000,4000,100,0.6,weak,independent,16,64,517,1939,greedy_ratio,ok,,3644,False,9.7e-05,,,,,,,3692.3077,3691,optimum,0.987266
+E4,weak-independent-t0.60-n100-s4000,4000,100,0.6,weak,independent,16,64,517,1939,greedy_scarcity,ok,,3673,False,0.000781,,,,,,,3692.3077,3691,optimum,0.995123
+E4,weak-independent-t0.60-n100-s4000,4000,100,0.6,weak,independent,16,64,517,1939,local_search,ok,,3684,False,0.00051,,,3,,,,3692.3077,3691,optimum,0.998103
+E4,weak-independent-t0.60-n100-s4001,4001,100,0.6,weak,independent,16,64,519,1965,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,3373.7849,3372,optimum,
+E4,weak-independent-t0.60-n100-s4001,4001,100,0.6,weak,independent,16,64,519,1965,branch_and_bound,ok,,3372,True,0.321603,,27506,,,,,3373.7849,3372,optimum,1.0
+E4,weak-independent-t0.60-n100-s4001,4001,100,0.6,weak,independent,16,64,519,1965,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.129413,,,,,,102232000,3373.7849,3372,optimum,
+E4,weak-independent-t0.60-n100-s4001,4001,100,0.6,weak,independent,16,64,519,1965,greedy_ratio,ok,,3324,False,0.000103,,,,,,,3373.7849,3372,optimum,0.985765
+E4,weak-independent-t0.60-n100-s4001,4001,100,0.6,weak,independent,16,64,519,1965,greedy_scarcity,ok,,3362,False,0.000777,,,,,,,3373.7849,3372,optimum,0.997034
+E4,weak-independent-t0.60-n100-s4001,4001,100,0.6,weak,independent,16,64,519,1965,local_search,ok,,3369,False,0.000486,,,3,,,,3373.7849,3372,optimum,0.99911
+E4,weak-independent-t0.60-n100-s4002,4002,100,0.6,weak,independent,16,64,506,2021,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1.2e-05,,,,,,,3274.9117,3274,optimum,
+E4,weak-independent-t0.60-n100-s4002,4002,100,0.6,weak,independent,16,64,506,2021,branch_and_bound,ok,,3274,True,0.004483,,221,,,,,3274.9117,3274,optimum,1.0
+E4,weak-independent-t0.60-n100-s4002,4002,100,0.6,weak,independent,16,64,506,2021,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.121846,,,,,,102515400,3274.9117,3274,optimum,
+E4,weak-independent-t0.60-n100-s4002,4002,100,0.6,weak,independent,16,64,506,2021,greedy_ratio,ok,,3245,False,0.000103,,,,,,,3274.9117,3274,optimum,0.991142
+E4,weak-independent-t0.60-n100-s4002,4002,100,0.6,weak,independent,16,64,506,2021,greedy_scarcity,ok,,3273,False,0.000738,,,,,,,3274.9117,3274,optimum,0.999695
+E4,weak-independent-t0.60-n100-s4002,4002,100,0.6,weak,independent,16,64,506,2021,local_search,ok,,3268,False,0.000478,,,3,,,,3274.9117,3274,optimum,0.998167
+E4,weak-independent-t0.60-n100-s4003,4003,100,0.6,weak,independent,16,64,516,2039,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1.3e-05,,,,,,,3428.3859,3426,optimum,
+E4,weak-independent-t0.60-n100-s4003,4003,100,0.6,weak,independent,16,64,516,2039,branch_and_bound,ok,,3426,True,0.0639,,5550,,,,,3428.3859,3426,optimum,1.0
+E4,weak-independent-t0.60-n100-s4003,4003,100,0.6,weak,independent,16,64,516,2039,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.115297,,,,,,105468000,3428.3859,3426,optimum,
+E4,weak-independent-t0.60-n100-s4003,4003,100,0.6,weak,independent,16,64,516,2039,greedy_ratio,ok,,3293,False,0.0001,,,,,,,3428.3859,3426,optimum,0.961179
+E4,weak-independent-t0.60-n100-s4003,4003,100,0.6,weak,independent,16,64,516,2039,greedy_scarcity,ok,,3410,False,0.000766,,,,,,,3428.3859,3426,optimum,0.99533
+E4,weak-independent-t0.60-n100-s4003,4003,100,0.6,weak,independent,16,64,516,2039,local_search,ok,,3417,False,0.000778,,,5,,,,3428.3859,3426,optimum,0.997373
+E4,weak-independent-t0.60-n100-s4004,4004,100,0.6,weak,independent,16,64,505,2055,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,3290.6374,3287,optimum,
+E4,weak-independent-t0.60-n100-s4004,4004,100,0.6,weak,independent,16,64,505,2055,branch_and_bound,ok,,3287,True,0.029143,,2819,,,,,3290.6374,3287,optimum,1.0
+E4,weak-independent-t0.60-n100-s4004,4004,100,0.6,weak,independent,16,64,505,2055,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.194838,,,,,,104033600,3290.6374,3287,optimum,
+E4,weak-independent-t0.60-n100-s4004,4004,100,0.6,weak,independent,16,64,505,2055,greedy_ratio,ok,,3275,False,0.000106,,,,,,,3290.6374,3287,optimum,0.996349
+E4,weak-independent-t0.60-n100-s4004,4004,100,0.6,weak,independent,16,64,505,2055,greedy_scarcity,ok,,3274,False,0.000761,,,,,,,3290.6374,3287,optimum,0.996045
+E4,weak-independent-t0.60-n100-s4004,4004,100,0.6,weak,independent,16,64,505,2055,local_search,ok,,3280,False,0.000511,,,3,,,,3290.6374,3287,optimum,0.99787
+E4,weak-independent-t0.60-n100-s4005,4005,100,0.6,weak,independent,16,64,448,1917,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,3302.9547,3300,optimum,
+E4,weak-independent-t0.60-n100-s4005,4005,100,0.6,weak,independent,16,64,448,1917,branch_and_bound,ok,,3300,True,0.074219,,6425,,,,,3302.9547,3300,optimum,1.0
+E4,weak-independent-t0.60-n100-s4005,4005,100,0.6,weak,independent,16,64,448,1917,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.198145,,,,,,86118200,3302.9547,3300,optimum,
+E4,weak-independent-t0.60-n100-s4005,4005,100,0.6,weak,independent,16,64,448,1917,greedy_ratio,ok,,3270,False,0.000108,,,,,,,3302.9547,3300,optimum,0.990909
+E4,weak-independent-t0.60-n100-s4005,4005,100,0.6,weak,independent,16,64,448,1917,greedy_scarcity,ok,,3285,False,0.000856,,,,,,,3302.9547,3300,optimum,0.995455
+E4,weak-independent-t0.60-n100-s4005,4005,100,0.6,weak,independent,16,64,448,1917,local_search,ok,,3294,False,0.000509,,,2,,,,3302.9547,3300,optimum,0.998182
+E4,weak-independent-t0.60-n100-s4006,4006,100,0.6,weak,independent,16,64,499,1846,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1.2e-05,,,,,,,3087.1196,3085,optimum,
+E4,weak-independent-t0.60-n100-s4006,4006,100,0.6,weak,independent,16,64,499,1846,branch_and_bound,ok,,3085,True,0.058568,,5326,,,,,3087.1196,3085,optimum,1.0
+E4,weak-independent-t0.60-n100-s4006,4006,100,0.6,weak,independent,16,64,499,1846,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.17329,,,,,,92350000,3087.1196,3085,optimum,
+E4,weak-independent-t0.60-n100-s4006,4006,100,0.6,weak,independent,16,64,499,1846,greedy_ratio,ok,,2998,False,0.000104,,,,,,,3087.1196,3085,optimum,0.971799
+E4,weak-independent-t0.60-n100-s4006,4006,100,0.6,weak,independent,16,64,499,1846,greedy_scarcity,ok,,3069,False,0.000734,,,,,,,3087.1196,3085,optimum,0.994814
+E4,weak-independent-t0.60-n100-s4006,4006,100,0.6,weak,independent,16,64,499,1846,local_search,ok,,3075,False,0.00076,,,5,,,,3087.1196,3085,optimum,0.996759
+E4,weak-independent-t0.60-n100-s4007,4007,100,0.6,weak,independent,16,64,510,2020,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,3419.6233,3418,optimum,
+E4,weak-independent-t0.60-n100-s4007,4007,100,0.6,weak,independent,16,64,510,2020,branch_and_bound,ok,,3418,True,0.021711,,1940,,,,,3419.6233,3418,optimum,1.0
+E4,weak-independent-t0.60-n100-s4007,4007,100,0.6,weak,independent,16,64,510,2020,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.202829,,,,,,103273100,3419.6233,3418,optimum,
+E4,weak-independent-t0.60-n100-s4007,4007,100,0.6,weak,independent,16,64,510,2020,greedy_ratio,ok,,3343,False,0.000113,,,,,,,3419.6233,3418,optimum,0.978057
+E4,weak-independent-t0.60-n100-s4007,4007,100,0.6,weak,independent,16,64,510,2020,greedy_scarcity,ok,,3412,False,0.000784,,,,,,,3419.6233,3418,optimum,0.998245
+E4,weak-independent-t0.60-n100-s4007,4007,100,0.6,weak,independent,16,64,510,2020,local_search,ok,,3409,False,0.000485,,,3,,,,3419.6233,3418,optimum,0.997367
+E4,weak-independent-t0.60-n100-s4008,4008,100,0.6,weak,independent,16,64,534,1773,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,3272.0,3271,optimum,
+E4,weak-independent-t0.60-n100-s4008,4008,100,0.6,weak,independent,16,64,534,1773,branch_and_bound,ok,,3271,True,0.023205,,2239,,,,,3272.0,3271,optimum,1.0
+E4,weak-independent-t0.60-n100-s4008,4008,100,0.6,weak,independent,16,64,534,1773,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.427728,,,,,,94909000,3272.0,3271,optimum,
+E4,weak-independent-t0.60-n100-s4008,4008,100,0.6,weak,independent,16,64,534,1773,greedy_ratio,ok,,3263,False,0.000117,,,,,,,3272.0,3271,optimum,0.997554
+E4,weak-independent-t0.60-n100-s4008,4008,100,0.6,weak,independent,16,64,534,1773,greedy_scarcity,ok,,3258,False,0.000739,,,,,,,3272.0,3271,optimum,0.996026
+E4,weak-independent-t0.60-n100-s4008,4008,100,0.6,weak,independent,16,64,534,1773,local_search,ok,,3265,False,0.000349,,,2,,,,3272.0,3271,optimum,0.998166
+E4,weak-independent-t0.60-n100-s4009,4009,100,0.6,weak,independent,16,64,469,1906,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,3219.4071,3217,optimum,
+E4,weak-independent-t0.60-n100-s4009,4009,100,0.6,weak,independent,16,64,469,1906,branch_and_bound,ok,,3217,True,0.052042,,4633,,,,,3219.4071,3217,optimum,1.0
+E4,weak-independent-t0.60-n100-s4009,4009,100,0.6,weak,independent,16,64,469,1906,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.233906,,,,,,89629000,3219.4071,3217,optimum,
+E4,weak-independent-t0.60-n100-s4009,4009,100,0.6,weak,independent,16,64,469,1906,greedy_ratio,ok,,3166,False,0.000108,,,,,,,3219.4071,3217,optimum,0.984147
+E4,weak-independent-t0.60-n100-s4009,4009,100,0.6,weak,independent,16,64,469,1906,greedy_scarcity,ok,,3199,False,0.000778,,,,,,,3219.4071,3217,optimum,0.994405
+E4,weak-independent-t0.60-n100-s4009,4009,100,0.6,weak,independent,16,64,469,1906,local_search,ok,,3207,False,0.000488,,,3,,,,3219.4071,3217,optimum,0.996892
+E4,weak-independent-t0.60-n100-s4010,4010,100,0.6,weak,independent,16,64,463,1821,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,2915.2141,2913,optimum,
+E4,weak-independent-t0.60-n100-s4010,4010,100,0.6,weak,independent,16,64,463,1821,branch_and_bound,ok,,2913,True,3.665986,,268089,,,,,2915.2141,2913,optimum,1.0
+E4,weak-independent-t0.60-n100-s4010,4010,100,0.6,weak,independent,16,64,463,1821,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.083367,,,,,,84540800,2915.2141,2913,optimum,
+E4,weak-independent-t0.60-n100-s4010,4010,100,0.6,weak,independent,16,64,463,1821,greedy_ratio,ok,,2769,False,0.0001,,,,,,,2915.2141,2913,optimum,0.950566
+E4,weak-independent-t0.60-n100-s4010,4010,100,0.6,weak,independent,16,64,463,1821,greedy_scarcity,ok,,2906,False,0.000708,,,,,,,2915.2141,2913,optimum,0.997597
+E4,weak-independent-t0.60-n100-s4010,4010,100,0.6,weak,independent,16,64,463,1821,local_search,ok,,2899,False,0.000794,,,6,,,,2915.2141,2913,optimum,0.995194
+E4,weak-independent-t0.60-n100-s4011,4011,100,0.6,weak,independent,16,64,541,1826,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,3406.0795,3404,optimum,
+E4,weak-independent-t0.60-n100-s4011,4011,100,0.6,weak,independent,16,64,541,1826,branch_and_bound,ok,,3404,True,0.396279,,31711,,,,,3406.0795,3404,optimum,1.0
+E4,weak-independent-t0.60-n100-s4011,4011,100,0.6,weak,independent,16,64,541,1826,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.137101,,,,,,99023400,3406.0795,3404,optimum,
+E4,weak-independent-t0.60-n100-s4011,4011,100,0.6,weak,independent,16,64,541,1826,greedy_ratio,ok,,3351,False,0.000102,,,,,,,3406.0795,3404,optimum,0.98443
+E4,weak-independent-t0.60-n100-s4011,4011,100,0.6,weak,independent,16,64,541,1826,greedy_scarcity,ok,,3388,False,0.000788,,,,,,,3406.0795,3404,optimum,0.9953
+E4,weak-independent-t0.60-n100-s4011,4011,100,0.6,weak,independent,16,64,541,1826,local_search,ok,,3389,False,0.000521,,,3,,,,3406.0795,3404,optimum,0.995593
+E4,weak-independent-t0.60-n100-s4012,4012,100,0.6,weak,independent,16,64,525,2054,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,3356.6455,3353,optimum,
+E4,weak-independent-t0.60-n100-s4012,4012,100,0.6,weak,independent,16,64,525,2054,branch_and_bound,ok,,3353,True,0.090653,,8035,,,,,3356.6455,3353,optimum,1.0
+E4,weak-independent-t0.60-n100-s4012,4012,100,0.6,weak,independent,16,64,525,2054,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.115752,,,,,,108093000,3356.6455,3353,optimum,
+E4,weak-independent-t0.60-n100-s4012,4012,100,0.6,weak,independent,16,64,525,2054,greedy_ratio,ok,,3337,False,0.000106,,,,,,,3356.6455,3353,optimum,0.995228
+E4,weak-independent-t0.60-n100-s4012,4012,100,0.6,weak,independent,16,64,525,2054,greedy_scarcity,ok,,3344,False,0.000726,,,,,,,3356.6455,3353,optimum,0.997316
+E4,weak-independent-t0.60-n100-s4012,4012,100,0.6,weak,independent,16,64,525,2054,local_search,ok,,3337,False,0.000211,,,1,,,,3356.6455,3353,optimum,0.995228
+E4,weak-independent-t0.60-n100-s4013,4013,100,0.6,weak,independent,16,64,521,2075,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,3323.8116,3320,optimum,
+E4,weak-independent-t0.60-n100-s4013,4013,100,0.6,weak,independent,16,64,521,2075,branch_and_bound,ok,,3320,True,0.02376,,2474,,,,,3323.8116,3320,optimum,1.0
+E4,weak-independent-t0.60-n100-s4013,4013,100,0.6,weak,independent,16,64,521,2075,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.134847,,,,,,108367200,3323.8116,3320,optimum,
+E4,weak-independent-t0.60-n100-s4013,4013,100,0.6,weak,independent,16,64,521,2075,greedy_ratio,ok,,3307,False,0.000104,,,,,,,3323.8116,3320,optimum,0.996084
+E4,weak-independent-t0.60-n100-s4013,4013,100,0.6,weak,independent,16,64,521,2075,greedy_scarcity,ok,,3318,False,0.000736,,,,,,,3323.8116,3320,optimum,0.999398
+E4,weak-independent-t0.60-n100-s4013,4013,100,0.6,weak,independent,16,64,521,2075,local_search,ok,,3319,False,0.000325,,,2,,,,3323.8116,3320,optimum,0.999699
+E4,weak-independent-t0.60-n100-s4014,4014,100,0.6,weak,independent,16,64,520,1738,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1.1e-05,,,,,,,3194.7531,3193,optimum,
+E4,weak-independent-t0.60-n100-s4014,4014,100,0.6,weak,independent,16,64,520,1738,branch_and_bound,ok,,3193,True,0.010855,,806,,,,,3194.7531,3193,optimum,1.0
+E4,weak-independent-t0.60-n100-s4014,4014,100,0.6,weak,independent,16,64,520,1738,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.142163,,,,,,90601900,3194.7531,3193,optimum,
+E4,weak-independent-t0.60-n100-s4014,4014,100,0.6,weak,independent,16,64,520,1738,greedy_ratio,ok,,3172,False,0.000102,,,,,,,3194.7531,3193,optimum,0.993423
+E4,weak-independent-t0.60-n100-s4014,4014,100,0.6,weak,independent,16,64,520,1738,greedy_scarcity,ok,,3172,False,0.00075,,,,,,,3194.7531,3193,optimum,0.993423
+E4,weak-independent-t0.60-n100-s4014,4014,100,0.6,weak,independent,16,64,520,1738,local_search,ok,,3185,False,0.000363,,,2,,,,3194.7531,3193,optimum,0.997495
+E4,weak-independent-t0.60-n100-s4015,4015,100,0.6,weak,independent,16,64,476,1824,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,3064.1364,3062,optimum,
+E4,weak-independent-t0.60-n100-s4015,4015,100,0.6,weak,independent,16,64,476,1824,branch_and_bound,ok,,3062,True,0.486397,,41937,,,,,3064.1364,3062,optimum,1.0
+E4,weak-independent-t0.60-n100-s4015,4015,100,0.6,weak,independent,16,64,476,1824,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.187462,,,,,,87052500,3064.1364,3062,optimum,
+E4,weak-independent-t0.60-n100-s4015,4015,100,0.6,weak,independent,16,64,476,1824,greedy_ratio,ok,,2942,False,0.000103,,,,,,,3064.1364,3062,optimum,0.96081
+E4,weak-independent-t0.60-n100-s4015,4015,100,0.6,weak,independent,16,64,476,1824,greedy_scarcity,ok,,3052,False,0.000774,,,,,,,3064.1364,3062,optimum,0.996734
+E4,weak-independent-t0.60-n100-s4015,4015,100,0.6,weak,independent,16,64,476,1824,local_search,ok,,3050,False,0.000768,,,5,,,,3064.1364,3062,optimum,0.996081
+E4,weak-independent-t0.60-n100-s4016,4016,100,0.6,weak,independent,16,64,505,1885,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1.3e-05,,,,,,,3343.4167,3341,optimum,
+E4,weak-independent-t0.60-n100-s4016,4016,100,0.6,weak,independent,16,64,505,1885,branch_and_bound,ok,,3341,True,0.027005,,2394,,,,,3343.4167,3341,optimum,1.0
+E4,weak-independent-t0.60-n100-s4016,4016,100,0.6,weak,independent,16,64,505,1885,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.478002,,,,,,95431600,3343.4167,3341,optimum,
+E4,weak-independent-t0.60-n100-s4016,4016,100,0.6,weak,independent,16,64,505,1885,greedy_ratio,ok,,3321,False,0.000118,,,,,,,3343.4167,3341,optimum,0.994014
+E4,weak-independent-t0.60-n100-s4016,4016,100,0.6,weak,independent,16,64,505,1885,greedy_scarcity,ok,,3336,False,0.000794,,,,,,,3343.4167,3341,optimum,0.998503
+E4,weak-independent-t0.60-n100-s4016,4016,100,0.6,weak,independent,16,64,505,1885,local_search,ok,,3335,False,0.000356,,,2,,,,3343.4167,3341,optimum,0.998204
+E4,weak-independent-t0.60-n100-s4017,4017,100,0.6,weak,independent,16,64,480,2017,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,9e-06,,,,,,,3357.7974,3354,optimum,
+E4,weak-independent-t0.60-n100-s4017,4017,100,0.6,weak,independent,16,64,480,2017,branch_and_bound,ok,,3354,True,0.024637,,2453,,,,,3357.7974,3354,optimum,1.0
+E4,weak-independent-t0.60-n100-s4017,4017,100,0.6,weak,independent,16,64,480,2017,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.157962,,,,,,97065800,3357.7974,3354,optimum,
+E4,weak-independent-t0.60-n100-s4017,4017,100,0.6,weak,independent,16,64,480,2017,greedy_ratio,ok,,3343,False,0.000103,,,,,,,3357.7974,3354,optimum,0.99672
+E4,weak-independent-t0.60-n100-s4017,4017,100,0.6,weak,independent,16,64,480,2017,greedy_scarcity,ok,,3336,False,0.000786,,,,,,,3357.7974,3354,optimum,0.994633
+E4,weak-independent-t0.60-n100-s4017,4017,100,0.6,weak,independent,16,64,480,2017,local_search,ok,,3343,False,0.000202,,,1,,,,3357.7974,3354,optimum,0.99672
+E4,weak-independent-t0.60-n100-s4018,4018,100,0.6,weak,independent,16,64,540,2118,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,3353.3892,3352,optimum,
+E4,weak-independent-t0.60-n100-s4018,4018,100,0.6,weak,independent,16,64,540,2118,branch_and_bound,ok,,3352,True,2.014213,,161004,,,,,3353.3892,3352,optimum,1.0
+E4,weak-independent-t0.60-n100-s4018,4018,100,0.6,weak,independent,16,64,540,2118,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.124375,,,,,,114637900,3353.3892,3352,optimum,
+E4,weak-independent-t0.60-n100-s4018,4018,100,0.6,weak,independent,16,64,540,2118,greedy_ratio,ok,,3246,False,0.000108,,,,,,,3353.3892,3352,optimum,0.968377
+E4,weak-independent-t0.60-n100-s4018,4018,100,0.6,weak,independent,16,64,540,2118,greedy_scarcity,ok,,3350,False,0.000742,,,,,,,3353.3892,3352,optimum,0.999403
+E4,weak-independent-t0.60-n100-s4018,4018,100,0.6,weak,independent,16,64,540,2118,local_search,ok,,3343,False,0.000579,,,4,,,,3353.3892,3352,optimum,0.997315
+E4,weak-independent-t0.60-n100-s4019,4019,100,0.6,weak,independent,16,64,510,2017,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,3269.8988,3266,optimum,
+E4,weak-independent-t0.60-n100-s4019,4019,100,0.6,weak,independent,16,64,510,2017,branch_and_bound,ok,,3266,True,0.043612,,3804,,,,,3269.8988,3266,optimum,1.0
+E4,weak-independent-t0.60-n100-s4019,4019,100,0.6,weak,independent,16,64,510,2017,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.242533,,,,,,103119800,3269.8988,3266,optimum,
+E4,weak-independent-t0.60-n100-s4019,4019,100,0.6,weak,independent,16,64,510,2017,greedy_ratio,ok,,3261,False,0.000117,,,,,,,3269.8988,3266,optimum,0.998469
+E4,weak-independent-t0.60-n100-s4019,4019,100,0.6,weak,independent,16,64,510,2017,greedy_scarcity,ok,,3262,False,0.000824,,,,,,,3269.8988,3266,optimum,0.998775
+E4,weak-independent-t0.60-n100-s4019,4019,100,0.6,weak,independent,16,64,510,2017,local_search,ok,,3266,False,0.000385,,,2,,,,3269.8988,3266,optimum,1.0
+E4,weak-independent-t0.70-n100-s4000,4000,100,0.7,weak,independent,16,64,604,2262,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,4247.1737,4246,optimum,
+E4,weak-independent-t0.70-n100-s4000,4000,100,0.7,weak,independent,16,64,604,2262,branch_and_bound,ok,,4246,True,0.009946,,369,,,,,4247.1737,4246,optimum,1.0
+E4,weak-independent-t0.70-n100-s4000,4000,100,0.7,weak,independent,16,64,604,2262,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.221254,,,,,,136911500,4247.1737,4246,optimum,
+E4,weak-independent-t0.70-n100-s4000,4000,100,0.7,weak,independent,16,64,604,2262,greedy_ratio,ok,,4223,False,0.000121,,,,,,,4247.1737,4246,optimum,0.994583
+E4,weak-independent-t0.70-n100-s4000,4000,100,0.7,weak,independent,16,64,604,2262,greedy_scarcity,ok,,4215,False,0.000858,,,,,,,4247.1737,4246,optimum,0.992699
+E4,weak-independent-t0.70-n100-s4000,4000,100,0.7,weak,independent,16,64,604,2262,local_search,ok,,4240,False,0.000393,,,2,,,,4247.1737,4246,optimum,0.998587
+E4,weak-independent-t0.70-n100-s4001,4001,100,0.7,weak,independent,16,64,606,2293,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,3884.3097,3883,optimum,
+E4,weak-independent-t0.70-n100-s4001,4001,100,0.7,weak,independent,16,64,606,2293,branch_and_bound,ok,,3883,True,0.032013,,581,,,,,3884.3097,3883,optimum,1.0
+E4,weak-independent-t0.70-n100-s4001,4001,100,0.7,weak,independent,16,64,606,2293,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.200019,,,,,,139245800,3884.3097,3883,optimum,
+E4,weak-independent-t0.70-n100-s4001,4001,100,0.7,weak,independent,16,64,606,2293,greedy_ratio,ok,,3861,False,0.000109,,,,,,,3884.3097,3883,optimum,0.994334
+E4,weak-independent-t0.70-n100-s4001,4001,100,0.7,weak,independent,16,64,606,2293,greedy_scarcity,ok,,3883,False,0.000963,,,,,,,3884.3097,3883,optimum,1.0
+E4,weak-independent-t0.70-n100-s4001,4001,100,0.7,weak,independent,16,64,606,2293,local_search,ok,,3874,False,0.000773,,,2,,,,3884.3097,3883,optimum,0.997682
+E4,weak-independent-t0.70-n100-s4002,4002,100,0.7,weak,independent,16,64,590,2358,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,3757.9571,3755,optimum,
+E4,weak-independent-t0.70-n100-s4002,4002,100,0.7,weak,independent,16,64,590,2358,branch_and_bound,ok,,3755,True,0.039613,,3600,,,,,3757.9571,3755,optimum,1.0
+E4,weak-independent-t0.70-n100-s4002,4002,100,0.7,weak,independent,16,64,590,2358,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.164815,,,,,,139416900,3757.9571,3755,optimum,
+E4,weak-independent-t0.70-n100-s4002,4002,100,0.7,weak,independent,16,64,590,2358,greedy_ratio,ok,,3743,False,0.00012,,,,,,,3757.9571,3755,optimum,0.996804
+E4,weak-independent-t0.70-n100-s4002,4002,100,0.7,weak,independent,16,64,590,2358,greedy_scarcity,ok,,3737,False,0.000817,,,,,,,3757.9571,3755,optimum,0.995206
+E4,weak-independent-t0.70-n100-s4002,4002,100,0.7,weak,independent,16,64,590,2358,local_search,ok,,3743,False,0.000207,,,1,,,,3757.9571,3755,optimum,0.996804
+E4,weak-independent-t0.70-n100-s4003,4003,100,0.7,weak,independent,16,64,602,2379,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1.2e-05,,,,,,,3950.7433,3948,optimum,
+E4,weak-independent-t0.70-n100-s4003,4003,100,0.7,weak,independent,16,64,602,2379,branch_and_bound,ok,,3948,True,0.010802,,576,,,,,3950.7433,3948,optimum,1.0
+E4,weak-independent-t0.70-n100-s4003,4003,100,0.7,weak,independent,16,64,602,2379,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.15243,,,,,,143514000,3950.7433,3948,optimum,
+E4,weak-independent-t0.70-n100-s4003,4003,100,0.7,weak,independent,16,64,602,2379,greedy_ratio,ok,,3948,False,0.000114,,,,,,,3950.7433,3948,optimum,1.0
+E4,weak-independent-t0.70-n100-s4003,4003,100,0.7,weak,independent,16,64,602,2379,greedy_scarcity,ok,,3944,False,0.000874,,,,,,,3950.7433,3948,optimum,0.998987
+E4,weak-independent-t0.70-n100-s4003,4003,100,0.7,weak,independent,16,64,602,2379,local_search,ok,,3948,False,0.000243,,,1,,,,3950.7433,3948,optimum,1.0
+E4,weak-independent-t0.70-n100-s4004,4004,100,0.7,weak,independent,16,64,589,2397,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,3771.5582,3770,optimum,
+E4,weak-independent-t0.70-n100-s4004,4004,100,0.7,weak,independent,16,64,589,2397,branch_and_bound,ok,,3770,True,0.007213,,402,,,,,3771.5582,3770,optimum,1.0
+E4,weak-independent-t0.70-n100-s4004,4004,100,0.7,weak,independent,16,64,589,2397,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.215278,,,,,,141482000,3771.5582,3770,optimum,
+E4,weak-independent-t0.70-n100-s4004,4004,100,0.7,weak,independent,16,64,589,2397,greedy_ratio,ok,,3760,False,0.000111,,,,,,,3771.5582,3770,optimum,0.997347
+E4,weak-independent-t0.70-n100-s4004,4004,100,0.7,weak,independent,16,64,589,2397,greedy_scarcity,ok,,3758,False,0.000806,,,,,,,3771.5582,3770,optimum,0.996817
+E4,weak-independent-t0.70-n100-s4004,4004,100,0.7,weak,independent,16,64,589,2397,local_search,ok,,3760,False,0.000212,,,1,,,,3771.5582,3770,optimum,0.997347
+E4,weak-independent-t0.70-n100-s4005,4005,100,0.7,weak,independent,16,64,523,2237,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,3790.926,3789,optimum,
+E4,weak-independent-t0.70-n100-s4005,4005,100,0.7,weak,independent,16,64,523,2237,branch_and_bound,ok,,3789,True,0.082039,,5425,,,,,3790.926,3789,optimum,1.0
+E4,weak-independent-t0.70-n100-s4005,4005,100,0.7,weak,independent,16,64,523,2237,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.269614,,,,,,117271200,3790.926,3789,optimum,
+E4,weak-independent-t0.70-n100-s4005,4005,100,0.7,weak,independent,16,64,523,2237,greedy_ratio,ok,,3740,False,0.000104,,,,,,,3790.926,3789,optimum,0.987068
+E4,weak-independent-t0.70-n100-s4005,4005,100,0.7,weak,independent,16,64,523,2237,greedy_scarcity,ok,,3765,False,0.000819,,,,,,,3790.926,3789,optimum,0.993666
+E4,weak-independent-t0.70-n100-s4005,4005,100,0.7,weak,independent,16,64,523,2237,local_search,ok,,3785,False,0.00045,,,3,,,,3790.926,3789,optimum,0.998944
+E4,weak-independent-t0.70-n100-s4006,4006,100,0.7,weak,independent,16,64,582,2154,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,3541.7216,3536,optimum,
+E4,weak-independent-t0.70-n100-s4006,4006,100,0.7,weak,independent,16,64,582,2154,branch_and_bound,ok,,3536,True,0.090291,,6906,,,,,3541.7216,3536,optimum,1.0
+E4,weak-independent-t0.70-n100-s4006,4006,100,0.7,weak,independent,16,64,582,2154,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.123255,,,,,,125636500,3541.7216,3536,optimum,
+E4,weak-independent-t0.70-n100-s4006,4006,100,0.7,weak,independent,16,64,582,2154,greedy_ratio,ok,,3530,False,0.000111,,,,,,,3541.7216,3536,optimum,0.998303
+E4,weak-independent-t0.70-n100-s4006,4006,100,0.7,weak,independent,16,64,582,2154,greedy_scarcity,ok,,3526,False,0.000845,,,,,,,3541.7216,3536,optimum,0.997172
+E4,weak-independent-t0.70-n100-s4006,4006,100,0.7,weak,independent,16,64,582,2154,local_search,ok,,3534,False,0.00034,,,2,,,,3541.7216,3536,optimum,0.999434
+E4,weak-independent-t0.70-n100-s4007,4007,100,0.7,weak,independent,16,64,595,2356,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1.3e-05,,,,,,,3933.1161,3930,optimum,
+E4,weak-independent-t0.70-n100-s4007,4007,100,0.7,weak,independent,16,64,595,2356,branch_and_bound,ok,,3930,True,0.015501,,1113,,,,,3933.1161,3930,optimum,1.0
+E4,weak-independent-t0.70-n100-s4007,4007,100,0.7,weak,independent,16,64,595,2356,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.16916,,,,,,140477200,3933.1161,3930,optimum,
+E4,weak-independent-t0.70-n100-s4007,4007,100,0.7,weak,independent,16,64,595,2356,greedy_ratio,ok,,3916,False,0.00011,,,,,,,3933.1161,3930,optimum,0.996438
+E4,weak-independent-t0.70-n100-s4007,4007,100,0.7,weak,independent,16,64,595,2356,greedy_scarcity,ok,,3919,False,0.000899,,,,,,,3933.1161,3930,optimum,0.997201
+E4,weak-independent-t0.70-n100-s4007,4007,100,0.7,weak,independent,16,64,595,2356,local_search,ok,,3921,False,0.000349,,,2,,,,3933.1161,3930,optimum,0.99771
+E4,weak-independent-t0.70-n100-s4008,4008,100,0.7,weak,independent,16,64,623,2069,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,3760.1963,3757,optimum,
+E4,weak-independent-t0.70-n100-s4008,4008,100,0.7,weak,independent,16,64,623,2069,branch_and_bound,ok,,3757,True,0.013499,,794,,,,,3760.1963,3757,optimum,1.0
+E4,weak-independent-t0.70-n100-s4008,4008,100,0.7,weak,independent,16,64,623,2069,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.191271,,,,,,129168000,3760.1963,3757,optimum,
+E4,weak-independent-t0.70-n100-s4008,4008,100,0.7,weak,independent,16,64,623,2069,greedy_ratio,ok,,3750,False,0.000105,,,,,,,3760.1963,3757,optimum,0.998137
+E4,weak-independent-t0.70-n100-s4008,4008,100,0.7,weak,independent,16,64,623,2069,greedy_scarcity,ok,,3747,False,0.000818,,,,,,,3760.1963,3757,optimum,0.997338
+E4,weak-independent-t0.70-n100-s4008,4008,100,0.7,weak,independent,16,64,623,2069,local_search,ok,,3753,False,0.000333,,,2,,,,3760.1963,3757,optimum,0.998935
+E4,weak-independent-t0.70-n100-s4009,4009,100,0.7,weak,independent,16,64,547,2224,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,3695.481,3693,optimum,
+E4,weak-independent-t0.70-n100-s4009,4009,100,0.7,weak,independent,16,64,547,2224,branch_and_bound,ok,,3693,True,0.044464,,3307,,,,,3695.481,3693,optimum,1.0
+E4,weak-independent-t0.70-n100-s4009,4009,100,0.7,weak,independent,16,64,547,2224,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.279062,,,,,,121930000,3695.481,3693,optimum,
+E4,weak-independent-t0.70-n100-s4009,4009,100,0.7,weak,independent,16,64,547,2224,greedy_ratio,ok,,3649,False,0.000123,,,,,,,3695.481,3693,optimum,0.988086
+E4,weak-independent-t0.70-n100-s4009,4009,100,0.7,weak,independent,16,64,547,2224,greedy_scarcity,ok,,3684,False,0.000819,,,,,,,3695.481,3693,optimum,0.997563
+E4,weak-independent-t0.70-n100-s4009,4009,100,0.7,weak,independent,16,64,547,2224,local_search,ok,,3681,False,0.000477,,,3,,,,3695.481,3693,optimum,0.996751
+E4,weak-independent-t0.70-n100-s4010,4010,100,0.7,weak,independent,16,64,540,2124,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,3345.7636,3345,optimum,
+E4,weak-independent-t0.70-n100-s4010,4010,100,0.7,weak,independent,16,64,540,2124,branch_and_bound,ok,,3345,True,0.169376,,8533,,,,,3345.7636,3345,optimum,1.0
+E4,weak-independent-t0.70-n100-s4010,4010,100,0.7,weak,independent,16,64,540,2124,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.236432,,,,,,114962500,3345.7636,3345,optimum,
+E4,weak-independent-t0.70-n100-s4010,4010,100,0.7,weak,independent,16,64,540,2124,greedy_ratio,ok,,3144,False,0.00011,,,,,,,3345.7636,3345,optimum,0.93991
+E4,weak-independent-t0.70-n100-s4010,4010,100,0.7,weak,independent,16,64,540,2124,greedy_scarcity,ok,,3345,False,0.000805,,,,,,,3345.7636,3345,optimum,1.0
+E4,weak-independent-t0.70-n100-s4010,4010,100,0.7,weak,independent,16,64,540,2124,local_search,ok,,3327,False,0.001208,,,9,,,,3345.7636,3345,optimum,0.994619
+E4,weak-independent-t0.70-n100-s4011,4011,100,0.7,weak,independent,16,64,631,2130,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,0.000411,,,,,,,3919.7727,3918,optimum,
+E4,weak-independent-t0.70-n100-s4011,4011,100,0.7,weak,independent,16,64,631,2130,branch_and_bound,ok,,3918,True,0.021846,,1479,,,,,3919.7727,3918,optimum,1.0
+E4,weak-independent-t0.70-n100-s4011,4011,100,0.7,weak,independent,16,64,631,2130,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.143731,,,,,,134679200,3919.7727,3918,optimum,
+E4,weak-independent-t0.70-n100-s4011,4011,100,0.7,weak,independent,16,64,631,2130,greedy_ratio,ok,,3898,False,0.000144,,,,,,,3919.7727,3918,optimum,0.994895
+E4,weak-independent-t0.70-n100-s4011,4011,100,0.7,weak,independent,16,64,631,2130,greedy_scarcity,ok,,3902,False,0.000865,,,,,,,3919.7727,3918,optimum,0.995916
+E4,weak-independent-t0.70-n100-s4011,4011,100,0.7,weak,independent,16,64,631,2130,local_search,ok,,3910,False,0.000352,,,2,,,,3919.7727,3918,optimum,0.997958
+E4,weak-independent-t0.70-n100-s4012,4012,100,0.7,weak,independent,16,64,613,2396,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,9e-06,,,,,,,3851.883,3850,optimum,
+E4,weak-independent-t0.70-n100-s4012,4012,100,0.7,weak,independent,16,64,613,2396,branch_and_bound,ok,,3850,True,0.405453,,29943,,,,,3851.883,3850,optimum,1.0
+E4,weak-independent-t0.70-n100-s4012,4012,100,0.7,weak,independent,16,64,613,2396,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.139766,,,,,,147175800,3851.883,3850,optimum,
+E4,weak-independent-t0.70-n100-s4012,4012,100,0.7,weak,independent,16,64,613,2396,greedy_ratio,ok,,3779,False,0.000108,,,,,,,3851.883,3850,optimum,0.981558
+E4,weak-independent-t0.70-n100-s4012,4012,100,0.7,weak,independent,16,64,613,2396,greedy_scarcity,ok,,3834,False,0.000811,,,,,,,3851.883,3850,optimum,0.995844
+E4,weak-independent-t0.70-n100-s4012,4012,100,0.7,weak,independent,16,64,613,2396,local_search,ok,,3838,False,0.000572,,,4,,,,3851.883,3850,optimum,0.996883
+E4,weak-independent-t0.70-n100-s4013,4013,100,0.7,weak,independent,16,64,608,2421,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,3810.8305,3808,optimum,
+E4,weak-independent-t0.70-n100-s4013,4013,100,0.7,weak,independent,16,64,608,2421,branch_and_bound,ok,,3808,True,0.022933,,1708,,,,,3810.8305,3808,optimum,1.0
+E4,weak-independent-t0.70-n100-s4013,4013,100,0.7,weak,independent,16,64,608,2421,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.113193,,,,,,147499800,3810.8305,3808,optimum,
+E4,weak-independent-t0.70-n100-s4013,4013,100,0.7,weak,independent,16,64,608,2421,greedy_ratio,ok,,3775,False,0.000109,,,,,,,3810.8305,3808,optimum,0.991334
+E4,weak-independent-t0.70-n100-s4013,4013,100,0.7,weak,independent,16,64,608,2421,greedy_scarcity,ok,,3793,False,0.000796,,,,,,,3810.8305,3808,optimum,0.996061
+E4,weak-independent-t0.70-n100-s4013,4013,100,0.7,weak,independent,16,64,608,2421,local_search,ok,,3789,False,0.000326,,,2,,,,3810.8305,3808,optimum,0.995011
+E4,weak-independent-t0.70-n100-s4014,4014,100,0.7,weak,independent,16,64,607,2027,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,3667.838,3666,optimum,
+E4,weak-independent-t0.70-n100-s4014,4014,100,0.7,weak,independent,16,64,607,2027,branch_and_bound,ok,,3666,True,0.012417,,979,,,,,3667.838,3666,optimum,1.0
+E4,weak-independent-t0.70-n100-s4014,4014,100,0.7,weak,independent,16,64,607,2027,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.140547,,,,,,123302400,3667.838,3666,optimum,
+E4,weak-independent-t0.70-n100-s4014,4014,100,0.7,weak,independent,16,64,607,2027,greedy_ratio,ok,,3662,False,0.000107,,,,,,,3667.838,3666,optimum,0.998909
+E4,weak-independent-t0.70-n100-s4014,4014,100,0.7,weak,independent,16,64,607,2027,greedy_scarcity,ok,,3661,False,0.00096,,,,,,,3667.838,3666,optimum,0.998636
+E4,weak-independent-t0.70-n100-s4014,4014,100,0.7,weak,independent,16,64,607,2027,local_search,ok,,3662,False,0.000221,,,1,,,,3667.838,3666,optimum,0.998909
+E4,weak-independent-t0.70-n100-s4015,4015,100,0.7,weak,independent,16,64,555,2128,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,3517.0,3516,optimum,
+E4,weak-independent-t0.70-n100-s4015,4015,100,0.7,weak,independent,16,64,555,2128,branch_and_bound,ok,,3516,True,0.099117,,6409,,,,,3517.0,3516,optimum,1.0
+E4,weak-independent-t0.70-n100-s4015,4015,100,0.7,weak,independent,16,64,555,2128,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.172906,,,,,,118372400,3517.0,3516,optimum,
+E4,weak-independent-t0.70-n100-s4015,4015,100,0.7,weak,independent,16,64,555,2128,greedy_ratio,ok,,3455,False,0.000111,,,,,,,3517.0,3516,optimum,0.982651
+E4,weak-independent-t0.70-n100-s4015,4015,100,0.7,weak,independent,16,64,555,2128,greedy_scarcity,ok,,3512,False,0.000863,,,,,,,3517.0,3516,optimum,0.998862
+E4,weak-independent-t0.70-n100-s4015,4015,100,0.7,weak,independent,16,64,555,2128,local_search,ok,,3511,False,0.000609,,,4,,,,3517.0,3516,optimum,0.998578
+E4,weak-independent-t0.70-n100-s4016,4016,100,0.7,weak,independent,16,64,589,2199,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1.2e-05,,,,,,,3837.6304,3834,optimum,
+E4,weak-independent-t0.70-n100-s4016,4016,100,0.7,weak,independent,16,64,589,2199,branch_and_bound,ok,,3834,True,0.015324,,885,,,,,3837.6304,3834,optimum,1.0
+E4,weak-independent-t0.70-n100-s4016,4016,100,0.7,weak,independent,16,64,589,2199,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.228626,,,,,,129800000,3837.6304,3834,optimum,
+E4,weak-independent-t0.70-n100-s4016,4016,100,0.7,weak,independent,16,64,589,2199,greedy_ratio,ok,,3831,False,0.000116,,,,,,,3837.6304,3834,optimum,0.999218
+E4,weak-independent-t0.70-n100-s4016,4016,100,0.7,weak,independent,16,64,589,2199,greedy_scarcity,ok,,3822,False,0.000863,,,,,,,3837.6304,3834,optimum,0.99687
+E4,weak-independent-t0.70-n100-s4016,4016,100,0.7,weak,independent,16,64,589,2199,local_search,ok,,3831,False,0.000261,,,1,,,,3837.6304,3834,optimum,0.999218
+E4,weak-independent-t0.70-n100-s4017,4017,100,0.7,weak,independent,16,64,560,2353,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1e-05,,,,,,,3845.8945,3844,optimum,
+E4,weak-independent-t0.70-n100-s4017,4017,100,0.7,weak,independent,16,64,560,2353,branch_and_bound,ok,,3844,True,0.011837,,861,,,,,3845.8945,3844,optimum,1.0
+E4,weak-independent-t0.70-n100-s4017,4017,100,0.7,weak,independent,16,64,560,2353,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.235198,,,,,,132059400,3845.8945,3844,optimum,
+E4,weak-independent-t0.70-n100-s4017,4017,100,0.7,weak,independent,16,64,560,2353,greedy_ratio,ok,,3824,False,0.000106,,,,,,,3845.8945,3844,optimum,0.994797
+E4,weak-independent-t0.70-n100-s4017,4017,100,0.7,weak,independent,16,64,560,2353,greedy_scarcity,ok,,3829,False,0.000796,,,,,,,3845.8945,3844,optimum,0.996098
+E4,weak-independent-t0.70-n100-s4017,4017,100,0.7,weak,independent,16,64,560,2353,local_search,ok,,3829,False,0.000333,,,2,,,,3845.8945,3844,optimum,0.996098
+E4,weak-independent-t0.70-n100-s4018,4018,100,0.7,weak,independent,16,64,630,2471,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,3852.5714,3850,optimum,
+E4,weak-independent-t0.70-n100-s4018,4018,100,0.7,weak,independent,16,64,630,2471,branch_and_bound,ok,,3850,True,5.815268,,403848,,,,,3852.5714,3850,optimum,1.0
+E4,weak-independent-t0.70-n100-s4018,4018,100,0.7,weak,independent,16,64,630,2471,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.18073,,,,,,155983200,3852.5714,3850,optimum,
+E4,weak-independent-t0.70-n100-s4018,4018,100,0.7,weak,independent,16,64,630,2471,greedy_ratio,ok,,3761,False,0.000129,,,,,,,3852.5714,3850,optimum,0.976883
+E4,weak-independent-t0.70-n100-s4018,4018,100,0.7,weak,independent,16,64,630,2471,greedy_scarcity,ok,,3841,False,0.000839,,,,,,,3852.5714,3850,optimum,0.997662
+E4,weak-independent-t0.70-n100-s4018,4018,100,0.7,weak,independent,16,64,630,2471,local_search,ok,,3839,False,0.000573,,,4,,,,3852.5714,3850,optimum,0.997143
+E4,weak-independent-t0.70-n100-s4019,4019,100,0.7,weak,independent,16,64,595,2354,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,3758.1823,3757,optimum,
+E4,weak-independent-t0.70-n100-s4019,4019,100,0.7,weak,independent,16,64,595,2354,branch_and_bound,ok,,3757,True,0.116867,,7782,,,,,3758.1823,3757,optimum,1.0
+E4,weak-independent-t0.70-n100-s4019,4019,100,0.7,weak,independent,16,64,595,2354,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.150177,,,,,,140358000,3758.1823,3757,optimum,
+E4,weak-independent-t0.70-n100-s4019,4019,100,0.7,weak,independent,16,64,595,2354,greedy_ratio,ok,,3736,False,0.000109,,,,,,,3758.1823,3757,optimum,0.99441
+E4,weak-independent-t0.70-n100-s4019,4019,100,0.7,weak,independent,16,64,595,2354,greedy_scarcity,ok,,3736,False,0.000942,,,,,,,3758.1823,3757,optimum,0.99441
+E4,weak-independent-t0.70-n100-s4019,4019,100,0.7,weak,independent,16,64,595,2354,local_search,ok,,3754,False,0.000676,,,3,,,,3758.1823,3757,optimum,0.999201
+E4,weak-independent-t0.80-n100-s4000,4000,100,0.8,weak,independent,16,64,690,2585,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1.9e-05,,,,,,,4787.7719,4785,optimum,
+E4,weak-independent-t0.80-n100-s4000,4000,100,0.8,weak,independent,16,64,690,2585,branch_and_bound,ok,,4785,True,0.06051,,3364,,,,,4787.7719,4785,optimum,1.0
+E4,weak-independent-t0.80-n100-s4000,4000,100,0.8,weak,independent,16,64,690,2585,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.152447,,,,,,178692600,4787.7719,4785,optimum,
+E4,weak-independent-t0.80-n100-s4000,4000,100,0.8,weak,independent,16,64,690,2585,greedy_ratio,ok,,4778,False,0.00011,,,,,,,4787.7719,4785,optimum,0.998537
+E4,weak-independent-t0.80-n100-s4000,4000,100,0.8,weak,independent,16,64,690,2585,greedy_scarcity,ok,,4773,False,0.000894,,,,,,,4787.7719,4785,optimum,0.997492
+E4,weak-independent-t0.80-n100-s4000,4000,100,0.8,weak,independent,16,64,690,2585,local_search,ok,,4781,False,0.000335,,,2,,,,4787.7719,4785,optimum,0.999164
+E4,weak-independent-t0.80-n100-s4001,4001,100,0.8,weak,independent,16,64,692,2620,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,0.000581,,,,,,,4368.7168,4366,optimum,
+E4,weak-independent-t0.80-n100-s4001,4001,100,0.8,weak,independent,16,64,692,2620,branch_and_bound,ok,,4366,True,0.016982,,1135,,,,,4368.7168,4366,optimum,1.0
+E4,weak-independent-t0.80-n100-s4001,4001,100,0.8,weak,independent,16,64,692,2620,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.147625,,,,,,181635300,4368.7168,4366,optimum,
+E4,weak-independent-t0.80-n100-s4001,4001,100,0.8,weak,independent,16,64,692,2620,greedy_ratio,ok,,4337,False,0.000106,,,,,,,4368.7168,4366,optimum,0.993358
+E4,weak-independent-t0.80-n100-s4001,4001,100,0.8,weak,independent,16,64,692,2620,greedy_scarcity,ok,,4349,False,0.000865,,,,,,,4368.7168,4366,optimum,0.996106
+E4,weak-independent-t0.80-n100-s4001,4001,100,0.8,weak,independent,16,64,692,2620,local_search,ok,,4359,False,0.000343,,,2,,,,4368.7168,4366,optimum,0.998397
+E4,weak-independent-t0.80-n100-s4002,4002,100,0.8,weak,independent,16,64,675,2695,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,4224.622,4221,optimum,
+E4,weak-independent-t0.80-n100-s4002,4002,100,0.8,weak,independent,16,64,675,2695,branch_and_bound,ok,,4221,True,0.022287,,1446,,,,,4224.622,4221,optimum,1.0
+E4,weak-independent-t0.80-n100-s4002,4002,100,0.8,weak,independent,16,64,675,2695,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.189662,,,,,,182249600,4224.622,4221,optimum,
+E4,weak-independent-t0.80-n100-s4002,4002,100,0.8,weak,independent,16,64,675,2695,greedy_ratio,ok,,4214,False,0.000113,,,,,,,4224.622,4221,optimum,0.998342
+E4,weak-independent-t0.80-n100-s4002,4002,100,0.8,weak,independent,16,64,675,2695,greedy_scarcity,ok,,4208,False,0.000912,,,,,,,4224.622,4221,optimum,0.99692
+E4,weak-independent-t0.80-n100-s4002,4002,100,0.8,weak,independent,16,64,675,2695,local_search,ok,,4221,False,0.000312,,,2,,,,4224.622,4221,optimum,1.0
+E4,weak-independent-t0.80-n100-s4003,4003,100,0.8,weak,independent,16,64,688,2719,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,4449.0629,4446,optimum,
+E4,weak-independent-t0.80-n100-s4003,4003,100,0.8,weak,independent,16,64,688,2719,branch_and_bound,ok,,4446,True,0.008176,,355,,,,,4449.0629,4446,optimum,1.0
+E4,weak-independent-t0.80-n100-s4003,4003,100,0.8,weak,independent,16,64,688,2719,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.226603,,,,,,187408000,4449.0629,4446,optimum,
+E4,weak-independent-t0.80-n100-s4003,4003,100,0.8,weak,independent,16,64,688,2719,greedy_ratio,ok,,4439,False,0.000129,,,,,,,4449.0629,4446,optimum,0.998426
+E4,weak-independent-t0.80-n100-s4003,4003,100,0.8,weak,independent,16,64,688,2719,greedy_scarcity,ok,,4439,False,0.000884,,,,,,,4449.0629,4446,optimum,0.998426
+E4,weak-independent-t0.80-n100-s4003,4003,100,0.8,weak,independent,16,64,688,2719,local_search,ok,,4442,False,0.000295,,,2,,,,4449.0629,4446,optimum,0.9991
+E4,weak-independent-t0.80-n100-s4004,4004,100,0.8,weak,independent,16,64,673,2740,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1.7e-05,,,,,,,4226.6765,4225,optimum,
+E4,weak-independent-t0.80-n100-s4004,4004,100,0.8,weak,independent,16,64,673,2740,branch_and_bound,ok,,4225,True,0.009039,,435,,,,,4226.6765,4225,optimum,1.0
+E4,weak-independent-t0.80-n100-s4004,4004,100,0.8,weak,independent,16,64,673,2740,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.083521,,,,,,184743400,4226.6765,4225,optimum,
+E4,weak-independent-t0.80-n100-s4004,4004,100,0.8,weak,independent,16,64,673,2740,greedy_ratio,ok,,4213,False,0.00011,,,,,,,4226.6765,4225,optimum,0.99716
+E4,weak-independent-t0.80-n100-s4004,4004,100,0.8,weak,independent,16,64,673,2740,greedy_scarcity,ok,,4206,False,0.000875,,,,,,,4226.6765,4225,optimum,0.995503
+E4,weak-independent-t0.80-n100-s4004,4004,100,0.8,weak,independent,16,64,673,2740,local_search,ok,,4222,False,0.000311,,,2,,,,4226.6765,4225,optimum,0.99929
+E4,weak-independent-t0.80-n100-s4005,4005,100,0.8,weak,independent,16,64,598,2556,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1.2e-05,,,,,,,4267.1306,4265,optimum,
+E4,weak-independent-t0.80-n100-s4005,4005,100,0.8,weak,independent,16,64,598,2556,branch_and_bound,ok,,4265,True,0.105293,,6493,,,,,4267.1306,4265,optimum,1.0
+E4,weak-independent-t0.80-n100-s4005,4005,100,0.8,weak,independent,16,64,598,2556,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.156837,,,,,,153164300,4267.1306,4265,optimum,
+E4,weak-independent-t0.80-n100-s4005,4005,100,0.8,weak,independent,16,64,598,2556,greedy_ratio,ok,,4241,False,0.000106,,,,,,,4267.1306,4265,optimum,0.994373
+E4,weak-independent-t0.80-n100-s4005,4005,100,0.8,weak,independent,16,64,598,2556,greedy_scarcity,ok,,4253,False,0.000862,,,,,,,4267.1306,4265,optimum,0.997186
+E4,weak-independent-t0.80-n100-s4005,4005,100,0.8,weak,independent,16,64,598,2556,local_search,ok,,4256,False,0.000295,,,2,,,,4267.1306,4265,optimum,0.99789
+E4,weak-independent-t0.80-n100-s4006,4006,100,0.8,weak,independent,16,64,665,2462,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,3969.9464,3967,optimum,
+E4,weak-independent-t0.80-n100-s4006,4006,100,0.8,weak,independent,16,64,665,2462,branch_and_bound,ok,,3967,True,0.059846,,3621,,,,,3969.9464,3967,optimum,1.0
+E4,weak-independent-t0.80-n100-s4006,4006,100,0.8,weak,independent,16,64,665,2462,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.161626,,,,,,164035800,3969.9464,3967,optimum,
+E4,weak-independent-t0.80-n100-s4006,4006,100,0.8,weak,independent,16,64,665,2462,greedy_ratio,ok,,3945,False,0.00011,,,,,,,3969.9464,3967,optimum,0.994454
+E4,weak-independent-t0.80-n100-s4006,4006,100,0.8,weak,independent,16,64,665,2462,greedy_scarcity,ok,,3955,False,0.000867,,,,,,,3969.9464,3967,optimum,0.996975
+E4,weak-independent-t0.80-n100-s4006,4006,100,0.8,weak,independent,16,64,665,2462,local_search,ok,,3962,False,0.000297,,,2,,,,3969.9464,3967,optimum,0.99874
+E4,weak-independent-t0.80-n100-s4007,4007,100,0.8,weak,independent,16,64,680,2693,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,4423.6041,4421,optimum,
+E4,weak-independent-t0.80-n100-s4007,4007,100,0.8,weak,independent,16,64,680,2693,branch_and_bound,ok,,4421,True,0.019146,,1267,,,,,4423.6041,4421,optimum,1.0
+E4,weak-independent-t0.80-n100-s4007,4007,100,0.8,weak,independent,16,64,680,2693,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.121861,,,,,,183461400,4423.6041,4421,optimum,
+E4,weak-independent-t0.80-n100-s4007,4007,100,0.8,weak,independent,16,64,680,2693,greedy_ratio,ok,,4413,False,0.000106,,,,,,,4423.6041,4421,optimum,0.99819
+E4,weak-independent-t0.80-n100-s4007,4007,100,0.8,weak,independent,16,64,680,2693,greedy_scarcity,ok,,4413,False,0.000874,,,,,,,4423.6041,4421,optimum,0.99819
+E4,weak-independent-t0.80-n100-s4007,4007,100,0.8,weak,independent,16,64,680,2693,local_search,ok,,4414,False,0.000298,,,2,,,,4423.6041,4421,optimum,0.998417
+E4,weak-independent-t0.80-n100-s4008,4008,100,0.8,weak,independent,16,64,712,2364,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,5.5e-05,,,,,,,4226.1824,4224,optimum,
+E4,weak-independent-t0.80-n100-s4008,4008,100,0.8,weak,independent,16,64,712,2364,branch_and_bound,ok,,4224,True,0.012379,,677,,,,,4226.1824,4224,optimum,1.0
+E4,weak-independent-t0.80-n100-s4008,4008,100,0.8,weak,independent,16,64,712,2364,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.117594,,,,,,168624500,4226.1824,4224,optimum,
+E4,weak-independent-t0.80-n100-s4008,4008,100,0.8,weak,independent,16,64,712,2364,greedy_ratio,ok,,4211,False,0.000109,,,,,,,4226.1824,4224,optimum,0.996922
+E4,weak-independent-t0.80-n100-s4008,4008,100,0.8,weak,independent,16,64,712,2364,greedy_scarcity,ok,,4205,False,0.000905,,,,,,,4226.1824,4224,optimum,0.995502
+E4,weak-independent-t0.80-n100-s4008,4008,100,0.8,weak,independent,16,64,712,2364,local_search,ok,,4217,False,0.000303,,,2,,,,4226.1824,4224,optimum,0.998343
+E4,weak-independent-t0.80-n100-s4009,4009,100,0.8,weak,independent,16,64,625,2542,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,4155.0916,4152,optimum,
+E4,weak-independent-t0.80-n100-s4009,4009,100,0.8,weak,independent,16,64,625,2542,branch_and_bound,ok,,4152,True,0.02951,,1612,,,,,4155.0916,4152,optimum,1.0
+E4,weak-independent-t0.80-n100-s4009,4009,100,0.8,weak,independent,16,64,625,2542,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.097783,,,,,,159191800,4155.0916,4152,optimum,
+E4,weak-independent-t0.80-n100-s4009,4009,100,0.8,weak,independent,16,64,625,2542,greedy_ratio,ok,,4152,False,0.00011,,,,,,,4155.0916,4152,optimum,1.0
+E4,weak-independent-t0.80-n100-s4009,4009,100,0.8,weak,independent,16,64,625,2542,greedy_scarcity,ok,,4142,False,0.000875,,,,,,,4155.0916,4152,optimum,0.997592
+E4,weak-independent-t0.80-n100-s4009,4009,100,0.8,weak,independent,16,64,625,2542,local_search,ok,,4152,False,0.000189,,,1,,,,4155.0916,4152,optimum,1.0
+E4,weak-independent-t0.80-n100-s4010,4010,100,0.8,weak,independent,16,64,617,2428,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,3753.1232,3749,optimum,
+E4,weak-independent-t0.80-n100-s4010,4010,100,0.8,weak,independent,16,64,617,2428,branch_and_bound,ok,,3749,True,0.018026,,1082,,,,,3753.1232,3749,optimum,1.0
+E4,weak-independent-t0.80-n100-s4010,4010,100,0.8,weak,independent,16,64,617,2428,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.211781,,,,,,150112200,3753.1232,3749,optimum,
+E4,weak-independent-t0.80-n100-s4010,4010,100,0.8,weak,independent,16,64,617,2428,greedy_ratio,ok,,3703,False,0.000107,,,,,,,3753.1232,3749,optimum,0.98773
+E4,weak-independent-t0.80-n100-s4010,4010,100,0.8,weak,independent,16,64,617,2428,greedy_scarcity,ok,,3746,False,0.000867,,,,,,,3753.1232,3749,optimum,0.9992
+E4,weak-independent-t0.80-n100-s4010,4010,100,0.8,weak,independent,16,64,617,2428,local_search,ok,,3743,False,0.000528,,,4,,,,3753.1232,3749,optimum,0.9984
+E4,weak-independent-t0.80-n100-s4011,4011,100,0.8,weak,independent,16,64,721,2435,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,4413.128,4410,optimum,
+E4,weak-independent-t0.80-n100-s4011,4011,100,0.8,weak,independent,16,64,721,2435,branch_and_bound,ok,,4410,True,0.018682,,1137,,,,,4413.128,4410,optimum,1.0
+E4,weak-independent-t0.80-n100-s4011,4011,100,0.8,weak,independent,16,64,721,2435,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.108768,,,,,,175879200,4413.128,4410,optimum,
+E4,weak-independent-t0.80-n100-s4011,4011,100,0.8,weak,independent,16,64,721,2435,greedy_ratio,ok,,4410,False,0.000109,,,,,,,4413.128,4410,optimum,1.0
+E4,weak-independent-t0.80-n100-s4011,4011,100,0.8,weak,independent,16,64,721,2435,greedy_scarcity,ok,,4406,False,0.000886,,,,,,,4413.128,4410,optimum,0.999093
+E4,weak-independent-t0.80-n100-s4011,4011,100,0.8,weak,independent,16,64,721,2435,local_search,ok,,4410,False,0.00019,,,1,,,,4413.128,4410,optimum,1.0
+E4,weak-independent-t0.80-n100-s4012,4012,100,0.8,weak,independent,16,64,700,2739,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,4332.619,4327,optimum,
+E4,weak-independent-t0.80-n100-s4012,4012,100,0.8,weak,independent,16,64,700,2739,branch_and_bound,ok,,4327,True,0.240032,,13582,,,,,4332.619,4327,optimum,1.0
+E4,weak-independent-t0.80-n100-s4012,4012,100,0.8,weak,independent,16,64,700,2739,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.159315,,,,,,192074000,4332.619,4327,optimum,
+E4,weak-independent-t0.80-n100-s4012,4012,100,0.8,weak,independent,16,64,700,2739,greedy_ratio,ok,,4318,False,0.000109,,,,,,,4332.619,4327,optimum,0.99792
+E4,weak-independent-t0.80-n100-s4012,4012,100,0.8,weak,independent,16,64,700,2739,greedy_scarcity,ok,,4314,False,0.000882,,,,,,,4332.619,4327,optimum,0.996996
+E4,weak-independent-t0.80-n100-s4012,4012,100,0.8,weak,independent,16,64,700,2739,local_search,ok,,4318,False,0.000193,,,1,,,,4332.619,4327,optimum,0.99792
+E4,weak-independent-t0.80-n100-s4013,4013,100,0.8,weak,independent,16,64,695,2767,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1.3e-05,,,,,,,4273.1852,4270,optimum,
+E4,weak-independent-t0.80-n100-s4013,4013,100,0.8,weak,independent,16,64,695,2767,branch_and_bound,ok,,4270,True,0.012363,,714,,,,,4273.1852,4270,optimum,1.0
+E4,weak-independent-t0.80-n100-s4013,4013,100,0.8,weak,independent,16,64,695,2767,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.117905,,,,,,192652800,4273.1852,4270,optimum,
+E4,weak-independent-t0.80-n100-s4013,4013,100,0.8,weak,independent,16,64,695,2767,greedy_ratio,ok,,4255,False,0.000113,,,,,,,4273.1852,4270,optimum,0.996487
+E4,weak-independent-t0.80-n100-s4013,4013,100,0.8,weak,independent,16,64,695,2767,greedy_scarcity,ok,,4255,False,0.000894,,,,,,,4273.1852,4270,optimum,0.996487
+E4,weak-independent-t0.80-n100-s4013,4013,100,0.8,weak,independent,16,64,695,2767,local_search,ok,,4261,False,0.000299,,,2,,,,4273.1852,4270,optimum,0.997892
+E4,weak-independent-t0.80-n100-s4014,4014,100,0.8,weak,independent,16,64,694,2317,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,4130.0,4128,optimum,
+E4,weak-independent-t0.80-n100-s4014,4014,100,0.8,weak,independent,16,64,694,2317,branch_and_bound,ok,,4128,True,0.027793,,2021,,,,,4130.0,4128,optimum,1.0
+E4,weak-independent-t0.80-n100-s4014,4014,100,0.8,weak,independent,16,64,694,2317,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.220559,,,,,,161101000,4130.0,4128,optimum,
+E4,weak-independent-t0.80-n100-s4014,4014,100,0.8,weak,independent,16,64,694,2317,greedy_ratio,ok,,4104,False,0.000106,,,,,,,4130.0,4128,optimum,0.994186
+E4,weak-independent-t0.80-n100-s4014,4014,100,0.8,weak,independent,16,64,694,2317,greedy_scarcity,ok,,4116,False,0.000877,,,,,,,4130.0,4128,optimum,0.997093
+E4,weak-independent-t0.80-n100-s4014,4014,100,0.8,weak,independent,16,64,694,2317,local_search,ok,,4123,False,0.000309,,,2,,,,4130.0,4128,optimum,0.998789
+E4,weak-independent-t0.80-n100-s4015,4015,100,0.8,weak,independent,16,64,635,2432,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,3956.8538,3955,optimum,
+E4,weak-independent-t0.80-n100-s4015,4015,100,0.8,weak,independent,16,64,635,2432,branch_and_bound,ok,,3955,True,0.648171,,34101,,,,,3956.8538,3955,optimum,1.0
+E4,weak-independent-t0.80-n100-s4015,4015,100,0.8,weak,independent,16,64,635,2432,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.157699,,,,,,154738800,3956.8538,3955,optimum,
+E4,weak-independent-t0.80-n100-s4015,4015,100,0.8,weak,independent,16,64,635,2432,greedy_ratio,ok,,3869,False,0.00011,,,,,,,3956.8538,3955,optimum,0.978255
+E4,weak-independent-t0.80-n100-s4015,4015,100,0.8,weak,independent,16,64,635,2432,greedy_scarcity,ok,,3944,False,0.000903,,,,,,,3956.8538,3955,optimum,0.997219
+E4,weak-independent-t0.80-n100-s4015,4015,100,0.8,weak,independent,16,64,635,2432,local_search,ok,,3951,False,0.000526,,,4,,,,3956.8538,3955,optimum,0.998989
+E4,weak-independent-t0.80-n100-s4016,4016,100,0.8,weak,independent,16,64,673,2513,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,4306.0843,4303,optimum,
+E4,weak-independent-t0.80-n100-s4016,4016,100,0.8,weak,independent,16,64,673,2513,branch_and_bound,ok,,4303,True,0.015861,,762,,,,,4306.0843,4303,optimum,1.0
+E4,weak-independent-t0.80-n100-s4016,4016,100,0.8,weak,independent,16,64,673,2513,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.155689,,,,,,169443600,4306.0843,4303,optimum,
+E4,weak-independent-t0.80-n100-s4016,4016,100,0.8,weak,independent,16,64,673,2513,greedy_ratio,ok,,4269,False,0.000109,,,,,,,4306.0843,4303,optimum,0.992099
+E4,weak-independent-t0.80-n100-s4016,4016,100,0.8,weak,independent,16,64,673,2513,greedy_scarcity,ok,,4294,False,0.000892,,,,,,,4306.0843,4303,optimum,0.997908
+E4,weak-independent-t0.80-n100-s4016,4016,100,0.8,weak,independent,16,64,673,2513,local_search,ok,,4297,False,0.000292,,,2,,,,4306.0843,4303,optimum,0.998606
+E4,weak-independent-t0.80-n100-s4017,4017,100,0.8,weak,independent,16,64,640,2689,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,4.2e-05,,,,,,,4309.2186,4305,optimum,
+E4,weak-independent-t0.80-n100-s4017,4017,100,0.8,weak,independent,16,64,640,2689,branch_and_bound,ok,,4305,True,0.014867,,950,,,,,4309.2186,4305,optimum,1.0
+E4,weak-independent-t0.80-n100-s4017,4017,100,0.8,weak,independent,16,64,640,2689,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.147752,,,,,,172429000,4309.2186,4305,optimum,
+E4,weak-independent-t0.80-n100-s4017,4017,100,0.8,weak,independent,16,64,640,2689,greedy_ratio,ok,,4297,False,0.000113,,,,,,,4309.2186,4305,optimum,0.998142
+E4,weak-independent-t0.80-n100-s4017,4017,100,0.8,weak,independent,16,64,640,2689,greedy_scarcity,ok,,4288,False,0.000884,,,,,,,4309.2186,4305,optimum,0.996051
+E4,weak-independent-t0.80-n100-s4017,4017,100,0.8,weak,independent,16,64,640,2689,local_search,ok,,4303,False,0.000303,,,2,,,,4309.2186,4305,optimum,0.999535
+E4,weak-independent-t0.80-n100-s4018,4018,100,0.8,weak,independent,16,64,720,2824,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,4333.75,4331,optimum,
+E4,weak-independent-t0.80-n100-s4018,4018,100,0.8,weak,independent,16,64,720,2824,branch_and_bound,ok,,4331,True,0.465161,,28264,,,,,4333.75,4331,optimum,1.0
+E4,weak-independent-t0.80-n100-s4018,4018,100,0.8,weak,independent,16,64,720,2824,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.221249,,,,,,203682500,4333.75,4331,optimum,
+E4,weak-independent-t0.80-n100-s4018,4018,100,0.8,weak,independent,16,64,720,2824,greedy_ratio,ok,,4227,False,0.00011,,,,,,,4333.75,4331,optimum,0.975987
+E4,weak-independent-t0.80-n100-s4018,4018,100,0.8,weak,independent,16,64,720,2824,greedy_scarcity,ok,,4328,False,0.000888,,,,,,,4333.75,4331,optimum,0.999307
+E4,weak-independent-t0.80-n100-s4018,4018,100,0.8,weak,independent,16,64,720,2824,local_search,ok,,4320,False,0.000635,,,5,,,,4333.75,4331,optimum,0.99746
+E4,weak-independent-t0.80-n100-s4019,4019,100,0.8,weak,independent,16,64,680,2690,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,5e-05,,,,,,,4234.7286,4230,optimum,
+E4,weak-independent-t0.80-n100-s4019,4019,100,0.8,weak,independent,16,64,680,2690,branch_and_bound,ok,,4230,True,0.03468,,2079,,,,,4234.7286,4230,optimum,1.0
+E4,weak-independent-t0.80-n100-s4019,4019,100,0.8,weak,independent,16,64,680,2690,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.241735,,,,,,183257100,4234.7286,4230,optimum,
+E4,weak-independent-t0.80-n100-s4019,4019,100,0.8,weak,independent,16,64,680,2690,greedy_ratio,ok,,4226,False,0.00014,,,,,,,4234.7286,4230,optimum,0.999054
+E4,weak-independent-t0.80-n100-s4019,4019,100,0.8,weak,independent,16,64,680,2690,greedy_scarcity,ok,,4225,False,0.000942,,,,,,,4234.7286,4230,optimum,0.998818
+E4,weak-independent-t0.80-n100-s4019,4019,100,0.8,weak,independent,16,64,680,2690,local_search,ok,,4228,False,0.000336,,,2,,,,4234.7286,4230,optimum,0.999527
+E4,weak-independent-t0.90-n100-s4000,4000,100,0.9,weak,independent,16,64,776,2908,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,5311.3949,5309,optimum,
+E4,weak-independent-t0.90-n100-s4000,4000,100,0.9,weak,independent,16,64,776,2908,branch_and_bound,ok,,5309,True,0.015716,,491,,,,,5311.3949,5309,optimum,1.0
+E4,weak-independent-t0.90-n100-s4000,4000,100,0.9,weak,independent,16,64,776,2908,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.217714,,,,,,226029300,5311.3949,5309,optimum,
+E4,weak-independent-t0.90-n100-s4000,4000,100,0.9,weak,independent,16,64,776,2908,greedy_ratio,ok,,5300,False,0.000117,,,,,,,5311.3949,5309,optimum,0.998305
+E4,weak-independent-t0.90-n100-s4000,4000,100,0.9,weak,independent,16,64,776,2908,greedy_scarcity,ok,,5309,False,0.001029,,,,,,,5311.3949,5309,optimum,1.0
+E4,weak-independent-t0.90-n100-s4000,4000,100,0.9,weak,independent,16,64,776,2908,local_search,ok,,5302,False,0.000263,,,2,,,,5311.3949,5309,optimum,0.998681
+E4,weak-independent-t0.90-n100-s4001,4001,100,0.9,weak,independent,16,64,779,2948,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,4826.5,4823,optimum,
+E4,weak-independent-t0.90-n100-s4001,4001,100,0.9,weak,independent,16,64,779,2948,branch_and_bound,ok,,4823,True,0.020768,,959,,,,,4826.5,4823,optimum,1.0
+E4,weak-independent-t0.90-n100-s4001,4001,100,0.9,weak,independent,16,64,779,2948,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.153372,,,,,,230022000,4826.5,4823,optimum,
+E4,weak-independent-t0.90-n100-s4001,4001,100,0.9,weak,independent,16,64,779,2948,greedy_ratio,ok,,4819,False,0.000113,,,,,,,4826.5,4823,optimum,0.999171
+E4,weak-independent-t0.90-n100-s4001,4001,100,0.9,weak,independent,16,64,779,2948,greedy_scarcity,ok,,4818,False,0.001056,,,,,,,4826.5,4823,optimum,0.998963
+E4,weak-independent-t0.90-n100-s4001,4001,100,0.9,weak,independent,16,64,779,2948,local_search,ok,,4819,False,0.00016,,,1,,,,4826.5,4823,optimum,0.999171
+E4,weak-independent-t0.90-n100-s4002,4002,100,0.9,weak,independent,16,64,759,3032,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,4659.9483,4655,optimum,
+E4,weak-independent-t0.90-n100-s4002,4002,100,0.9,weak,independent,16,64,759,3032,branch_and_bound,ok,,4655,True,0.043268,,2122,,,,,4659.9483,4655,optimum,1.0
+E4,weak-independent-t0.90-n100-s4002,4002,100,0.9,weak,independent,16,64,759,3032,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.177456,,,,,,230508000,4659.9483,4655,optimum,
+E4,weak-independent-t0.90-n100-s4002,4002,100,0.9,weak,independent,16,64,759,3032,greedy_ratio,ok,,4648,False,0.000113,,,,,,,4659.9483,4655,optimum,0.998496
+E4,weak-independent-t0.90-n100-s4002,4002,100,0.9,weak,independent,16,64,759,3032,greedy_scarcity,ok,,4648,False,0.000929,,,,,,,4659.9483,4655,optimum,0.998496
+E4,weak-independent-t0.90-n100-s4002,4002,100,0.9,weak,independent,16,64,759,3032,local_search,ok,,4652,False,0.000229,,,2,,,,4659.9483,4655,optimum,0.999356
+E4,weak-independent-t0.90-n100-s4003,4003,100,0.9,weak,independent,16,64,774,3059,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1e-05,,,,,,,4916.2931,4914,optimum,
+E4,weak-independent-t0.90-n100-s4003,4003,100,0.9,weak,independent,16,64,774,3059,branch_and_bound,ok,,4914,True,0.009645,,381,,,,,4916.2931,4914,optimum,1.0
+E4,weak-independent-t0.90-n100-s4003,4003,100,0.9,weak,independent,16,64,774,3059,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.197527,,,,,,237150000,4916.2931,4914,optimum,
+E4,weak-independent-t0.90-n100-s4003,4003,100,0.9,weak,independent,16,64,774,3059,greedy_ratio,ok,,4903,False,0.000111,,,,,,,4916.2931,4914,optimum,0.997761
+E4,weak-independent-t0.90-n100-s4003,4003,100,0.9,weak,independent,16,64,774,3059,greedy_scarcity,ok,,4906,False,0.00093,,,,,,,4916.2931,4914,optimum,0.998372
+E4,weak-independent-t0.90-n100-s4003,4003,100,0.9,weak,independent,16,64,774,3059,local_search,ok,,4903,False,0.00016,,,1,,,,4916.2931,4914,optimum,0.997761
+E4,weak-independent-t0.90-n100-s4004,4004,100,0.9,weak,independent,16,64,757,3082,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,4657.14,4651,optimum,
+E4,weak-independent-t0.90-n100-s4004,4004,100,0.9,weak,independent,16,64,757,3082,branch_and_bound,ok,,4651,True,0.026617,,1360,,,,,4657.14,4651,optimum,1.0
+E4,weak-independent-t0.90-n100-s4004,4004,100,0.9,weak,independent,16,64,757,3082,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.217051,,,,,,233691400,4657.14,4651,optimum,
+E4,weak-independent-t0.90-n100-s4004,4004,100,0.9,weak,independent,16,64,757,3082,greedy_ratio,ok,,4650,False,0.000135,,,,,,,4657.14,4651,optimum,0.999785
+E4,weak-independent-t0.90-n100-s4004,4004,100,0.9,weak,independent,16,64,757,3082,greedy_scarcity,ok,,4650,False,0.000945,,,,,,,4657.14,4651,optimum,0.999785
+E4,weak-independent-t0.90-n100-s4004,4004,100,0.9,weak,independent,16,64,757,3082,local_search,ok,,4650,False,0.00021,,,1,,,,4657.14,4651,optimum,0.999785
+E4,weak-independent-t0.90-n100-s4005,4005,100,0.9,weak,independent,16,64,673,2876,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,4720.7303,4717,optimum,
+E4,weak-independent-t0.90-n100-s4005,4005,100,0.9,weak,independent,16,64,673,2876,branch_and_bound,ok,,4717,True,0.020633,,753,,,,,4720.7303,4717,optimum,1.0
+E4,weak-independent-t0.90-n100-s4005,4005,100,0.9,weak,independent,16,64,673,2876,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.297353,,,,,,193909800,4720.7303,4717,optimum,
+E4,weak-independent-t0.90-n100-s4005,4005,100,0.9,weak,independent,16,64,673,2876,greedy_ratio,ok,,4632,False,0.000121,,,,,,,4720.7303,4717,optimum,0.98198
+E4,weak-independent-t0.90-n100-s4005,4005,100,0.9,weak,independent,16,64,673,2876,greedy_scarcity,ok,,4715,False,0.000955,,,,,,,4720.7303,4717,optimum,0.999576
+E4,weak-independent-t0.90-n100-s4005,4005,100,0.9,weak,independent,16,64,673,2876,local_search,ok,,4712,False,0.000538,,,5,,,,4720.7303,4717,optimum,0.99894
+E4,weak-independent-t0.90-n100-s4006,4006,100,0.9,weak,independent,16,64,748,2770,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1.2e-05,,,,,,,4373.4662,4370,optimum,
+E4,weak-independent-t0.90-n100-s4006,4006,100,0.9,weak,independent,16,64,748,2770,branch_and_bound,ok,,4370,True,0.013431,,561,,,,,4373.4662,4370,optimum,1.0
+E4,weak-independent-t0.90-n100-s4006,4006,100,0.9,weak,independent,16,64,748,2770,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.127044,,,,,,207547900,4373.4662,4370,optimum,
+E4,weak-independent-t0.90-n100-s4006,4006,100,0.9,weak,independent,16,64,748,2770,greedy_ratio,ok,,4335,False,0.000114,,,,,,,4373.4662,4370,optimum,0.991991
+E4,weak-independent-t0.90-n100-s4006,4006,100,0.9,weak,independent,16,64,748,2770,greedy_scarcity,ok,,4361,False,0.000927,,,,,,,4373.4662,4370,optimum,0.997941
+E4,weak-independent-t0.90-n100-s4006,4006,100,0.9,weak,independent,16,64,748,2770,local_search,ok,,4360,False,0.000356,,,3,,,,4373.4662,4370,optimum,0.997712
+E4,weak-independent-t0.90-n100-s4007,4007,100,0.9,weak,independent,16,64,765,3030,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1.5e-05,,,,,,,4889.9811,4886,optimum,
+E4,weak-independent-t0.90-n100-s4007,4007,100,0.9,weak,independent,16,64,765,3030,branch_and_bound,ok,,4886,True,0.025706,,1398,,,,,4889.9811,4886,optimum,1.0
+E4,weak-independent-t0.90-n100-s4007,4007,100,0.9,weak,independent,16,64,765,3030,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.11653,,,,,,232174600,4889.9811,4886,optimum,
+E4,weak-independent-t0.90-n100-s4007,4007,100,0.9,weak,independent,16,64,765,3030,greedy_ratio,ok,,4871,False,0.000119,,,,,,,4889.9811,4886,optimum,0.99693
+E4,weak-independent-t0.90-n100-s4007,4007,100,0.9,weak,independent,16,64,765,3030,greedy_scarcity,ok,,4876,False,0.000923,,,,,,,4889.9811,4886,optimum,0.997953
+E4,weak-independent-t0.90-n100-s4007,4007,100,0.9,weak,independent,16,64,765,3030,local_search,ok,,4879,False,0.000319,,,3,,,,4889.9811,4886,optimum,0.998567
+E4,weak-independent-t0.90-n100-s4008,4008,100,0.9,weak,independent,16,64,801,2660,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,4662.0472,4660,optimum,
+E4,weak-independent-t0.90-n100-s4008,4008,100,0.9,weak,independent,16,64,801,2660,branch_and_bound,ok,,4660,True,0.007274,,225,,,,,4662.0472,4660,optimum,1.0
+E4,weak-independent-t0.90-n100-s4008,4008,100,0.9,weak,independent,16,64,801,2660,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.137349,,,,,,213412200,4662.0472,4660,optimum,
+E4,weak-independent-t0.90-n100-s4008,4008,100,0.9,weak,independent,16,64,801,2660,greedy_ratio,ok,,4658,False,0.000115,,,,,,,4662.0472,4660,optimum,0.999571
+E4,weak-independent-t0.90-n100-s4008,4008,100,0.9,weak,independent,16,64,801,2660,greedy_scarcity,ok,,4648,False,0.001095,,,,,,,4662.0472,4660,optimum,0.997425
+E4,weak-independent-t0.90-n100-s4008,4008,100,0.9,weak,independent,16,64,801,2660,local_search,ok,,4660,False,0.00026,,,2,,,,4662.0472,4660,optimum,1.0
+E4,weak-independent-t0.90-n100-s4009,4009,100,0.9,weak,independent,16,64,703,2860,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,4579.5714,4576,optimum,
+E4,weak-independent-t0.90-n100-s4009,4009,100,0.9,weak,independent,16,64,703,2860,branch_and_bound,ok,,4576,True,0.010764,,426,,,,,4579.5714,4576,optimum,1.0
+E4,weak-independent-t0.90-n100-s4009,4009,100,0.9,weak,independent,16,64,703,2860,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.136197,,,,,,201414400,4579.5714,4576,optimum,
+E4,weak-independent-t0.90-n100-s4009,4009,100,0.9,weak,independent,16,64,703,2860,greedy_ratio,ok,,4574,False,0.000109,,,,,,,4579.5714,4576,optimum,0.999563
+E4,weak-independent-t0.90-n100-s4009,4009,100,0.9,weak,independent,16,64,703,2860,greedy_scarcity,ok,,4574,False,0.000898,,,,,,,4579.5714,4576,optimum,0.999563
+E4,weak-independent-t0.90-n100-s4009,4009,100,0.9,weak,independent,16,64,703,2860,local_search,ok,,4574,False,0.000157,,,1,,,,4579.5714,4576,optimum,0.999563
+E4,weak-independent-t0.90-n100-s4010,4010,100,0.9,weak,independent,16,64,694,2731,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,4117.2203,4115,optimum,
+E4,weak-independent-t0.90-n100-s4010,4010,100,0.9,weak,independent,16,64,694,2731,branch_and_bound,ok,,4115,True,0.007829,,274,,,,,4117.2203,4115,optimum,1.0
+E4,weak-independent-t0.90-n100-s4010,4010,100,0.9,weak,independent,16,64,694,2731,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.189702,,,,,,189874000,4117.2203,4115,optimum,
+E4,weak-independent-t0.90-n100-s4010,4010,100,0.9,weak,independent,16,64,694,2731,greedy_ratio,ok,,4114,False,0.000112,,,,,,,4117.2203,4115,optimum,0.999757
+E4,weak-independent-t0.90-n100-s4010,4010,100,0.9,weak,independent,16,64,694,2731,greedy_scarcity,ok,,4105,False,0.000947,,,,,,,4117.2203,4115,optimum,0.99757
+E4,weak-independent-t0.90-n100-s4010,4010,100,0.9,weak,independent,16,64,694,2731,local_search,ok,,4114,False,0.000162,,,1,,,,4117.2203,4115,optimum,0.999757
+E4,weak-independent-t0.90-n100-s4011,4011,100,0.9,weak,independent,16,64,811,2739,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,4885.7288,4882,optimum,
+E4,weak-independent-t0.90-n100-s4011,4011,100,0.9,weak,independent,16,64,811,2739,branch_and_bound,ok,,4882,True,0.031271,,1291,,,,,4885.7288,4882,optimum,1.0
+E4,weak-independent-t0.90-n100-s4011,4011,100,0.9,weak,independent,16,64,811,2739,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.157998,,,,,,222488000,4885.7288,4882,optimum,
+E4,weak-independent-t0.90-n100-s4011,4011,100,0.9,weak,independent,16,64,811,2739,greedy_ratio,ok,,4868,False,0.00013,,,,,,,4885.7288,4882,optimum,0.997132
+E4,weak-independent-t0.90-n100-s4011,4011,100,0.9,weak,independent,16,64,811,2739,greedy_scarcity,ok,,4877,False,0.000949,,,,,,,4885.7288,4882,optimum,0.998976
+E4,weak-independent-t0.90-n100-s4011,4011,100,0.9,weak,independent,16,64,811,2739,local_search,ok,,4882,False,0.000807,,,3,,,,4885.7288,4882,optimum,1.0
+E4,weak-independent-t0.90-n100-s4012,4012,100,0.9,weak,independent,16,64,788,3081,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,7e-06,,,,,,,4781.1677,4777,optimum,
+E4,weak-independent-t0.90-n100-s4012,4012,100,0.9,weak,independent,16,64,788,3081,branch_and_bound,ok,,4777,True,0.017804,,775,,,,,4781.1677,4777,optimum,1.0
+E4,weak-independent-t0.90-n100-s4012,4012,100,0.9,weak,independent,16,64,788,3081,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.1462,,,,,,243169800,4781.1677,4777,optimum,
+E4,weak-independent-t0.90-n100-s4012,4012,100,0.9,weak,independent,16,64,788,3081,greedy_ratio,ok,,4742,False,0.000112,,,,,,,4781.1677,4777,optimum,0.992673
+E4,weak-independent-t0.90-n100-s4012,4012,100,0.9,weak,independent,16,64,788,3081,greedy_scarcity,ok,,4772,False,0.001061,,,,,,,4781.1677,4777,optimum,0.998953
+E4,weak-independent-t0.90-n100-s4012,4012,100,0.9,weak,independent,16,64,788,3081,local_search,ok,,4770,False,0.000319,,,3,,,,4781.1677,4777,optimum,0.998535
+E4,weak-independent-t0.90-n100-s4013,4013,100,0.9,weak,independent,16,64,782,3113,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1.1e-05,,,,,,,4706.5461,4703,optimum,
+E4,weak-independent-t0.90-n100-s4013,4013,100,0.9,weak,independent,16,64,782,3113,branch_and_bound,ok,,4703,True,0.008286,,251,,,,,4706.5461,4703,optimum,1.0
+E4,weak-independent-t0.90-n100-s4013,4013,100,0.9,weak,independent,16,64,782,3113,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.12928,,,,,,243826200,4706.5461,4703,optimum,
+E4,weak-independent-t0.90-n100-s4013,4013,100,0.9,weak,independent,16,64,782,3113,greedy_ratio,ok,,4684,False,0.000112,,,,,,,4706.5461,4703,optimum,0.99596
+E4,weak-independent-t0.90-n100-s4013,4013,100,0.9,weak,independent,16,64,782,3113,greedy_scarcity,ok,,4693,False,0.000918,,,,,,,4706.5461,4703,optimum,0.997874
+E4,weak-independent-t0.90-n100-s4013,4013,100,0.9,weak,independent,16,64,782,3113,local_search,ok,,4689,False,0.00024,,,2,,,,4706.5461,4703,optimum,0.997023
+E4,weak-independent-t0.90-n100-s4014,4014,100,0.9,weak,independent,16,64,781,2607,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,4568.2162,4568,optimum,
+E4,weak-independent-t0.90-n100-s4014,4014,100,0.9,weak,independent,16,64,781,2607,branch_and_bound,ok,,4568,True,0.006526,,163,,,,,4568.2162,4568,optimum,1.0
+E4,weak-independent-t0.90-n100-s4014,4014,100,0.9,weak,independent,16,64,781,2607,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.18768,,,,,,203945600,4568.2162,4568,optimum,
+E4,weak-independent-t0.90-n100-s4014,4014,100,0.9,weak,independent,16,64,781,2607,greedy_ratio,ok,,4568,False,0.000109,,,,,,,4568.2162,4568,optimum,1.0
+E4,weak-independent-t0.90-n100-s4014,4014,100,0.9,weak,independent,16,64,781,2607,greedy_scarcity,ok,,4568,False,0.000916,,,,,,,4568.2162,4568,optimum,1.0
+E4,weak-independent-t0.90-n100-s4014,4014,100,0.9,weak,independent,16,64,781,2607,local_search,ok,,4568,False,0.000164,,,1,,,,4568.2162,4568,optimum,1.0
+E4,weak-independent-t0.90-n100-s4015,4015,100,0.9,weak,independent,16,64,714,2736,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,1.2e-05,,,,,,,4376.8636,4374,optimum,
+E4,weak-independent-t0.90-n100-s4015,4015,100,0.9,weak,independent,16,64,714,2736,branch_and_bound,ok,,4374,True,0.022996,,844,,,,,4376.8636,4374,optimum,1.0
+E4,weak-independent-t0.90-n100-s4015,4015,100,0.9,weak,independent,16,64,714,2736,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.242728,,,,,,195695500,4376.8636,4374,optimum,
+E4,weak-independent-t0.90-n100-s4015,4015,100,0.9,weak,independent,16,64,714,2736,greedy_ratio,ok,,4374,False,0.000115,,,,,,,4376.8636,4374,optimum,1.0
+E4,weak-independent-t0.90-n100-s4015,4015,100,0.9,weak,independent,16,64,714,2736,greedy_scarcity,ok,,4362,False,0.000926,,,,,,,4376.8636,4374,optimum,0.997257
+E4,weak-independent-t0.90-n100-s4015,4015,100,0.9,weak,independent,16,64,714,2736,local_search,ok,,4374,False,0.000175,,,1,,,,4376.8636,4374,optimum,1.0
+E4,weak-independent-t0.90-n100-s4016,4016,100,0.9,weak,independent,16,64,757,2827,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,4755.0111,4752,optimum,
+E4,weak-independent-t0.90-n100-s4016,4016,100,0.9,weak,independent,16,64,757,2827,branch_and_bound,ok,,4752,True,0.020223,,834,,,,,4755.0111,4752,optimum,1.0
+E4,weak-independent-t0.90-n100-s4016,4016,100,0.9,weak,independent,16,64,757,2827,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.149725,,,,,,214362400,4755.0111,4752,optimum,
+E4,weak-independent-t0.90-n100-s4016,4016,100,0.9,weak,independent,16,64,757,2827,greedy_ratio,ok,,4745,False,0.000113,,,,,,,4755.0111,4752,optimum,0.998527
+E4,weak-independent-t0.90-n100-s4016,4016,100,0.9,weak,independent,16,64,757,2827,greedy_scarcity,ok,,4751,False,0.000928,,,,,,,4755.0111,4752,optimum,0.99979
+E4,weak-independent-t0.90-n100-s4016,4016,100,0.9,weak,independent,16,64,757,2827,local_search,ok,,4749,False,0.000242,,,2,,,,4755.0111,4752,optimum,0.999369
+E4,weak-independent-t0.90-n100-s4017,4017,100,0.9,weak,independent,16,64,720,3025,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,6e-06,,,,,,,4726.7597,4722,optimum,
+E4,weak-independent-t0.90-n100-s4017,4017,100,0.9,weak,independent,16,64,720,3025,branch_and_bound,ok,,4722,True,0.033902,,1496,,,,,4726.7597,4722,optimum,1.0
+E4,weak-independent-t0.90-n100-s4017,4017,100,0.9,weak,independent,16,64,720,3025,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.344821,,,,,,218174600,4726.7597,4722,optimum,
+E4,weak-independent-t0.90-n100-s4017,4017,100,0.9,weak,independent,16,64,720,3025,greedy_ratio,ok,,4695,False,0.000121,,,,,,,4726.7597,4722,optimum,0.994282
+E4,weak-independent-t0.90-n100-s4017,4017,100,0.9,weak,independent,16,64,720,3025,greedy_scarcity,ok,,4711,False,0.000965,,,,,,,4726.7597,4722,optimum,0.99767
+E4,weak-independent-t0.90-n100-s4017,4017,100,0.9,weak,independent,16,64,720,3025,local_search,ok,,4710,False,0.000326,,,3,,,,4726.7597,4722,optimum,0.997459
+E4,weak-independent-t0.90-n100-s4018,4018,100,0.9,weak,independent,16,64,810,3177,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,8e-06,,,,,,,4790.4429,4785,optimum,
+E4,weak-independent-t0.90-n100-s4018,4018,100,0.9,weak,independent,16,64,810,3177,branch_and_bound,ok,,4785,True,0.046086,,2105,,,,,4790.4429,4785,optimum,1.0
+E4,weak-independent-t0.90-n100-s4018,4018,100,0.9,weak,independent,16,64,810,3177,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.317251,,,,,,257735800,4790.4429,4785,optimum,
+E4,weak-independent-t0.90-n100-s4018,4018,100,0.9,weak,independent,16,64,810,3177,greedy_ratio,ok,,4777,False,0.000114,,,,,,,4790.4429,4785,optimum,0.998328
+E4,weak-independent-t0.90-n100-s4018,4018,100,0.9,weak,independent,16,64,810,3177,greedy_scarcity,ok,,4777,False,0.00094,,,,,,,4790.4429,4785,optimum,0.998328
+E4,weak-independent-t0.90-n100-s4018,4018,100,0.9,weak,independent,16,64,810,3177,local_search,ok,,4785,False,0.000346,,,3,,,,4790.4429,4785,optimum,1.0
+E4,weak-independent-t0.90-n100-s4019,4019,100,0.9,weak,independent,16,64,765,3026,brute_force,skipped,brute force refuses n = 100 > max_n = 25,,,0.00056,,,,,,,4682.383,4678,optimum,
+E4,weak-independent-t0.90-n100-s4019,4019,100,0.9,weak,independent,16,64,765,3026,branch_and_bound,ok,,4678,True,0.016667,,727,,,,,4682.383,4678,optimum,1.0
+E4,weak-independent-t0.90-n100-s4019,4019,100,0.9,weak,independent,16,64,765,3026,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.296701,,,,,,231868200,4682.383,4678,optimum,
+E4,weak-independent-t0.90-n100-s4019,4019,100,0.9,weak,independent,16,64,765,3026,greedy_ratio,ok,,4669,False,0.000113,,,,,,,4682.383,4678,optimum,0.998076
+E4,weak-independent-t0.90-n100-s4019,4019,100,0.9,weak,independent,16,64,765,3026,greedy_scarcity,ok,,4669,False,0.000949,,,,,,,4682.383,4678,optimum,0.998076
+E4,weak-independent-t0.90-n100-s4019,4019,100,0.9,weak,independent,16,64,765,3026,local_search,ok,,4673,False,0.000231,,,2,,,,4682.383,4678,optimum,0.998931

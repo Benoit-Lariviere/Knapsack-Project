@@ -1,0 +1,501 @@
+experiment,instance,seed,n,t,priority,relationship,k_cpu,k_ram,C,R,algorithm,status,error_message,value,optimal,runtime_s,peak_mem_kb,nodes,passes,states,table_cells,needed_cells,lp_bound,reference,ref_source,ratio_to_ref
+E2,weak-independent-t0.50-n50-s2000,2000,50,0.5,weak,independent,16,64,184,801,greedy_ratio,ok,,1466,False,5.8e-05,,,,,,,1537.2638,1536,optimum,0.954427
+E2,weak-independent-t0.50-n50-s2000,2000,50,0.5,weak,independent,16,64,184,801,greedy_scarcity,ok,,1512,False,0.000225,,,,,,,1537.2638,1536,optimum,0.984375
+E2,weak-independent-t0.50-n50-s2000,2000,50,0.5,weak,independent,16,64,184,801,local_search,ok,,1522,False,0.000189,,,3,,,,1537.2638,1536,optimum,0.990885
+E2,weak-independent-t0.50-n50-s2000,2000,50,0.5,weak,independent,16,64,184,801,branch_and_bound,ok,,1536,True,0.026271,,3786,,,,,1537.2638,1536,optimum,1.0
+E2,weak-independent-t0.50-n50-s2000,2000,50,0.5,weak,independent,16,64,184,801,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.385032,,,,,,7418500,1537.2638,1536,optimum,
+E2,weak-independent-t0.50-n50-s2001,2001,50,0.5,weak,independent,16,64,228,745,greedy_ratio,ok,,1402,False,6.8e-05,,,,,,,1418.5925,1413,optimum,0.992215
+E2,weak-independent-t0.50-n50-s2001,2001,50,0.5,weak,independent,16,64,228,745,greedy_scarcity,ok,,1394,False,0.000299,,,,,,,1418.5925,1413,optimum,0.986553
+E2,weak-independent-t0.50-n50-s2001,2001,50,0.5,weak,independent,16,64,228,745,local_search,ok,,1402,False,0.000126,,,1,,,,1418.5925,1413,optimum,0.992215
+E2,weak-independent-t0.50-n50-s2001,2001,50,0.5,weak,independent,16,64,228,745,branch_and_bound,ok,,1413,True,0.011322,,1572,,,,,1418.5925,1413,optimum,1.0
+E2,weak-independent-t0.50-n50-s2001,2001,50,0.5,weak,independent,16,64,228,745,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.1598,,,,,,8541700,1418.5925,1413,optimum,
+E2,weak-independent-t0.50-n50-s2002,2002,50,0.5,weak,independent,16,64,206,848,greedy_ratio,ok,,1442,False,4.5e-05,,,,,,,1467.6277,1462,optimum,0.98632
+E2,weak-independent-t0.50-n50-s2002,2002,50,0.5,weak,independent,16,64,206,848,greedy_scarcity,ok,,1446,False,0.000189,,,,,,,1467.6277,1462,optimum,0.989056
+E2,weak-independent-t0.50-n50-s2002,2002,50,0.5,weak,independent,16,64,206,848,local_search,ok,,1459,False,0.000118,,,2,,,,1467.6277,1462,optimum,0.997948
+E2,weak-independent-t0.50-n50-s2002,2002,50,0.5,weak,independent,16,64,206,848,branch_and_bound,ok,,1462,True,0.032461,,4574,,,,,1467.6277,1462,optimum,1.0
+E2,weak-independent-t0.50-n50-s2002,2002,50,0.5,weak,independent,16,64,206,848,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.206826,,,,,,8787150,1467.6277,1462,optimum,
+E2,weak-independent-t0.50-n50-s2003,2003,50,0.5,weak,independent,16,64,212,778,greedy_ratio,ok,,1252,False,4.4e-05,,,,,,,1268.6546,1264,optimum,0.990506
+E2,weak-independent-t0.50-n50-s2003,2003,50,0.5,weak,independent,16,64,212,778,greedy_scarcity,ok,,1261,False,0.000175,,,,,,,1268.6546,1264,optimum,0.997627
+E2,weak-independent-t0.50-n50-s2003,2003,50,0.5,weak,independent,16,64,212,778,local_search,ok,,1261,False,0.000112,,,2,,,,1268.6546,1264,optimum,0.997627
+E2,weak-independent-t0.50-n50-s2003,2003,50,0.5,weak,independent,16,64,212,778,branch_and_bound,ok,,1264,True,0.006859,,1194,,,,,1268.6546,1264,optimum,1.0
+E2,weak-independent-t0.50-n50-s2003,2003,50,0.5,weak,independent,16,64,212,778,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.137567,,,,,,8296350,1268.6546,1264,optimum,
+E2,weak-independent-t0.50-n50-s2004,2004,50,0.5,weak,independent,16,64,212,846,greedy_ratio,ok,,1403,False,4.3e-05,,,,,,,1416.7575,1409,optimum,0.995742
+E2,weak-independent-t0.50-n50-s2004,2004,50,0.5,weak,independent,16,64,212,846,greedy_scarcity,ok,,1403,False,0.000176,,,,,,,1416.7575,1409,optimum,0.995742
+E2,weak-independent-t0.50-n50-s2004,2004,50,0.5,weak,independent,16,64,212,846,local_search,ok,,1403,False,7.8e-05,,,1,,,,1416.7575,1409,optimum,0.995742
+E2,weak-independent-t0.50-n50-s2004,2004,50,0.5,weak,independent,16,64,212,846,branch_and_bound,ok,,1409,True,0.02522,,3779,,,,,1416.7575,1409,optimum,1.0
+E2,weak-independent-t0.50-n50-s2004,2004,50,0.5,weak,independent,16,64,212,846,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.183331,,,,,,9020550,1416.7575,1409,optimum,
+E2,weak-independent-t0.50-n50-s2005,2005,50,0.5,weak,independent,16,64,219,842,greedy_ratio,ok,,1429,False,6.5e-05,,,,,,,1447.7345,1442,optimum,0.990985
+E2,weak-independent-t0.50-n50-s2005,2005,50,0.5,weak,independent,16,64,219,842,greedy_scarcity,ok,,1429,False,0.000255,,,,,,,1447.7345,1442,optimum,0.990985
+E2,weak-independent-t0.50-n50-s2005,2005,50,0.5,weak,independent,16,64,219,842,local_search,ok,,1429,False,0.000117,,,1,,,,1447.7345,1442,optimum,0.990985
+E2,weak-independent-t0.50-n50-s2005,2005,50,0.5,weak,independent,16,64,219,842,branch_and_bound,ok,,1442,True,0.006622,,1112,,,,,1447.7345,1442,optimum,1.0
+E2,weak-independent-t0.50-n50-s2005,2005,50,0.5,weak,independent,16,64,219,842,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.287286,,,,,,9273000,1447.7345,1442,optimum,
+E2,weak-independent-t0.50-n50-s2006,2006,50,0.5,weak,independent,16,64,220,871,greedy_ratio,ok,,1354,False,4.8e-05,,,,,,,1414.6771,1413,optimum,0.958245
+E2,weak-independent-t0.50-n50-s2006,2006,50,0.5,weak,independent,16,64,220,871,greedy_scarcity,ok,,1402,False,0.000167,,,,,,,1414.6771,1413,optimum,0.992215
+E2,weak-independent-t0.50-n50-s2006,2006,50,0.5,weak,independent,16,64,220,871,local_search,ok,,1406,False,0.000175,,,4,,,,1414.6771,1413,optimum,0.995046
+E2,weak-independent-t0.50-n50-s2006,2006,50,0.5,weak,independent,16,64,220,871,branch_and_bound,ok,,1413,True,0.001692,,196,,,,,1414.6771,1413,optimum,1.0
+E2,weak-independent-t0.50-n50-s2006,2006,50,0.5,weak,independent,16,64,220,871,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.185341,,,,,,9635600,1414.6771,1413,optimum,
+E2,weak-independent-t0.50-n50-s2007,2007,50,0.5,weak,independent,16,64,205,824,greedy_ratio,ok,,1432,False,6.1e-05,,,,,,,1444.4808,1437,optimum,0.996521
+E2,weak-independent-t0.50-n50-s2007,2007,50,0.5,weak,independent,16,64,205,824,greedy_scarcity,ok,,1432,False,0.00025,,,,,,,1444.4808,1437,optimum,0.996521
+E2,weak-independent-t0.50-n50-s2007,2007,50,0.5,weak,independent,16,64,205,824,local_search,ok,,1432,False,0.000112,,,1,,,,1444.4808,1437,optimum,0.996521
+E2,weak-independent-t0.50-n50-s2007,2007,50,0.5,weak,independent,16,64,205,824,branch_and_bound,ok,,1437,True,0.006416,,883,,,,,1444.4808,1437,optimum,1.0
+E2,weak-independent-t0.50-n50-s2007,2007,50,0.5,weak,independent,16,64,205,824,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.153621,,,,,,8497500,1444.4808,1437,optimum,
+E2,weak-independent-t0.50-n50-s2008,2008,50,0.5,weak,independent,16,64,200,821,greedy_ratio,ok,,1352,False,5.1e-05,,,,,,,1370.2226,1366,optimum,0.989751
+E2,weak-independent-t0.50-n50-s2008,2008,50,0.5,weak,independent,16,64,200,821,greedy_scarcity,ok,,1359,False,0.000176,,,,,,,1370.2226,1366,optimum,0.994876
+E2,weak-independent-t0.50-n50-s2008,2008,50,0.5,weak,independent,16,64,200,821,local_search,ok,,1352,False,7.9e-05,,,1,,,,1370.2226,1366,optimum,0.989751
+E2,weak-independent-t0.50-n50-s2008,2008,50,0.5,weak,independent,16,64,200,821,branch_and_bound,ok,,1366,True,0.008171,,1240,,,,,1370.2226,1366,optimum,1.0
+E2,weak-independent-t0.50-n50-s2008,2008,50,0.5,weak,independent,16,64,200,821,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.19108,,,,,,8261100,1370.2226,1366,optimum,
+E2,weak-independent-t0.50-n50-s2009,2009,50,0.5,weak,independent,16,64,208,755,greedy_ratio,ok,,1271,False,6.2e-05,,,,,,,1304.7433,1303,optimum,0.975441
+E2,weak-independent-t0.50-n50-s2009,2009,50,0.5,weak,independent,16,64,208,755,greedy_scarcity,ok,,1293,False,0.00028,,,,,,,1304.7433,1303,optimum,0.992325
+E2,weak-independent-t0.50-n50-s2009,2009,50,0.5,weak,independent,16,64,208,755,local_search,ok,,1295,False,0.000179,,,2,,,,1304.7433,1303,optimum,0.99386
+E2,weak-independent-t0.50-n50-s2009,2009,50,0.5,weak,independent,16,64,208,755,branch_and_bound,ok,,1303,True,0.004694,,498,,,,,1304.7433,1303,optimum,1.0
+E2,weak-independent-t0.50-n50-s2009,2009,50,0.5,weak,independent,16,64,208,755,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.200054,,,,,,7900200,1304.7433,1303,optimum,
+E2,weak-independent-t0.50-n50-s2010,2010,50,0.5,weak,independent,16,64,208,766,greedy_ratio,ok,,1252,False,5.1e-05,,,,,,,1262.2056,1256,optimum,0.996815
+E2,weak-independent-t0.50-n50-s2010,2010,50,0.5,weak,independent,16,64,208,766,greedy_scarcity,ok,,1245,False,0.00018,,,,,,,1262.2056,1256,optimum,0.991242
+E2,weak-independent-t0.50-n50-s2010,2010,50,0.5,weak,independent,16,64,208,766,local_search,ok,,1252,False,7.9e-05,,,1,,,,1262.2056,1256,optimum,0.996815
+E2,weak-independent-t0.50-n50-s2010,2010,50,0.5,weak,independent,16,64,208,766,branch_and_bound,ok,,1256,True,0.050487,,7192,,,,,1262.2056,1256,optimum,1.0
+E2,weak-independent-t0.50-n50-s2010,2010,50,0.5,weak,independent,16,64,208,766,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.251809,,,,,,8015150,1262.2056,1256,optimum,
+E2,weak-independent-t0.50-n50-s2011,2011,50,0.5,weak,independent,16,64,209,830,greedy_ratio,ok,,1521,False,9e-05,,,,,,,1542.7818,1540,optimum,0.987662
+E2,weak-independent-t0.50-n50-s2011,2011,50,0.5,weak,independent,16,64,209,830,greedy_scarcity,ok,,1523,False,0.000267,,,,,,,1542.7818,1540,optimum,0.988961
+E2,weak-independent-t0.50-n50-s2011,2011,50,0.5,weak,independent,16,64,209,830,local_search,ok,,1524,False,0.000171,,,2,,,,1542.7818,1540,optimum,0.98961
+E2,weak-independent-t0.50-n50-s2011,2011,50,0.5,weak,independent,16,64,209,830,branch_and_bound,ok,,1540,True,0.002716,,331,,,,,1542.7818,1540,optimum,1.0
+E2,weak-independent-t0.50-n50-s2011,2011,50,0.5,weak,independent,16,64,209,830,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.272114,,,,,,8725500,1542.7818,1540,optimum,
+E2,weak-independent-t0.50-n50-s2012,2012,50,0.5,weak,independent,16,64,239,668,greedy_ratio,ok,,1324,False,6.1e-05,,,,,,,1376.0625,1374,optimum,0.96361
+E2,weak-independent-t0.50-n50-s2012,2012,50,0.5,weak,independent,16,64,239,668,greedy_scarcity,ok,,1360,False,0.000178,,,,,,,1376.0625,1374,optimum,0.989811
+E2,weak-independent-t0.50-n50-s2012,2012,50,0.5,weak,independent,16,64,239,668,local_search,ok,,1358,False,0.000158,,,3,,,,1376.0625,1374,optimum,0.988355
+E2,weak-independent-t0.50-n50-s2012,2012,50,0.5,weak,independent,16,64,239,668,branch_and_bound,ok,,1374,True,0.026638,,3361,,,,,1376.0625,1374,optimum,1.0
+E2,weak-independent-t0.50-n50-s2012,2012,50,0.5,weak,independent,16,64,239,668,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.189915,,,,,,8028000,1376.0625,1374,optimum,
+E2,weak-independent-t0.50-n50-s2013,2013,50,0.5,weak,independent,16,64,212,778,greedy_ratio,ok,,1366,False,4.9e-05,,,,,,,1394.5732,1390,optimum,0.982734
+E2,weak-independent-t0.50-n50-s2013,2013,50,0.5,weak,independent,16,64,212,778,greedy_scarcity,ok,,1374,False,0.000188,,,,,,,1394.5732,1390,optimum,0.988489
+E2,weak-independent-t0.50-n50-s2013,2013,50,0.5,weak,independent,16,64,212,778,local_search,ok,,1386,False,0.000121,,,2,,,,1394.5732,1390,optimum,0.997122
+E2,weak-independent-t0.50-n50-s2013,2013,50,0.5,weak,independent,16,64,212,778,branch_and_bound,ok,,1390,True,0.006424,,995,,,,,1394.5732,1390,optimum,1.0
+E2,weak-independent-t0.50-n50-s2013,2013,50,0.5,weak,independent,16,64,212,778,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.192524,,,,,,8296350,1394.5732,1390,optimum,
+E2,weak-independent-t0.50-n50-s2014,2014,50,0.5,weak,independent,16,64,213,833,greedy_ratio,ok,,1230,False,6.4e-05,,,,,,,1312.171,1308,optimum,0.940367
+E2,weak-independent-t0.50-n50-s2014,2014,50,0.5,weak,independent,16,64,213,833,greedy_scarcity,ok,,1285,False,0.000267,,,,,,,1312.171,1308,optimum,0.982416
+E2,weak-independent-t0.50-n50-s2014,2014,50,0.5,weak,independent,16,64,213,833,local_search,ok,,1300,False,0.000344,,,5,,,,1312.171,1308,optimum,0.993884
+E2,weak-independent-t0.50-n50-s2014,2014,50,0.5,weak,independent,16,64,213,833,branch_and_bound,ok,,1308,True,0.699664,,89553,,,,,1312.171,1308,optimum,1.0
+E2,weak-independent-t0.50-n50-s2014,2014,50,0.5,weak,independent,16,64,213,833,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.171402,,,,,,8923800,1312.171,1308,optimum,
+E2,weak-independent-t0.50-n50-s2015,2015,50,0.5,weak,independent,16,64,193,818,greedy_ratio,ok,,1397,False,6.3e-05,,,,,,,1418.2323,1414,optimum,0.987977
+E2,weak-independent-t0.50-n50-s2015,2015,50,0.5,weak,independent,16,64,193,818,greedy_scarcity,ok,,1397,False,0.000282,,,,,,,1418.2323,1414,optimum,0.987977
+E2,weak-independent-t0.50-n50-s2015,2015,50,0.5,weak,independent,16,64,193,818,local_search,ok,,1397,False,0.000121,,,1,,,,1418.2323,1414,optimum,0.987977
+E2,weak-independent-t0.50-n50-s2015,2015,50,0.5,weak,independent,16,64,193,818,branch_and_bound,ok,,1414,True,0.007649,,1119,,,,,1418.2323,1414,optimum,1.0
+E2,weak-independent-t0.50-n50-s2015,2015,50,0.5,weak,independent,16,64,193,818,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.19764,,,,,,7944300,1418.2323,1414,optimum,
+E2,weak-independent-t0.50-n50-s2016,2016,50,0.5,weak,independent,16,64,218,724,greedy_ratio,ok,,1179,False,5.1e-05,,,,,,,1216.4176,1215,optimum,0.97037
+E2,weak-independent-t0.50-n50-s2016,2016,50,0.5,weak,independent,16,64,218,724,greedy_scarcity,ok,,1201,False,0.000176,,,,,,,1216.4176,1215,optimum,0.988477
+E2,weak-independent-t0.50-n50-s2016,2016,50,0.5,weak,independent,16,64,218,724,local_search,ok,,1208,False,0.000158,,,3,,,,1216.4176,1215,optimum,0.994239
+E2,weak-independent-t0.50-n50-s2016,2016,50,0.5,weak,independent,16,64,218,724,branch_and_bound,ok,,1215,True,0.016074,,2151,,,,,1216.4176,1215,optimum,1.0
+E2,weak-independent-t0.50-n50-s2016,2016,50,0.5,weak,independent,16,64,218,724,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.263762,,,,,,7938750,1216.4176,1215,optimum,
+E2,weak-independent-t0.50-n50-s2017,2017,50,0.5,weak,independent,16,64,210,813,greedy_ratio,ok,,1492,False,6.5e-05,,,,,,,1501.3212,1498,optimum,0.995995
+E2,weak-independent-t0.50-n50-s2017,2017,50,0.5,weak,independent,16,64,210,813,greedy_scarcity,ok,,1498,False,0.000274,,,,,,,1501.3212,1498,optimum,1.0
+E2,weak-independent-t0.50-n50-s2017,2017,50,0.5,weak,independent,16,64,210,813,local_search,ok,,1492,False,0.000122,,,1,,,,1501.3212,1498,optimum,0.995995
+E2,weak-independent-t0.50-n50-s2017,2017,50,0.5,weak,independent,16,64,210,813,branch_and_bound,ok,,1498,True,0.002785,,299,,,,,1501.3212,1498,optimum,1.0
+E2,weak-independent-t0.50-n50-s2017,2017,50,0.5,weak,independent,16,64,210,813,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.06182,,,,,,8587700,1501.3212,1498,optimum,
+E2,weak-independent-t0.50-n50-s2018,2018,50,0.5,weak,independent,16,64,194,854,greedy_ratio,ok,,1406,False,6.3e-05,,,,,,,1439.9786,1436,optimum,0.979109
+E2,weak-independent-t0.50-n50-s2018,2018,50,0.5,weak,independent,16,64,194,854,greedy_scarcity,ok,,1414,False,0.000271,,,,,,,1439.9786,1436,optimum,0.98468
+E2,weak-independent-t0.50-n50-s2018,2018,50,0.5,weak,independent,16,64,194,854,local_search,ok,,1416,False,0.000185,,,2,,,,1439.9786,1436,optimum,0.986072
+E2,weak-independent-t0.50-n50-s2018,2018,50,0.5,weak,independent,16,64,194,854,branch_and_bound,ok,,1436,True,0.021509,,3209,,,,,1439.9786,1436,optimum,1.0
+E2,weak-independent-t0.50-n50-s2018,2018,50,0.5,weak,independent,16,64,194,854,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.081268,,,,,,8336250,1439.9786,1436,optimum,
+E2,weak-independent-t0.50-n50-s2019,2019,50,0.5,weak,independent,16,64,219,887,greedy_ratio,ok,,1326,False,5.9e-05,,,,,,,1354.5038,1351,optimum,0.981495
+E2,weak-independent-t0.50-n50-s2019,2019,50,0.5,weak,independent,16,64,219,887,greedy_scarcity,ok,,1336,False,0.000245,,,,,,,1354.5038,1351,optimum,0.988897
+E2,weak-independent-t0.50-n50-s2019,2019,50,0.5,weak,independent,16,64,219,887,local_search,ok,,1342,False,0.000155,,,2,,,,1354.5038,1351,optimum,0.993338
+E2,weak-independent-t0.50-n50-s2019,2019,50,0.5,weak,independent,16,64,219,887,branch_and_bound,ok,,1351,True,0.015379,,2288,,,,,1354.5038,1351,optimum,1.0
+E2,weak-independent-t0.50-n50-s2019,2019,50,0.5,weak,independent,16,64,219,887,dp,out_of_memory,DP Exceeded 1000000 stored states,,,0.992881,,,,,,9768000,1354.5038,1351,optimum,
+E2,weak-independent-t0.50-n100-s2000,2000,100,0.5,weak,independent,16,64,394,1562,greedy_ratio,ok,,2773,False,0.000117,,,,,,,2783.0981,2781,optimum,0.997123
+E2,weak-independent-t0.50-n100-s2000,2000,100,0.5,weak,independent,16,64,394,1562,greedy_scarcity,ok,,2769,False,0.000977,,,,,,,2783.0981,2781,optimum,0.995685
+E2,weak-independent-t0.50-n100-s2000,2000,100,0.5,weak,independent,16,64,394,1562,local_search,ok,,2773,False,0.000224,,,1,,,,2783.0981,2781,optimum,0.997123
+E2,weak-independent-t0.50-n100-s2000,2000,100,0.5,weak,independent,16,64,394,1562,branch_and_bound,ok,,2781,True,0.008853,,702,,,,,2783.0981,2781,optimum,1.0
+E2,weak-independent-t0.50-n100-s2000,2000,100,0.5,weak,independent,16,64,394,1562,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.107112,,,,,,61738500,2783.0981,2781,optimum,
+E2,weak-independent-t0.50-n100-s2001,2001,100,0.5,weak,independent,16,64,425,1581,greedy_ratio,ok,,2718,False,7.9e-05,,,,,,,2724.0365,2722,optimum,0.99853
+E2,weak-independent-t0.50-n100-s2001,2001,100,0.5,weak,independent,16,64,425,1581,greedy_scarcity,ok,,2709,False,0.000683,,,,,,,2724.0365,2722,optimum,0.995224
+E2,weak-independent-t0.50-n100-s2001,2001,100,0.5,weak,independent,16,64,425,1581,local_search,ok,,2718,False,0.000218,,,1,,,,2724.0365,2722,optimum,0.99853
+E2,weak-independent-t0.50-n100-s2001,2001,100,0.5,weak,independent,16,64,425,1581,branch_and_bound,ok,,2722,True,0.023812,,2710,,,,,2724.0365,2722,optimum,1.0
+E2,weak-independent-t0.50-n100-s2001,2001,100,0.5,weak,independent,16,64,425,1581,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.065966,,,,,,67393200,2724.0365,2722,optimum,
+E2,weak-independent-t0.50-n100-s2002,2002,100,0.5,weak,independent,16,64,426,1467,greedy_ratio,ok,,2597,False,7.8e-05,,,,,,,2638.4945,2637,optimum,0.984831
+E2,weak-independent-t0.50-n100-s2002,2002,100,0.5,weak,independent,16,64,426,1467,greedy_scarcity,ok,,2622,False,0.000674,,,,,,,2638.4945,2637,optimum,0.994312
+E2,weak-independent-t0.50-n100-s2002,2002,100,0.5,weak,independent,16,64,426,1467,local_search,ok,,2630,False,0.000491,,,3,,,,2638.4945,2637,optimum,0.997345
+E2,weak-independent-t0.50-n100-s2002,2002,100,0.5,weak,independent,16,64,426,1467,branch_and_bound,ok,,2637,True,0.128715,,13573,,,,,2638.4945,2637,optimum,1.0
+E2,weak-independent-t0.50-n100-s2002,2002,100,0.5,weak,independent,16,64,426,1467,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.097785,,,,,,62683600,2638.4945,2637,optimum,
+E2,weak-independent-t0.50-n100-s2003,2003,100,0.5,weak,independent,16,64,415,1629,greedy_ratio,ok,,2604,False,0.00011,,,,,,,2650.6906,2647,optimum,0.983755
+E2,weak-independent-t0.50-n100-s2003,2003,100,0.5,weak,independent,16,64,415,1629,greedy_scarcity,ok,,2632,False,0.00103,,,,,,,2650.6906,2647,optimum,0.994333
+E2,weak-independent-t0.50-n100-s2003,2003,100,0.5,weak,independent,16,64,415,1629,local_search,ok,,2637,False,0.000562,,,3,,,,2650.6906,2647,optimum,0.996222
+E2,weak-independent-t0.50-n100-s2003,2003,100,0.5,weak,independent,16,64,415,1629,branch_and_bound,ok,,2647,True,0.054653,,5083,,,,,2650.6906,2647,optimum,1.0
+E2,weak-independent-t0.50-n100-s2003,2003,100,0.5,weak,independent,16,64,415,1629,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.091752,,,,,,67808000,2650.6906,2647,optimum,
+E2,weak-independent-t0.50-n100-s2004,2004,100,0.5,weak,independent,16,64,432,1744,greedy_ratio,ok,,2706,False,0.000103,,,,,,,2805.7838,2803,optimum,0.965394
+E2,weak-independent-t0.50-n100-s2004,2004,100,0.5,weak,independent,16,64,432,1744,greedy_scarcity,ok,,2789,False,0.000886,,,,,,,2805.7838,2803,optimum,0.995005
+E2,weak-independent-t0.50-n100-s2004,2004,100,0.5,weak,independent,16,64,432,1744,local_search,ok,,2797,False,0.000791,,,6,,,,2805.7838,2803,optimum,0.997859
+E2,weak-independent-t0.50-n100-s2004,2004,100,0.5,weak,independent,16,64,432,1744,branch_and_bound,ok,,2803,True,2.794898,,258439,,,,,2805.7838,2803,optimum,1.0
+E2,weak-independent-t0.50-n100-s2004,2004,100,0.5,weak,independent,16,64,432,1744,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.053666,,,,,,75558500,2805.7838,2803,optimum,
+E2,weak-independent-t0.50-n100-s2005,2005,100,0.5,weak,independent,16,64,440,1595,greedy_ratio,ok,,2835,False,0.000107,,,,,,,2843.476,2841,optimum,0.997888
+E2,weak-independent-t0.50-n100-s2005,2005,100,0.5,weak,independent,16,64,440,1595,greedy_scarcity,ok,,2841,False,0.001017,,,,,,,2843.476,2841,optimum,1.0
+E2,weak-independent-t0.50-n100-s2005,2005,100,0.5,weak,independent,16,64,440,1595,local_search,ok,,2835,False,0.000317,,,1,,,,2843.476,2841,optimum,0.997888
+E2,weak-independent-t0.50-n100-s2005,2005,100,0.5,weak,independent,16,64,440,1595,branch_and_bound,ok,,2841,True,0.00334,,165,,,,,2843.476,2841,optimum,1.0
+E2,weak-independent-t0.50-n100-s2005,2005,100,0.5,weak,independent,16,64,440,1595,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.118885,,,,,,70383600,2843.476,2841,optimum,
+E2,weak-independent-t0.50-n100-s2006,2006,100,0.5,weak,independent,16,64,447,1541,greedy_ratio,ok,,3000,False,0.000114,,,,,,,3001.3346,3000,optimum,1.0
+E2,weak-independent-t0.50-n100-s2006,2006,100,0.5,weak,independent,16,64,447,1541,greedy_scarcity,ok,,3000,False,0.001063,,,,,,,3001.3346,3000,optimum,1.0
+E2,weak-independent-t0.50-n100-s2006,2006,100,0.5,weak,independent,16,64,447,1541,local_search,ok,,3000,False,0.000316,,,1,,,,3001.3346,3000,optimum,1.0
+E2,weak-independent-t0.50-n100-s2006,2006,100,0.5,weak,independent,16,64,447,1541,branch_and_bound,ok,,3000,True,0.002609,,94,,,,,3001.3346,3000,optimum,1.0
+E2,weak-independent-t0.50-n100-s2006,2006,100,0.5,weak,independent,16,64,447,1541,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.106605,,,,,,69081600,3001.3346,3000,optimum,
+E2,weak-independent-t0.50-n100-s2007,2007,100,0.5,weak,independent,16,64,421,1638,greedy_ratio,ok,,2865,False,0.000106,,,,,,,2877.2056,2874,optimum,0.996868
+E2,weak-independent-t0.50-n100-s2007,2007,100,0.5,weak,independent,16,64,421,1638,greedy_scarcity,ok,,2862,False,0.000959,,,,,,,2877.2056,2874,optimum,0.995825
+E2,weak-independent-t0.50-n100-s2007,2007,100,0.5,weak,independent,16,64,421,1638,local_search,ok,,2868,False,0.00039,,,2,,,,2877.2056,2874,optimum,0.997912
+E2,weak-independent-t0.50-n100-s2007,2007,100,0.5,weak,independent,16,64,421,1638,branch_and_bound,ok,,2874,True,0.015639,,1803,,,,,2877.2056,2874,optimum,1.0
+E2,weak-independent-t0.50-n100-s2007,2007,100,0.5,weak,independent,16,64,421,1638,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.1242,,,,,,69165800,2877.2056,2874,optimum,
+E2,weak-independent-t0.50-n100-s2008,2008,100,0.5,weak,independent,16,64,415,1916,greedy_ratio,ok,,2899,False,8.2e-05,,,,,,,2917.8,2915,optimum,0.994511
+E2,weak-independent-t0.50-n100-s2008,2008,100,0.5,weak,independent,16,64,415,1916,greedy_scarcity,ok,,2884,False,0.000708,,,,,,,2917.8,2915,optimum,0.989365
+E2,weak-independent-t0.50-n100-s2008,2008,100,0.5,weak,independent,16,64,415,1916,local_search,ok,,2911,False,0.000354,,,2,,,,2917.8,2915,optimum,0.998628
+E2,weak-independent-t0.50-n100-s2008,2008,100,0.5,weak,independent,16,64,415,1916,branch_and_bound,ok,,2915,True,0.027463,,2791,,,,,2917.8,2915,optimum,1.0
+E2,weak-independent-t0.50-n100-s2008,2008,100,0.5,weak,independent,16,64,415,1916,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.183867,,,,,,79747200,2917.8,2915,optimum,
+E2,weak-independent-t0.50-n100-s2009,2009,100,0.5,weak,independent,16,64,406,1752,greedy_ratio,ok,,2532,False,8.2e-05,,,,,,,2544.1311,2541,optimum,0.996458
+E2,weak-independent-t0.50-n100-s2009,2009,100,0.5,weak,independent,16,64,406,1752,greedy_scarcity,ok,,2527,False,0.000652,,,,,,,2544.1311,2541,optimum,0.99449
+E2,weak-independent-t0.50-n100-s2009,2009,100,0.5,weak,independent,16,64,406,1752,local_search,ok,,2538,False,0.000326,,,2,,,,2544.1311,2541,optimum,0.998819
+E2,weak-independent-t0.50-n100-s2009,2009,100,0.5,weak,independent,16,64,406,1752,branch_and_bound,ok,,2541,True,0.021555,,2402,,,,,2544.1311,2541,optimum,1.0
+E2,weak-independent-t0.50-n100-s2009,2009,100,0.5,weak,independent,16,64,406,1752,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.186107,,,,,,71347100,2544.1311,2541,optimum,
+E2,weak-independent-t0.50-n100-s2010,2010,100,0.5,weak,independent,16,64,407,1485,greedy_ratio,ok,,2459,False,8.5e-05,,,,,,,2602.9774,2601,optimum,0.945406
+E2,weak-independent-t0.50-n100-s2010,2010,100,0.5,weak,independent,16,64,407,1485,greedy_scarcity,ok,,2585,False,0.000638,,,,,,,2602.9774,2601,optimum,0.993849
+E2,weak-independent-t0.50-n100-s2010,2010,100,0.5,weak,independent,16,64,407,1485,local_search,ok,,2594,False,0.000684,,,5,,,,2602.9774,2601,optimum,0.997309
+E2,weak-independent-t0.50-n100-s2010,2010,100,0.5,weak,independent,16,64,407,1485,branch_and_bound,ok,,2601,True,0.100669,,9830,,,,,2602.9774,2601,optimum,1.0
+E2,weak-independent-t0.50-n100-s2010,2010,100,0.5,weak,independent,16,64,407,1485,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.20192,,,,,,60628800,2602.9774,2601,optimum,
+E2,weak-independent-t0.50-n100-s2011,2011,100,0.5,weak,independent,16,64,425,1633,greedy_ratio,ok,,2538,False,8.4e-05,,,,,,,2597.6006,2594,optimum,0.978412
+E2,weak-independent-t0.50-n100-s2011,2011,100,0.5,weak,independent,16,64,425,1633,greedy_scarcity,ok,,2579,False,0.00062,,,,,,,2597.6006,2594,optimum,0.994217
+E2,weak-independent-t0.50-n100-s2011,2011,100,0.5,weak,independent,16,64,425,1633,local_search,ok,,2584,False,0.000425,,,3,,,,2597.6006,2594,optimum,0.996145
+E2,weak-independent-t0.50-n100-s2011,2011,100,0.5,weak,independent,16,64,425,1633,branch_and_bound,ok,,2594,True,0.018593,,1529,,,,,2597.6006,2594,optimum,1.0
+E2,weak-independent-t0.50-n100-s2011,2011,100,0.5,weak,independent,16,64,425,1633,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.209497,,,,,,69608400,2597.6006,2594,optimum,
+E2,weak-independent-t0.50-n100-s2012,2012,100,0.5,weak,independent,16,64,415,1607,greedy_ratio,ok,,2782,False,9.8e-05,,,,,,,2786.0642,2784,optimum,0.999282
+E2,weak-independent-t0.50-n100-s2012,2012,100,0.5,weak,independent,16,64,415,1607,greedy_scarcity,ok,,2772,False,0.000666,,,,,,,2786.0642,2784,optimum,0.99569
+E2,weak-independent-t0.50-n100-s2012,2012,100,0.5,weak,independent,16,64,415,1607,local_search,ok,,2782,False,0.000213,,,1,,,,2786.0642,2784,optimum,0.999282
+E2,weak-independent-t0.50-n100-s2012,2012,100,0.5,weak,independent,16,64,415,1607,branch_and_bound,ok,,2784,True,0.006972,,666,,,,,2786.0642,2784,optimum,1.0
+E2,weak-independent-t0.50-n100-s2012,2012,100,0.5,weak,independent,16,64,415,1607,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.161047,,,,,,66892800,2786.0642,2784,optimum,
+E2,weak-independent-t0.50-n100-s2013,2013,100,0.5,weak,independent,16,64,416,1737,greedy_ratio,ok,,2783,False,0.000111,,,,,,,2806.4551,2800,optimum,0.993929
+E2,weak-independent-t0.50-n100-s2013,2013,100,0.5,weak,independent,16,64,416,1737,greedy_scarcity,ok,,2795,False,0.000653,,,,,,,2806.4551,2800,optimum,0.998214
+E2,weak-independent-t0.50-n100-s2013,2013,100,0.5,weak,independent,16,64,416,1737,local_search,ok,,2799,False,0.000315,,,2,,,,2806.4551,2800,optimum,0.999643
+E2,weak-independent-t0.50-n100-s2013,2013,100,0.5,weak,independent,16,64,416,1737,branch_and_bound,ok,,2800,True,0.033674,,4050,,,,,2806.4551,2800,optimum,1.0
+E2,weak-independent-t0.50-n100-s2013,2013,100,0.5,weak,independent,16,64,416,1737,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.110149,,,,,,72474600,2806.4551,2800,optimum,
+E2,weak-independent-t0.50-n100-s2014,2014,100,0.5,weak,independent,16,64,430,1670,greedy_ratio,ok,,3026,False,0.000124,,,,,,,3045.1102,3043,optimum,0.994413
+E2,weak-independent-t0.50-n100-s2014,2014,100,0.5,weak,independent,16,64,430,1670,greedy_scarcity,ok,,3029,False,0.00112,,,,,,,3045.1102,3043,optimum,0.995399
+E2,weak-independent-t0.50-n100-s2014,2014,100,0.5,weak,independent,16,64,430,1670,local_search,ok,,3036,False,0.000491,,,2,,,,3045.1102,3043,optimum,0.9977
+E2,weak-independent-t0.50-n100-s2014,2014,100,0.5,weak,independent,16,64,430,1670,branch_and_bound,ok,,3043,True,0.064337,,7340,,,,,3045.1102,3043,optimum,1.0
+E2,weak-independent-t0.50-n100-s2014,2014,100,0.5,weak,independent,16,64,430,1670,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.123322,,,,,,72020100,3045.1102,3043,optimum,
+E2,weak-independent-t0.50-n100-s2015,2015,100,0.5,weak,independent,16,64,407,1593,greedy_ratio,ok,,2736,False,8.5e-05,,,,,,,2753.5728,2750,optimum,0.994909
+E2,weak-independent-t0.50-n100-s2015,2015,100,0.5,weak,independent,16,64,407,1593,greedy_scarcity,ok,,2745,False,0.000669,,,,,,,2753.5728,2750,optimum,0.998182
+E2,weak-independent-t0.50-n100-s2015,2015,100,0.5,weak,independent,16,64,407,1593,local_search,ok,,2747,False,0.000337,,,2,,,,2753.5728,2750,optimum,0.998909
+E2,weak-independent-t0.50-n100-s2015,2015,100,0.5,weak,independent,16,64,407,1593,branch_and_bound,ok,,2750,True,0.017566,,1794,,,,,2753.5728,2750,optimum,1.0
+E2,weak-independent-t0.50-n100-s2015,2015,100,0.5,weak,independent,16,64,407,1593,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.117786,,,,,,65035200,2753.5728,2750,optimum,
+E2,weak-independent-t0.50-n100-s2016,2016,100,0.5,weak,independent,16,64,409,1774,greedy_ratio,ok,,2848,False,0.00011,,,,,,,2865.9402,2864,optimum,0.994413
+E2,weak-independent-t0.50-n100-s2016,2016,100,0.5,weak,independent,16,64,409,1774,greedy_scarcity,ok,,2848,False,0.001019,,,,,,,2865.9402,2864,optimum,0.994413
+E2,weak-independent-t0.50-n100-s2016,2016,100,0.5,weak,independent,16,64,409,1774,local_search,ok,,2861,False,0.000517,,,2,,,,2865.9402,2864,optimum,0.998953
+E2,weak-independent-t0.50-n100-s2016,2016,100,0.5,weak,independent,16,64,409,1774,branch_and_bound,ok,,2864,True,0.010165,,983,,,,,2865.9402,2864,optimum,1.0
+E2,weak-independent-t0.50-n100-s2016,2016,100,0.5,weak,independent,16,64,409,1774,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.135383,,,,,,72775000,2865.9402,2864,optimum,
+E2,weak-independent-t0.50-n100-s2017,2017,100,0.5,weak,independent,16,64,424,1574,greedy_ratio,ok,,2552,False,0.000124,,,,,,,2576.2965,2574,optimum,0.991453
+E2,weak-independent-t0.50-n100-s2017,2017,100,0.5,weak,independent,16,64,424,1574,greedy_scarcity,ok,,2559,False,0.001103,,,,,,,2576.2965,2574,optimum,0.994172
+E2,weak-independent-t0.50-n100-s2017,2017,100,0.5,weak,independent,16,64,424,1574,local_search,ok,,2562,False,0.000376,,,2,,,,2576.2965,2574,optimum,0.995338
+E2,weak-independent-t0.50-n100-s2017,2017,100,0.5,weak,independent,16,64,424,1574,branch_and_bound,ok,,2574,True,0.380094,,37510,,,,,2576.2965,2574,optimum,1.0
+E2,weak-independent-t0.50-n100-s2017,2017,100,0.5,weak,independent,16,64,424,1574,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.189579,,,,,,66937500,2576.2965,2574,optimum,
+E2,weak-independent-t0.50-n100-s2018,2018,100,0.5,weak,independent,16,64,416,1690,greedy_ratio,ok,,2883,False,0.000109,,,,,,,2888.8013,2886,optimum,0.99896
+E2,weak-independent-t0.50-n100-s2018,2018,100,0.5,weak,independent,16,64,416,1690,greedy_scarcity,ok,,2877,False,0.001033,,,,,,,2888.8013,2886,optimum,0.996881
+E2,weak-independent-t0.50-n100-s2018,2018,100,0.5,weak,independent,16,64,416,1690,local_search,ok,,2883,False,0.000225,,,1,,,,2888.8013,2886,optimum,0.99896
+E2,weak-independent-t0.50-n100-s2018,2018,100,0.5,weak,independent,16,64,416,1690,branch_and_bound,ok,,2886,True,0.021124,,2482,,,,,2888.8013,2886,optimum,1.0
+E2,weak-independent-t0.50-n100-s2018,2018,100,0.5,weak,independent,16,64,416,1690,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.134436,,,,,,70514700,2888.8013,2886,optimum,
+E2,weak-independent-t0.50-n100-s2019,2019,100,0.5,weak,independent,16,64,450,1600,greedy_ratio,ok,,2989,False,8.2e-05,,,,,,,3009.5172,3009,optimum,0.993353
+E2,weak-independent-t0.50-n100-s2019,2019,100,0.5,weak,independent,16,64,450,1600,greedy_scarcity,ok,,2992,False,0.000699,,,,,,,3009.5172,3009,optimum,0.99435
+E2,weak-independent-t0.50-n100-s2019,2019,100,0.5,weak,independent,16,64,450,1600,local_search,ok,,2997,False,0.000377,,,2,,,,3009.5172,3009,optimum,0.996012
+E2,weak-independent-t0.50-n100-s2019,2019,100,0.5,weak,independent,16,64,450,1600,branch_and_bound,ok,,3009,True,0.006282,,525,,,,,3009.5172,3009,optimum,1.0
+E2,weak-independent-t0.50-n100-s2019,2019,100,0.5,weak,independent,16,64,450,1600,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.222888,,,,,,72205100,3009.5172,3009,optimum,
+E2,weak-independent-t0.50-n500-s2000,2000,500,0.5,weak,independent,16,64,2103,8168,greedy_ratio,ok,,13546,False,0.000629,,,,,,,13872.8905,13872,optimum,0.976499
+E2,weak-independent-t0.50-n500-s2000,2000,500,0.5,weak,independent,16,64,2103,8168,greedy_scarcity,ok,,13854,False,0.017954,,,,,,,13872.8905,13872,optimum,0.998702
+E2,weak-independent-t0.50-n500-s2000,2000,500,0.5,weak,independent,16,64,2103,8168,local_search,ok,,13848,False,0.029231,,,9,,,,13872.8905,13872,optimum,0.99827
+E2,weak-independent-t0.50-n500-s2000,2000,500,0.5,weak,independent,16,64,2103,8168,branch_and_bound,ok,,13872,True,4.607532,,124350,,,,,13872.8905,13872,optimum,1.0
+E2,weak-independent-t0.50-n500-s2000,2000,500,0.5,weak,independent,16,64,2103,8168,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.306406,,,,,,8593788000,13872.8905,13872,optimum,
+E2,weak-independent-t0.50-n500-s2001,2001,500,0.5,weak,independent,16,64,2093,7791,greedy_ratio,ok,,13257,False,0.000436,,,,,,,13493.1529,13493.152941176471,lp_bound,0.982498
+E2,weak-independent-t0.50-n500-s2001,2001,500,0.5,weak,independent,16,64,2093,7791,greedy_scarcity,ok,,13480,False,0.018192,,,,,,,13493.1529,13493.152941176471,lp_bound,0.999025
+E2,weak-independent-t0.50-n500-s2001,2001,500,0.5,weak,independent,16,64,2093,7791,local_search,ok,,13471,False,0.02269,,,7,,,,13493.1529,13493.152941176471,lp_bound,0.998358
+E2,weak-independent-t0.50-n500-s2001,2001,500,0.5,weak,independent,16,64,2093,7791,branch_and_bound,timeout,,13488,False,10.071652,,274432,,,,,13493.1529,13493.152941176471,lp_bound,0.999618
+E2,weak-independent-t0.50-n500-s2001,2001,500,0.5,weak,independent,16,64,2093,7791,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.022085,,,,,,8158224000,13493.1529,13493.152941176471,lp_bound,
+E2,weak-independent-t0.50-n500-s2002,2002,500,0.5,weak,independent,16,64,2135,8554,greedy_ratio,ok,,14460,False,0.000532,,,,,,,14642.373,14642.372980910426,lp_bound,0.987545
+E2,weak-independent-t0.50-n500-s2002,2002,500,0.5,weak,independent,16,64,2135,8554,greedy_scarcity,ok,,14602,False,0.018078,,,,,,,14642.373,14642.372980910426,lp_bound,0.997243
+E2,weak-independent-t0.50-n500-s2002,2002,500,0.5,weak,independent,16,64,2135,8554,local_search,ok,,14629,False,0.016426,,,5,,,,14642.373,14642.372980910426,lp_bound,0.999087
+E2,weak-independent-t0.50-n500-s2002,2002,500,0.5,weak,independent,16,64,2135,8554,branch_and_bound,timeout,,14640,False,10.016515,,294912,,,,,14642.373,14642.372980910426,lp_bound,0.999838
+E2,weak-independent-t0.50-n500-s2002,2002,500,0.5,weak,independent,16,64,2135,8554,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.04505,,,,,,9136740000,14642.373,14642.372980910426,lp_bound,
+E2,weak-independent-t0.50-n500-s2003,2003,500,0.5,weak,independent,16,64,2030,7763,greedy_ratio,ok,,13230,False,0.000532,,,,,,,13359.92,13359,optimum,0.990344
+E2,weak-independent-t0.50-n500-s2003,2003,500,0.5,weak,independent,16,64,2030,7763,greedy_scarcity,ok,,13348,False,0.017129,,,,,,,13359.92,13359,optimum,0.999177
+E2,weak-independent-t0.50-n500-s2003,2003,500,0.5,weak,independent,16,64,2030,7763,local_search,ok,,13358,False,0.012747,,,4,,,,13359.92,13359,optimum,0.999925
+E2,weak-independent-t0.50-n500-s2003,2003,500,0.5,weak,independent,16,64,2030,7763,branch_and_bound,ok,,13359,True,0.190602,,4093,,,,,13359.92,13359,optimum,1.0
+E2,weak-independent-t0.50-n500-s2003,2003,500,0.5,weak,independent,16,64,2030,7763,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.124128,,,,,,7884342000,13359.92,13359,optimum,
+E2,weak-independent-t0.50-n500-s2004,2004,500,0.5,weak,independent,16,64,2158,7995,greedy_ratio,ok,,13851,False,0.000565,,,,,,,14054.9251,14054.925149700599,lp_bound,0.985491
+E2,weak-independent-t0.50-n500-s2004,2004,500,0.5,weak,independent,16,64,2158,7995,greedy_scarcity,ok,,14044,False,0.017472,,,,,,,14054.9251,14054.925149700599,lp_bound,0.999223
+E2,weak-independent-t0.50-n500-s2004,2004,500,0.5,weak,independent,16,64,2158,7995,local_search,ok,,14043,False,0.023458,,,7,,,,14054.9251,14054.925149700599,lp_bound,0.999152
+E2,weak-independent-t0.50-n500-s2004,2004,500,0.5,weak,independent,16,64,2158,7995,branch_and_bound,timeout,,14052,False,10.055134,,294912,,,,,14054.9251,14054.925149700599,lp_bound,0.999792
+E2,weak-independent-t0.50-n500-s2004,2004,500,0.5,weak,independent,16,64,2158,7995,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.053083,,,,,,8631682000,14054.9251,14054.925149700599,lp_bound,
+E2,weak-independent-t0.50-n500-s2005,2005,500,0.5,weak,independent,16,64,2083,8179,greedy_ratio,ok,,13604,False,0.000548,,,,,,,13776.25,13776.25,lp_bound,0.987497
+E2,weak-independent-t0.50-n500-s2005,2005,500,0.5,weak,independent,16,64,2083,8179,greedy_scarcity,ok,,13763,False,0.017144,,,,,,,13776.25,13776.25,lp_bound,0.999038
+E2,weak-independent-t0.50-n500-s2005,2005,500,0.5,weak,independent,16,64,2083,8179,local_search,ok,,13760,False,0.015458,,,5,,,,13776.25,13776.25,lp_bound,0.99882
+E2,weak-independent-t0.50-n500-s2005,2005,500,0.5,weak,independent,16,64,2083,8179,branch_and_bound,timeout,,13775,False,10.003428,,299008,,,,,13776.25,13776.25,lp_bound,0.999909
+E2,weak-independent-t0.50-n500-s2005,2005,500,0.5,weak,independent,16,64,2083,8179,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.080516,,,,,,8523560000,13776.25,13776.25,lp_bound,
+E2,weak-independent-t0.50-n500-s2006,2006,500,0.5,weak,independent,16,64,2126,7896,greedy_ratio,ok,,13266,False,0.000389,,,,,,,13650.2432,13650.24318658281,lp_bound,0.971851
+E2,weak-independent-t0.50-n500-s2006,2006,500,0.5,weak,independent,16,64,2126,7896,greedy_scarcity,ok,,13642,False,0.018478,,,,,,,13650.2432,13650.24318658281,lp_bound,0.999396
+E2,weak-independent-t0.50-n500-s2006,2006,500,0.5,weak,independent,16,64,2126,7896,local_search,ok,,13619,False,0.031466,,,10,,,,13650.2432,13650.24318658281,lp_bound,0.997711
+E2,weak-independent-t0.50-n500-s2006,2006,500,0.5,weak,independent,16,64,2126,7896,branch_and_bound,timeout,,13642,False,10.02341,,264192,,,,,13650.2432,13650.24318658281,lp_bound,0.999396
+E2,weak-independent-t0.50-n500-s2006,2006,500,0.5,weak,independent,16,64,2126,7896,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.079163,,,,,,8398459500,13650.2432,13650.24318658281,lp_bound,
+E2,weak-independent-t0.50-n500-s2007,2007,500,0.5,weak,independent,16,64,2093,7934,greedy_ratio,ok,,13602,False,0.000583,,,,,,,13762.916,13762.916015625,lp_bound,0.988308
+E2,weak-independent-t0.50-n500-s2007,2007,500,0.5,weak,independent,16,64,2093,7934,greedy_scarcity,ok,,13753,False,0.018188,,,,,,,13762.916,13762.916015625,lp_bound,0.99928
+E2,weak-independent-t0.50-n500-s2007,2007,500,0.5,weak,independent,16,64,2093,7934,local_search,ok,,13750,False,0.016044,,,5,,,,13762.916,13762.916015625,lp_bound,0.999062
+E2,weak-independent-t0.50-n500-s2007,2007,500,0.5,weak,independent,16,64,2093,7934,branch_and_bound,timeout,,13755,False,10.06442,,266240,,,,,13762.916,13762.916015625,lp_bound,0.999425
+E2,weak-independent-t0.50-n500-s2007,2007,500,0.5,weak,independent,16,64,2093,7934,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.053987,,,,,,8307945000,13762.916,13762.916015625,lp_bound,
+E2,weak-independent-t0.50-n500-s2008,2008,500,0.5,weak,independent,16,64,2129,8263,greedy_ratio,ok,,13937,False,0.00067,,,,,,,14092.7111,14092,optimum,0.989001
+E2,weak-independent-t0.50-n500-s2008,2008,500,0.5,weak,independent,16,64,2129,8263,greedy_scarcity,ok,,14080,False,0.017028,,,,,,,14092.7111,14092,optimum,0.999148
+E2,weak-independent-t0.50-n500-s2008,2008,500,0.5,weak,independent,16,64,2129,8263,local_search,ok,,14081,False,0.016207,,,5,,,,14092.7111,14092,optimum,0.999219
+E2,weak-independent-t0.50-n500-s2008,2008,500,0.5,weak,independent,16,64,2129,8263,branch_and_bound,ok,,14092,True,1.196812,,34924,,,,,14092.7111,14092,optimum,1.0
+E2,weak-independent-t0.50-n500-s2008,2008,500,0.5,weak,independent,16,64,2129,8263,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.209401,,,,,,8801160000,14092.7111,14092,optimum,
+E2,weak-independent-t0.50-n500-s2009,2009,500,0.5,weak,independent,16,64,2100,8285,greedy_ratio,ok,,13933,False,0.000945,,,,,,,14261.5769,14261.576923076922,lp_bound,0.976961
+E2,weak-independent-t0.50-n500-s2009,2009,500,0.5,weak,independent,16,64,2100,8285,greedy_scarcity,ok,,14243,False,0.017748,,,,,,,14261.5769,14261.576923076922,lp_bound,0.998697
+E2,weak-independent-t0.50-n500-s2009,2009,500,0.5,weak,independent,16,64,2100,8285,local_search,ok,,14244,False,0.029313,,,9,,,,14261.5769,14261.576923076922,lp_bound,0.998768
+E2,weak-independent-t0.50-n500-s2009,2009,500,0.5,weak,independent,16,64,2100,8285,branch_and_bound,timeout,,14260,False,10.046166,,264192,,,,,14261.5769,14261.576923076922,lp_bound,0.999889
+E2,weak-independent-t0.50-n500-s2009,2009,500,0.5,weak,independent,16,64,2100,8285,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.194281,,,,,,8704443000,14261.5769,14261.576923076922,lp_bound,
+E2,weak-independent-t0.50-n500-s2010,2010,500,0.5,weak,independent,16,64,2135,8343,greedy_ratio,ok,,14649,False,0.000403,,,,,,,14664.9514,14664,optimum,0.998977
+E2,weak-independent-t0.50-n500-s2010,2010,500,0.5,weak,independent,16,64,2135,8343,greedy_scarcity,ok,,14625,False,0.018308,,,,,,,14664.9514,14664,optimum,0.99734
+E2,weak-independent-t0.50-n500-s2010,2010,500,0.5,weak,independent,16,64,2135,8343,local_search,ok,,14663,False,0.007823,,,2,,,,14664.9514,14664,optimum,0.999932
+E2,weak-independent-t0.50-n500-s2010,2010,500,0.5,weak,independent,16,64,2135,8343,branch_and_bound,ok,,14664,True,0.180944,,3779,,,,,14664.9514,14664,optimum,1.0
+E2,weak-independent-t0.50-n500-s2010,2010,500,0.5,weak,independent,16,64,2135,8343,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.199158,,,,,,8911392000,14664.9514,14664,optimum,
+E2,weak-independent-t0.50-n500-s2011,2011,500,0.5,weak,independent,16,64,2210,8282,greedy_ratio,ok,,13684,False,0.000764,,,,,,,13898.7977,13898,optimum,0.984602
+E2,weak-independent-t0.50-n500-s2011,2011,500,0.5,weak,independent,16,64,2210,8282,greedy_scarcity,ok,,13883,False,0.017044,,,,,,,13898.7977,13898,optimum,0.998921
+E2,weak-independent-t0.50-n500-s2011,2011,500,0.5,weak,independent,16,64,2210,8282,local_search,ok,,13886,False,0.022179,,,7,,,,13898.7977,13898,optimum,0.999137
+E2,weak-independent-t0.50-n500-s2011,2011,500,0.5,weak,independent,16,64,2210,8282,branch_and_bound,ok,,13898,True,1.961108,,56518,,,,,13898.7977,13898,optimum,1.0
+E2,weak-independent-t0.50-n500-s2011,2011,500,0.5,weak,independent,16,64,2210,8282,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.105918,,,,,,9156856500,13898.7977,13898,optimum,
+E2,weak-independent-t0.50-n500-s2012,2012,500,0.5,weak,independent,16,64,2108,8083,greedy_ratio,ok,,13618,False,0.000564,,,,,,,13916.405,13916.404999999999,lp_bound,0.978557
+E2,weak-independent-t0.50-n500-s2012,2012,500,0.5,weak,independent,16,64,2108,8083,greedy_scarcity,ok,,13902,False,0.017554,,,,,,,13916.405,13916.404999999999,lp_bound,0.998965
+E2,weak-independent-t0.50-n500-s2012,2012,500,0.5,weak,independent,16,64,2108,8083,local_search,ok,,13896,False,0.025361,,,8,,,,13916.405,13916.404999999999,lp_bound,0.998534
+E2,weak-independent-t0.50-n500-s2012,2012,500,0.5,weak,independent,16,64,2108,8083,branch_and_bound,timeout,,13906,False,10.04212,,262144,,,,,13916.405,13916.404999999999,lp_bound,0.999252
+E2,weak-independent-t0.50-n500-s2012,2012,500,0.5,weak,independent,16,64,2108,8083,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.033227,,,,,,8524578000,13916.405,13916.404999999999,lp_bound,
+E2,weak-independent-t0.50-n500-s2013,2013,500,0.5,weak,independent,16,64,2123,7959,greedy_ratio,ok,,13396,False,0.000679,,,,,,,13581.5397,13581,optimum,0.986378
+E2,weak-independent-t0.50-n500-s2013,2013,500,0.5,weak,independent,16,64,2123,7959,greedy_scarcity,ok,,13581,False,0.016423,,,,,,,13581.5397,13581,optimum,1.0
+E2,weak-independent-t0.50-n500-s2013,2013,500,0.5,weak,independent,16,64,2123,7959,local_search,ok,,13564,False,0.015174,,,5,,,,13581.5397,13581,optimum,0.998748
+E2,weak-independent-t0.50-n500-s2013,2013,500,0.5,weak,independent,16,64,2123,7959,branch_and_bound,ok,,13581,True,0.583768,,13991,,,,,13581.5397,13581,optimum,1.0
+E2,weak-independent-t0.50-n500-s2013,2013,500,0.5,weak,independent,16,64,2123,7959,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.179583,,,,,,8453520000,13581.5397,13581,optimum,
+E2,weak-independent-t0.50-n500-s2014,2014,500,0.5,weak,independent,16,64,2191,7923,greedy_ratio,ok,,13837,False,0.000926,,,,,,,13854.0,13853,optimum,0.998845
+E2,weak-independent-t0.50-n500-s2014,2014,500,0.5,weak,independent,16,64,2191,7923,greedy_scarcity,ok,,13847,False,0.017465,,,,,,,13854.0,13853,optimum,0.999567
+E2,weak-independent-t0.50-n500-s2014,2014,500,0.5,weak,independent,16,64,2191,7923,local_search,ok,,13853,False,0.007326,,,2,,,,13854.0,13853,optimum,1.0
+E2,weak-independent-t0.50-n500-s2014,2014,500,0.5,weak,independent,16,64,2191,7923,branch_and_bound,ok,,13853,True,0.080847,,1001,,,,,13854.0,13853,optimum,1.0
+E2,weak-independent-t0.50-n500-s2014,2014,500,0.5,weak,independent,16,64,2191,7923,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.145074,,,,,,8684704000,13854.0,13853,optimum,
+E2,weak-independent-t0.50-n500-s2015,2015,500,0.5,weak,independent,16,64,2106,8297,greedy_ratio,ok,,13784,False,0.00051,,,,,,,13853.2594,13852,optimum,0.995091
+E2,weak-independent-t0.50-n500-s2015,2015,500,0.5,weak,independent,16,64,2106,8297,greedy_scarcity,ok,,13843,False,0.017212,,,,,,,13853.2594,13852,optimum,0.99935
+E2,weak-independent-t0.50-n500-s2015,2015,500,0.5,weak,independent,16,64,2106,8297,local_search,ok,,13850,False,0.009723,,,3,,,,13853.2594,13852,optimum,0.999856
+E2,weak-independent-t0.50-n500-s2015,2015,500,0.5,weak,independent,16,64,2106,8297,branch_and_bound,ok,,13852,True,0.285243,,7114,,,,,13853.2594,13852,optimum,1.0
+E2,weak-independent-t0.50-n500-s2015,2015,500,0.5,weak,independent,16,64,2106,8297,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.140472,,,,,,8741943000,13853.2594,13852,optimum,
+E2,weak-independent-t0.50-n500-s2016,2016,500,0.5,weak,independent,16,64,2157,8205,greedy_ratio,ok,,13249,False,0.001074,,,,,,,13660.2066,13660.206601466993,lp_bound,0.969897
+E2,weak-independent-t0.50-n500-s2016,2016,500,0.5,weak,independent,16,64,2157,8205,greedy_scarcity,ok,,13650,False,0.016917,,,,,,,13660.2066,13660.206601466993,lp_bound,0.999253
+E2,weak-independent-t0.50-n500-s2016,2016,500,0.5,weak,independent,16,64,2157,8205,local_search,ok,,13626,False,0.034179,,,11,,,,13660.2066,13660.206601466993,lp_bound,0.997496
+E2,weak-independent-t0.50-n500-s2016,2016,500,0.5,weak,independent,16,64,2157,8205,branch_and_bound,timeout,,13650,False,10.019692,,233472,,,,,13660.2066,13660.206601466993,lp_bound,0.999253
+E2,weak-independent-t0.50-n500-s2016,2016,500,0.5,weak,independent,16,64,2157,8205,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.056814,,,,,,8854274000,13660.2066,13660.206601466993,lp_bound,
+E2,weak-independent-t0.50-n500-s2017,2017,500,0.5,weak,independent,16,64,2099,8215,greedy_ratio,ok,,13310,False,0.000913,,,,,,,13913.4965,13913.49647532729,lp_bound,0.956625
+E2,weak-independent-t0.50-n500-s2017,2017,500,0.5,weak,independent,16,64,2099,8215,greedy_scarcity,ok,,13902,False,0.017248,,,,,,,13913.4965,13913.49647532729,lp_bound,0.999174
+E2,weak-independent-t0.50-n500-s2017,2017,500,0.5,weak,independent,16,64,2099,8215,local_search,ok,,13885,False,0.049492,,,16,,,,13913.4965,13913.49647532729,lp_bound,0.997952
+E2,weak-independent-t0.50-n500-s2017,2017,500,0.5,weak,independent,16,64,2099,8215,branch_and_bound,timeout,,13902,False,10.015257,,208896,,,,,13913.4965,13913.49647532729,lp_bound,0.999174
+E2,weak-independent-t0.50-n500-s2017,2017,500,0.5,weak,independent,16,64,2099,8215,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.081316,,,,,,8626800000,13913.4965,13913.49647532729,lp_bound,
+E2,weak-independent-t0.50-n500-s2018,2018,500,0.5,weak,independent,16,64,2200,8057,greedy_ratio,ok,,14159,False,0.000712,,,,,,,14162.1901,14162,optimum,0.999788
+E2,weak-independent-t0.50-n500-s2018,2018,500,0.5,weak,independent,16,64,2200,8057,greedy_scarcity,ok,,14150,False,0.016822,,,,,,,14162.1901,14162,optimum,0.999153
+E2,weak-independent-t0.50-n500-s2018,2018,500,0.5,weak,independent,16,64,2200,8057,local_search,ok,,14162,False,0.00757,,,2,,,,14162.1901,14162,optimum,1.0
+E2,weak-independent-t0.50-n500-s2018,2018,500,0.5,weak,independent,16,64,2200,8057,branch_and_bound,ok,,14162,True,0.196612,,5162,,,,,14162.1901,14162,optimum,1.0
+E2,weak-independent-t0.50-n500-s2018,2018,500,0.5,weak,independent,16,64,2200,8057,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.188824,,,,,,8867829000,14162.1901,14162,optimum,
+E2,weak-independent-t0.50-n500-s2019,2019,500,0.5,weak,independent,16,64,2116,8378,greedy_ratio,ok,,14280,False,0.000501,,,,,,,14441.9593,14441.959349593497,lp_bound,0.988786
+E2,weak-independent-t0.50-n500-s2019,2019,500,0.5,weak,independent,16,64,2116,8378,greedy_scarcity,ok,,14423,False,0.017935,,,,,,,14441.9593,14441.959349593497,lp_bound,0.998687
+E2,weak-independent-t0.50-n500-s2019,2019,500,0.5,weak,independent,16,64,2116,8378,local_search,ok,,14431,False,0.016547,,,5,,,,14441.9593,14441.959349593497,lp_bound,0.999241
+E2,weak-independent-t0.50-n500-s2019,2019,500,0.5,weak,independent,16,64,2116,8378,branch_and_bound,timeout,,14441,False,10.025399,,288768,,,,,14441.9593,14441.959349593497,lp_bound,0.999934
+E2,weak-independent-t0.50-n500-s2019,2019,500,0.5,weak,independent,16,64,2116,8378,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.096749,,,,,,8869171500,14441.9593,14441.959349593497,lp_bound,
+E2,weak-independent-t0.50-n1000-s2000,2000,1000,0.5,weak,independent,16,64,4241,16421,greedy_ratio,ok,,27416,False,0.001932,,,,,,,27711.2333,27711.233333333334,lp_bound,0.989346
+E2,weak-independent-t0.50-n1000-s2000,2000,1000,0.5,weak,independent,16,64,4241,16421,greedy_scarcity,ok,,27680,False,0.068145,,,,,,,27711.2333,27711.233333333334,lp_bound,0.998873
+E2,weak-independent-t0.50-n1000-s2000,2000,1000,0.5,weak,independent,16,64,4241,16421,local_search,ok,,27691,False,0.096756,,,8,,,,27711.2333,27711.233333333334,lp_bound,0.99927
+E2,weak-independent-t0.50-n1000-s2000,2000,1000,0.5,weak,independent,16,64,4241,16421,branch_and_bound,timeout,,27700,False,10.124515,,157696,,,,,27711.2333,27711.233333333334,lp_bound,0.999595
+E2,weak-independent-t0.50-n1000-s2000,2000,1000,0.5,weak,independent,16,64,4241,16421,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.135382,,,,,,69662124000,27711.2333,27711.233333333334,lp_bound,
+E2,weak-independent-t0.50-n1000-s2001,2001,1000,0.5,weak,independent,16,64,4135,16540,greedy_ratio,ok,,27192,False,0.0007,,,,,,,27422.1826,27422.18263473054,lp_bound,0.991606
+E2,weak-independent-t0.50-n1000-s2001,2001,1000,0.5,weak,independent,16,64,4135,16540,greedy_scarcity,ok,,27415,False,0.065159,,,,,,,27422.1826,27422.18263473054,lp_bound,0.999738
+E2,weak-independent-t0.50-n1000-s2001,2001,1000,0.5,weak,independent,16,64,4135,16540,local_search,ok,,27404,False,0.085593,,,7,,,,27422.1826,27422.18263473054,lp_bound,0.999337
+E2,weak-independent-t0.50-n1000-s2001,2001,1000,0.5,weak,independent,16,64,4135,16540,branch_and_bound,timeout,,27415,False,10.005089,,161792,,,,,27422.1826,27422.18263473054,lp_bound,0.999738
+E2,weak-independent-t0.50-n1000-s2001,2001,1000,0.5,weak,independent,16,64,4135,16540,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.168764,,,,,,68413576000,27422.1826,27422.18263473054,lp_bound,
+E2,weak-independent-t0.50-n1000-s2002,2002,1000,0.5,weak,independent,16,64,4372,16363,greedy_ratio,ok,,27687,False,0.001042,,,,,,,27938.3418,27938.34180138568,lp_bound,0.991004
+E2,weak-independent-t0.50-n1000-s2002,2002,1000,0.5,weak,independent,16,64,4372,16363,greedy_scarcity,ok,,27925,False,0.071964,,,,,,,27938.3418,27938.34180138568,lp_bound,0.999522
+E2,weak-independent-t0.50-n1000-s2002,2002,1000,0.5,weak,independent,16,64,4372,16363,local_search,ok,,27924,False,0.086474,,,7,,,,27938.3418,27938.34180138568,lp_bound,0.999487
+E2,weak-independent-t0.50-n1000-s2002,2002,1000,0.5,weak,independent,16,64,4372,16363,branch_and_bound,timeout,,27930,False,10.006872,,159744,,,,,27938.3418,27938.34180138568,lp_bound,0.999701
+E2,weak-independent-t0.50-n1000-s2002,2002,1000,0.5,weak,independent,16,64,4372,16363,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.064066,,,,,,71559772000,27938.3418,27938.34180138568,lp_bound,
+E2,weak-independent-t0.50-n1000-s2003,2003,1000,0.5,weak,independent,16,64,4070,16430,greedy_ratio,ok,,27497,False,0.00097,,,,,,,27499.2041,27499,optimum,0.999927
+E2,weak-independent-t0.50-n1000-s2003,2003,1000,0.5,weak,independent,16,64,4070,16430,greedy_scarcity,ok,,27488,False,0.068865,,,,,,,27499.2041,27499,optimum,0.9996
+E2,weak-independent-t0.50-n1000-s2003,2003,1000,0.5,weak,independent,16,64,4070,16430,local_search,ok,,27497,False,0.015287,,,1,,,,27499.2041,27499,optimum,0.999927
+E2,weak-independent-t0.50-n1000-s2003,2003,1000,0.5,weak,independent,16,64,4070,16430,branch_and_bound,ok,,27499,True,0.290408,,1463,,,,,27499.2041,27499,optimum,1.0
+E2,weak-independent-t0.50-n1000-s2003,2003,1000,0.5,weak,independent,16,64,4070,16430,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.173704,,,,,,66890601000,27499.2041,27499,optimum,
+E2,weak-independent-t0.50-n1000-s2004,2004,1000,0.5,weak,independent,16,64,4246,16344,greedy_ratio,ok,,27664,False,0.000993,,,,,,,27933.6923,27933.69230769231,lp_bound,0.990345
+E2,weak-independent-t0.50-n1000-s2004,2004,1000,0.5,weak,independent,16,64,4246,16344,greedy_scarcity,ok,,27924,False,0.066961,,,,,,,27933.6923,27933.69230769231,lp_bound,0.999653
+E2,weak-independent-t0.50-n1000-s2004,2004,1000,0.5,weak,independent,16,64,4246,16344,local_search,ok,,27917,False,0.101236,,,8,,,,27933.6923,27933.69230769231,lp_bound,0.999402
+E2,weak-independent-t0.50-n1000-s2004,2004,1000,0.5,weak,independent,16,64,4246,16344,branch_and_bound,timeout,,27927,False,10.089358,,163840,,,,,27933.6923,27933.69230769231,lp_bound,0.99976
+E2,weak-independent-t0.50-n1000-s2004,2004,1000,0.5,weak,independent,16,64,4246,16344,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.12585,,,,,,69417215000,27933.6923,27933.69230769231,lp_bound,
+E2,weak-independent-t0.50-n1000-s2005,2005,1000,0.5,weak,independent,16,64,4219,15880,greedy_ratio,ok,,27498,False,0.00135,,,,,,,27842.4981,27842.498098859316,lp_bound,0.987627
+E2,weak-independent-t0.50-n1000-s2005,2005,1000,0.5,weak,independent,16,64,4219,15880,greedy_scarcity,ok,,27836,False,0.07146,,,,,,,27842.4981,27842.498098859316,lp_bound,0.999767
+E2,weak-independent-t0.50-n1000-s2005,2005,1000,0.5,weak,independent,16,64,4219,15880,local_search,ok,,27823,False,0.128797,,,10,,,,27842.4981,27842.498098859316,lp_bound,0.9993
+E2,weak-independent-t0.50-n1000-s2005,2005,1000,0.5,weak,independent,16,64,4219,15880,branch_and_bound,timeout,,27836,False,10.092514,,143360,,,,,27842.4981,27842.498098859316,lp_bound,0.999767
+E2,weak-independent-t0.50-n1000-s2005,2005,1000,0.5,weak,independent,16,64,4219,15880,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.247541,,,,,,67017820000,27842.4981,27842.498098859316,lp_bound,
+E2,weak-independent-t0.50-n1000-s2006,2006,1000,0.5,weak,independent,16,64,4196,15858,greedy_ratio,ok,,26664,False,0.001569,,,,,,,26667.7188,26667,optimum,0.999888
+E2,weak-independent-t0.50-n1000-s2006,2006,1000,0.5,weak,independent,16,64,4196,15858,greedy_scarcity,ok,,26655,False,0.071884,,,,,,,26667.7188,26667,optimum,0.99955
+E2,weak-independent-t0.50-n1000-s2006,2006,1000,0.5,weak,independent,16,64,4196,15858,local_search,ok,,26667,False,0.031872,,,2,,,,26667.7188,26667,optimum,1.0
+E2,weak-independent-t0.50-n1000-s2006,2006,1000,0.5,weak,independent,16,64,4196,15858,branch_and_bound,ok,,26667,True,0.487214,,5354,,,,,26667.7188,26667,optimum,1.0
+E2,weak-independent-t0.50-n1000-s2006,2006,1000,0.5,weak,independent,16,64,4196,15858,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.336284,,,,,,66560223000,26667.7188,26667,optimum,
+E2,weak-independent-t0.50-n1000-s2007,2007,1000,0.5,weak,independent,16,64,4175,16013,greedy_ratio,ok,,27141,False,0.001104,,,,,,,27526.5283,27526.528282828283,lp_bound,0.985994
+E2,weak-independent-t0.50-n1000-s2007,2007,1000,0.5,weak,independent,16,64,4175,16013,greedy_scarcity,ok,,27513,False,0.072028,,,,,,,27526.5283,27526.528282828283,lp_bound,0.999509
+E2,weak-independent-t0.50-n1000-s2007,2007,1000,0.5,weak,independent,16,64,4175,16013,local_search,ok,,27513,False,0.128769,,,10,,,,27526.5283,27526.528282828283,lp_bound,0.999509
+E2,weak-independent-t0.50-n1000-s2007,2007,1000,0.5,weak,independent,16,64,4175,16013,branch_and_bound,timeout,,27519,False,10.089182,,145408,,,,,27526.5283,27526.528282828283,lp_bound,0.999727
+E2,weak-independent-t0.50-n1000-s2007,2007,1000,0.5,weak,independent,16,64,4175,16013,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.097276,,,,,,66874464000,27526.5283,27526.528282828283,lp_bound,
+E2,weak-independent-t0.50-n1000-s2008,2008,1000,0.5,weak,independent,16,64,4290,16391,greedy_ratio,ok,,28011,False,0.000709,,,,,,,28158.0984,28158.09841827768,lp_bound,0.994776
+E2,weak-independent-t0.50-n1000-s2008,2008,1000,0.5,weak,independent,16,64,4290,16391,greedy_scarcity,ok,,28145,False,0.071893,,,,,,,28158.0984,28158.09841827768,lp_bound,0.999535
+E2,weak-independent-t0.50-n1000-s2008,2008,1000,0.5,weak,independent,16,64,4290,16391,local_search,ok,,28150,False,0.082179,,,6,,,,28158.0984,28158.09841827768,lp_bound,0.999712
+E2,weak-independent-t0.50-n1000-s2008,2008,1000,0.5,weak,independent,16,64,4290,16391,branch_and_bound,timeout,,28157,False,10.058305,,163840,,,,,28158.0984,28158.09841827768,lp_bound,0.999961
+E2,weak-independent-t0.50-n1000-s2008,2008,1000,0.5,weak,independent,16,64,4290,16391,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.136343,,,,,,70338072000,28158.0984,28158.09841827768,lp_bound,
+E2,weak-independent-t0.50-n1000-s2009,2009,1000,0.5,weak,independent,16,64,4268,16066,greedy_ratio,ok,,27192,False,0.000721,,,,,,,27623.25,27623.25,lp_bound,0.984388
+E2,weak-independent-t0.50-n1000-s2009,2009,1000,0.5,weak,independent,16,64,4268,16066,greedy_scarcity,ok,,27603,False,0.074455,,,,,,,27623.25,27623.25,lp_bound,0.999267
+E2,weak-independent-t0.50-n1000-s2009,2009,1000,0.5,weak,independent,16,64,4268,16066,local_search,ok,,27596,False,0.131463,,,11,,,,27623.25,27623.25,lp_bound,0.999014
+E2,weak-independent-t0.50-n1000-s2009,2009,1000,0.5,weak,independent,16,64,4268,16066,branch_and_bound,timeout,,27609,False,10.110847,,145408,,,,,27623.25,27623.25,lp_bound,0.999484
+E2,weak-independent-t0.50-n1000-s2009,2009,1000,0.5,weak,independent,16,64,4268,16066,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.252629,,,,,,68590023000,27623.25,27623.25,lp_bound,
+E2,weak-independent-t0.50-n1000-s2010,2010,1000,0.5,weak,independent,16,64,4316,16331,greedy_ratio,ok,,28240,False,0.001081,,,,,,,28365.5754,28365,optimum,0.995593
+E2,weak-independent-t0.50-n1000-s2010,2010,1000,0.5,weak,independent,16,64,4316,16331,greedy_scarcity,ok,,28350,False,0.070818,,,,,,,28365.5754,28365,optimum,0.999471
+E2,weak-independent-t0.50-n1000-s2010,2010,1000,0.5,weak,independent,16,64,4316,16331,local_search,ok,,28363,False,0.053755,,,4,,,,28365.5754,28365,optimum,0.999929
+E2,weak-independent-t0.50-n1000-s2010,2010,1000,0.5,weak,independent,16,64,4316,16331,branch_and_bound,ok,,28365,True,1.616684,,22901,,,,,28365.5754,28365,optimum,1.0
+E2,weak-independent-t0.50-n1000-s2010,2010,1000,0.5,weak,independent,16,64,4316,16331,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.076354,,,,,,70505244000,28365.5754,28365,optimum,
+E2,weak-independent-t0.50-n1000-s2011,2011,1000,0.5,weak,independent,16,64,4378,16001,greedy_ratio,ok,,27790,False,0.001519,,,,,,,28112.0391,28112.0390625,lp_bound,0.988544
+E2,weak-independent-t0.50-n1000-s2011,2011,1000,0.5,weak,independent,16,64,4378,16001,greedy_scarcity,ok,,28098,False,0.072167,,,,,,,28112.0391,28112.0390625,lp_bound,0.999501
+E2,weak-independent-t0.50-n1000-s2011,2011,1000,0.5,weak,independent,16,64,4378,16001,local_search,ok,,28096,False,0.094814,,,8,,,,28112.0391,28112.0390625,lp_bound,0.999429
+E2,weak-independent-t0.50-n1000-s2011,2011,1000,0.5,weak,independent,16,64,4378,16001,branch_and_bound,timeout,,28099,False,10.048302,,141312,,,,,28112.0391,28112.0390625,lp_bound,0.999536
+E2,weak-independent-t0.50-n1000-s2011,2011,1000,0.5,weak,independent,16,64,4378,16001,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.033866,,,,,,70072758000,28112.0391,28112.0390625,lp_bound,
+E2,weak-independent-t0.50-n1000-s2012,2012,1000,0.5,weak,independent,16,64,4225,15857,greedy_ratio,ok,,27529,False,0.000991,,,,,,,27531.6187,27531,optimum,0.999927
+E2,weak-independent-t0.50-n1000-s2012,2012,1000,0.5,weak,independent,16,64,4225,15857,greedy_scarcity,ok,,27519,False,0.075641,,,,,,,27531.6187,27531,optimum,0.999564
+E2,weak-independent-t0.50-n1000-s2012,2012,1000,0.5,weak,independent,16,64,4225,15857,local_search,ok,,27529,False,0.017064,,,1,,,,27531.6187,27531,optimum,0.999927
+E2,weak-independent-t0.50-n1000-s2012,2012,1000,0.5,weak,independent,16,64,4225,15857,branch_and_bound,ok,,27531,True,0.55971,,6888,,,,,27531.6187,27531,optimum,1.0
+E2,weak-independent-t0.50-n1000-s2012,2012,1000,0.5,weak,independent,16,64,4225,15857,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.205869,,,,,,67015908000,27531.6187,27531,optimum,
+E2,weak-independent-t0.50-n1000-s2013,2013,1000,0.5,weak,independent,16,64,4202,16012,greedy_ratio,ok,,27198,False,0.001137,,,,,,,27335.515,27335,optimum,0.994988
+E2,weak-independent-t0.50-n1000-s2013,2013,1000,0.5,weak,independent,16,64,4202,16012,greedy_scarcity,ok,,27324,False,0.066611,,,,,,,27335.515,27335,optimum,0.999598
+E2,weak-independent-t0.50-n1000-s2013,2013,1000,0.5,weak,independent,16,64,4202,16012,local_search,ok,,27330,False,0.0505,,,4,,,,27335.515,27335,optimum,0.999817
+E2,weak-independent-t0.50-n1000-s2013,2013,1000,0.5,weak,independent,16,64,4202,16012,branch_and_bound,ok,,27335,True,1.101749,,15943,,,,,27335.515,27335,optimum,1.0
+E2,weak-independent-t0.50-n1000-s2013,2013,1000,0.5,weak,independent,16,64,4202,16012,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.070281,,,,,,67302639000,27335.515,27335,optimum,
+E2,weak-independent-t0.50-n1000-s2014,2014,1000,0.5,weak,independent,16,64,4269,15926,greedy_ratio,ok,,28257,False,0.001293,,,,,,,28262.4269,28262,optimum,0.999823
+E2,weak-independent-t0.50-n1000-s2014,2014,1000,0.5,weak,independent,16,64,4269,15926,greedy_scarcity,ok,,28255,False,0.066796,,,,,,,28262.4269,28262,optimum,0.999752
+E2,weak-independent-t0.50-n1000-s2014,2014,1000,0.5,weak,independent,16,64,4269,15926,local_search,ok,,28258,False,0.029581,,,2,,,,28262.4269,28262,optimum,0.999858
+E2,weak-independent-t0.50-n1000-s2014,2014,1000,0.5,weak,independent,16,64,4269,15926,branch_and_bound,ok,,28262,True,0.7729,,9570,,,,,28262.4269,28262,optimum,1.0
+E2,weak-independent-t0.50-n1000-s2014,2014,1000,0.5,weak,independent,16,64,4269,15926,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.10725,,,,,,68008290000,28262.4269,28262,optimum,
+E2,weak-independent-t0.50-n1000-s2015,2015,1000,0.5,weak,independent,16,64,4275,16020,greedy_ratio,ok,,27243,False,0.000982,,,,,,,27468.3272,27468.32724505327,lp_bound,0.991797
+E2,weak-independent-t0.50-n1000-s2015,2015,1000,0.5,weak,independent,16,64,4275,16020,greedy_scarcity,ok,,27463,False,0.070419,,,,,,,27468.3272,27468.32724505327,lp_bound,0.999806
+E2,weak-independent-t0.50-n1000-s2015,2015,1000,0.5,weak,independent,16,64,4275,16020,local_search,ok,,27462,False,0.092815,,,7,,,,27468.3272,27468.32724505327,lp_bound,0.99977
+E2,weak-independent-t0.50-n1000-s2015,2015,1000,0.5,weak,independent,16,64,4275,16020,branch_and_bound,timeout,,27464,False,10.072249,,174080,,,,,27468.3272,27468.32724505327,lp_bound,0.999842
+E2,weak-independent-t0.50-n1000-s2015,2015,1000,0.5,weak,independent,16,64,4275,16020,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.07514,,,,,,68505796000,27468.3272,27468.32724505327,lp_bound,
+E2,weak-independent-t0.50-n1000-s2016,2016,1000,0.5,weak,independent,16,64,4302,16239,greedy_ratio,ok,,27235,False,0.00142,,,,,,,27937.5266,27937.526595744683,lp_bound,0.974854
+E2,weak-independent-t0.50-n1000-s2016,2016,1000,0.5,weak,independent,16,64,4302,16239,greedy_scarcity,ok,,27928,False,0.069024,,,,,,,27937.5266,27937.526595744683,lp_bound,0.999659
+E2,weak-independent-t0.50-n1000-s2016,2016,1000,0.5,weak,independent,16,64,4302,16239,local_search,ok,,27896,False,0.19141,,,16,,,,27937.5266,27937.526595744683,lp_bound,0.998514
+E2,weak-independent-t0.50-n1000-s2016,2016,1000,0.5,weak,independent,16,64,4302,16239,branch_and_bound,timeout,,27928,False,10.129873,,126976,,,,,27937.5266,27937.526595744683,lp_bound,0.999659
+E2,weak-independent-t0.50-n1000-s2016,2016,1000,0.5,weak,independent,16,64,4302,16239,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.166011,,,,,,69880720000,27937.5266,27937.526595744683,lp_bound,
+E2,weak-independent-t0.50-n1000-s2017,2017,1000,0.5,weak,independent,16,64,4251,16544,greedy_ratio,ok,,28343,False,0.001127,,,,,,,28351.0041,28350,optimum,0.999753
+E2,weak-independent-t0.50-n1000-s2017,2017,1000,0.5,weak,independent,16,64,4251,16544,greedy_scarcity,ok,,28338,False,0.068799,,,,,,,28351.0041,28350,optimum,0.999577
+E2,weak-independent-t0.50-n1000-s2017,2017,1000,0.5,weak,independent,16,64,4251,16544,local_search,ok,,28343,False,0.014729,,,1,,,,28351.0041,28350,optimum,0.999753
+E2,weak-independent-t0.50-n1000-s2017,2017,1000,0.5,weak,independent,16,64,4251,16544,branch_and_bound,ok,,28350,True,0.330421,,2025,,,,,28351.0041,28350,optimum,1.0
+E2,weak-independent-t0.50-n1000-s2017,2017,1000,0.5,weak,independent,16,64,4251,16544,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.283468,,,,,,70349340000,28351.0041,28350,optimum,
+E2,weak-independent-t0.50-n1000-s2018,2018,1000,0.5,weak,independent,16,64,4312,16491,greedy_ratio,ok,,27893,False,0.000725,,,,,,,28115.0812,28115.08118081181,lp_bound,0.992101
+E2,weak-independent-t0.50-n1000-s2018,2018,1000,0.5,weak,independent,16,64,4312,16491,greedy_scarcity,ok,,28093,False,0.075142,,,,,,,28115.0812,28115.08118081181,lp_bound,0.999215
+E2,weak-independent-t0.50-n1000-s2018,2018,1000,0.5,weak,independent,16,64,4312,16491,local_search,ok,,28111,False,0.075106,,,6,,,,28115.0812,28115.08118081181,lp_bound,0.999855
+E2,weak-independent-t0.50-n1000-s2018,2018,1000,0.5,weak,independent,16,64,4312,16491,branch_and_bound,timeout,,28114,False,10.003906,,159744,,,,,28115.0812,28115.08118081181,lp_bound,0.999962
+E2,weak-independent-t0.50-n1000-s2018,2018,1000,0.5,weak,independent,16,64,4312,16491,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.098008,,,,,,71129996000,28115.0812,28115.08118081181,lp_bound,
+E2,weak-independent-t0.50-n1000-s2019,2019,1000,0.5,weak,independent,16,64,4307,15889,greedy_ratio,ok,,27966,False,0.001023,,,,,,,28048.6,28048,optimum,0.997076
+E2,weak-independent-t0.50-n1000-s2019,2019,1000,0.5,weak,independent,16,64,4307,15889,greedy_scarcity,ok,,28037,False,0.070317,,,,,,,28048.6,28048,optimum,0.999608
+E2,weak-independent-t0.50-n1000-s2019,2019,1000,0.5,weak,independent,16,64,4307,15889,local_search,ok,,28044,False,0.040472,,,3,,,,28048.6,28048,optimum,0.999857
+E2,weak-independent-t0.50-n1000-s2019,2019,1000,0.5,weak,independent,16,64,4307,15889,branch_and_bound,ok,,28048,True,1.990788,,29821,,,,,28048.6,28048,optimum,1.0
+E2,weak-independent-t0.50-n1000-s2019,2019,1000,0.5,weak,independent,16,64,4307,15889,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.161053,,,,,,68454120000,28048.6,28048,optimum,
+E2,weak-independent-t0.50-n5000-s2000,2000,5000,0.5,weak,independent,16,64,21414,80673,greedy_ratio,ok,,138888,False,0.013792,,,,,,,138938.6389,138938,optimum,0.99964
+E2,weak-independent-t0.50-n5000-s2000,2000,5000,0.5,weak,independent,16,64,21414,80673,greedy_scarcity,ok,,138925,False,1.719769,,,,,,,138938.6389,138938,optimum,0.999906
+E2,weak-independent-t0.50-n5000-s2000,2000,5000,0.5,weak,independent,16,64,21414,80673,local_search,ok,,138937,False,0.984277,,,3,,,,138938.6389,138938,optimum,0.999993
+E2,weak-independent-t0.50-n5000-s2000,2000,5000,0.5,weak,independent,16,64,21414,80673,branch_and_bound,ok,,138938,True,7.307612,,6199,,,,,138938.6389,138938,optimum,1.0
+E2,weak-independent-t0.50-n5000-s2000,2000,5000,0.5,weak,independent,16,64,21414,80673,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.202095,,,,,,8638168550000,138938.6389,138938,optimum,
+E2,weak-independent-t0.50-n5000-s2001,2001,5000,0.5,weak,independent,16,64,21014,81325,greedy_ratio,ok,,138393,False,0.004156,,,,,,,138450.9326,138450,optimum,0.999588
+E2,weak-independent-t0.50-n5000-s2001,2001,5000,0.5,weak,independent,16,64,21014,81325,greedy_scarcity,ok,,138442,False,1.7442,,,,,,,138450.9326,138450,optimum,0.999942
+E2,weak-independent-t0.50-n5000-s2001,2001,5000,0.5,weak,independent,16,64,21014,81325,local_search,ok,,138450,False,0.974455,,,3,,,,138450.9326,138450,optimum,1.0
+E2,weak-independent-t0.50-n5000-s2001,2001,5000,0.5,weak,independent,16,64,21014,81325,branch_and_bound,ok,,138450,True,9.175099,,13873,,,,,138450.9326,138450,optimum,1.0
+E2,weak-independent-t0.50-n5000-s2001,2001,5000,0.5,weak,independent,16,64,21014,81325,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.071362,,,,,,8545329450000,138450.9326,138450,optimum,
+E2,weak-independent-t0.50-n5000-s2002,2002,5000,0.5,weak,independent,16,64,21334,80004,greedy_ratio,ok,,137511,False,0.004861,,,,,,,137858.2553,137858.25531914894,lp_bound,0.997481
+E2,weak-independent-t0.50-n5000-s2002,2002,5000,0.5,weak,independent,16,64,21334,80004,greedy_scarcity,ok,,137838,False,1.713974,,,,,,,137858.2553,137858.25531914894,lp_bound,0.999853
+E2,weak-independent-t0.50-n5000-s2002,2002,5000,0.5,weak,independent,16,64,21334,80004,local_search,ok,,137850,False,2.591601,,,9,,,,137858.2553,137858.25531914894,lp_bound,0.99994
+E2,weak-independent-t0.50-n5000-s2002,2002,5000,0.5,weak,independent,16,64,21334,80004,branch_and_bound,timeout,,137843,False,10.101887,,22528,,,,,137858.2553,137858.25531914894,lp_bound,0.999889
+E2,weak-independent-t0.50-n5000-s2002,2002,5000,0.5,weak,independent,16,64,21334,80004,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.141748,,,,,,8534533375000,137858.2553,137858.25531914894,lp_bound,
+E2,weak-independent-t0.50-n5000-s2003,2003,5000,0.5,weak,independent,16,64,20911,80050,greedy_ratio,ok,,136496,False,0.044906,,,,,,,136652.6731,136652,optimum,0.998858
+E2,weak-independent-t0.50-n5000-s2003,2003,5000,0.5,weak,independent,16,64,20911,80050,greedy_scarcity,ok,,136642,False,1.761746,,,,,,,136652.6731,136652,optimum,0.999927
+E2,weak-independent-t0.50-n5000-s2003,2003,5000,0.5,weak,independent,16,64,20911,80050,local_search,ok,,136649,False,1.495578,,,5,,,,136652.6731,136652,optimum,0.999978
+E2,weak-independent-t0.50-n5000-s2003,2003,5000,0.5,weak,independent,16,64,20911,80050,branch_and_bound,ok,,136652,True,8.199846,,10304,,,,,136652.6731,136652,optimum,1.0
+E2,weak-independent-t0.50-n5000-s2003,2003,5000,0.5,weak,independent,16,64,20911,80050,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.020685,,,,,,8370132560000,136652.6731,136652,optimum,
+E2,weak-independent-t0.50-n5000-s2004,2004,5000,0.5,weak,independent,16,64,20963,81990,greedy_ratio,ok,,137963,False,0.004296,,,,,,,138307.2861,138307.28606658446,lp_bound,0.997511
+E2,weak-independent-t0.50-n5000-s2004,2004,5000,0.5,weak,independent,16,64,20963,81990,greedy_scarcity,ok,,138296,False,1.734151,,,,,,,138307.2861,138307.28606658446,lp_bound,0.999918
+E2,weak-independent-t0.50-n5000-s2004,2004,5000,0.5,weak,independent,16,64,20963,81990,local_search,ok,,138294,False,3.66143,,,9,,,,138307.2861,138307.28606658446,lp_bound,0.999904
+E2,weak-independent-t0.50-n5000-s2004,2004,5000,0.5,weak,independent,16,64,20963,81990,branch_and_bound,timeout,,138296,False,10.268937,,24576,,,,,138307.2861,138307.28606658446,lp_bound,0.999918
+E2,weak-independent-t0.50-n5000-s2004,2004,5000,0.5,weak,independent,16,64,20963,81990,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.049257,,,,,,8594296620000,138307.2861,138307.28606658446,lp_bound,
+E2,weak-independent-t0.50-n5000-s2005,2005,5000,0.5,weak,independent,16,64,21107,82067,greedy_ratio,ok,,138613,False,0.004165,,,,,,,139322.1028,139322.10280373832,lp_bound,0.99491
+E2,weak-independent-t0.50-n5000-s2005,2005,5000,0.5,weak,independent,16,64,21107,82067,greedy_scarcity,ok,,139307,False,1.725724,,,,,,,139322.1028,139322.10280373832,lp_bound,0.999892
+E2,weak-independent-t0.50-n5000-s2005,2005,5000,0.5,weak,independent,16,64,21107,82067,local_search,ok,,139309,False,4.829007,,,17,,,,139322.1028,139322.10280373832,lp_bound,0.999906
+E2,weak-independent-t0.50-n5000-s2005,2005,5000,0.5,weak,independent,16,64,21107,82067,branch_and_bound,timeout,,139307,False,10.090115,,22528,,,,,139322.1028,139322.10280373832,lp_bound,0.999892
+E2,weak-independent-t0.50-n5000-s2005,2005,5000,0.5,weak,independent,16,64,21107,82067,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.081501,,,,,,8661456720000,139322.1028,139322.10280373832,lp_bound,
+E2,weak-independent-t0.50-n5000-s2006,2006,5000,0.5,weak,independent,16,64,21055,81690,greedy_ratio,ok,,138621,False,0.004051,,,,,,,138732.5596,138732.5596153846,lp_bound,0.999196
+E2,weak-independent-t0.50-n5000-s2006,2006,5000,0.5,weak,independent,16,64,21055,81690,greedy_scarcity,ok,,138712,False,1.701368,,,,,,,138732.5596,138732.5596153846,lp_bound,0.999852
+E2,weak-independent-t0.50-n5000-s2006,2006,5000,0.5,weak,independent,16,64,21055,81690,local_search,ok,,138730,False,1.201408,,,4,,,,138732.5596,138732.5596153846,lp_bound,0.999982
+E2,weak-independent-t0.50-n5000-s2006,2006,5000,0.5,weak,independent,16,64,21055,81690,branch_and_bound,timeout,,138731,False,10.065412,,26624,,,,,138732.5596,138732.5596153846,lp_bound,0.999989
+E2,weak-independent-t0.50-n5000-s2006,2006,5000,0.5,weak,independent,16,64,21055,81690,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.278871,,,,,,8600428480000,138732.5596,138732.5596153846,lp_bound,
+E2,weak-independent-t0.50-n5000-s2007,2007,5000,0.5,weak,independent,16,64,21168,80993,greedy_ratio,ok,,138312,False,49.189234,,,,,,,138454.3511,138454.3510638298,lp_bound,0.998972
+E2,weak-independent-t0.50-n5000-s2007,2007,5000,0.5,weak,independent,16,64,21168,80993,greedy_scarcity,ok,,138422,False,1.670915,,,,,,,138454.3511,138454.3510638298,lp_bound,0.999766
+E2,weak-independent-t0.50-n5000-s2007,2007,5000,0.5,weak,independent,16,64,21168,80993,local_search,ok,,138448,False,1.509482,,,5,,,,138454.3511,138454.3510638298,lp_bound,0.999954
+E2,weak-independent-t0.50-n5000-s2007,2007,5000,0.5,weak,independent,16,64,21168,80993,branch_and_bound,timeout,,138450,False,10.488394,,26624,,,,,138454.3511,138454.3510638298,lp_bound,0.999969
+E2,weak-independent-t0.50-n5000-s2007,2007,5000,0.5,weak,independent,16,64,21168,80993,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.02531,,,,,,8572809930000,138454.3511,138454.3510638298,lp_bound,
+E2,weak-independent-t0.50-n5000-s2008,2008,5000,0.5,weak,independent,16,64,21174,81056,greedy_ratio,ok,,138714,False,0.003988,,,,,,,138755.9542,138755,optimum,0.999705
+E2,weak-independent-t0.50-n5000-s2008,2008,5000,0.5,weak,independent,16,64,21174,81056,greedy_scarcity,ok,,138747,False,1.722213,,,,,,,138755.9542,138755,optimum,0.999942
+E2,weak-independent-t0.50-n5000-s2008,2008,5000,0.5,weak,independent,16,64,21174,81056,local_search,ok,,138755,False,0.630594,,,2,,,,138755.9542,138755,optimum,1.0
+E2,weak-independent-t0.50-n5000-s2008,2008,5000,0.5,weak,independent,16,64,21174,81056,branch_and_bound,ok,,138755,True,8.051372,,9128,,,,,138755.9542,138755,optimum,1.0
+E2,weak-independent-t0.50-n5000-s2008,2008,5000,0.5,weak,independent,16,64,21174,81056,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.05225,,,,,,8581909875000,138755.9542,138755,optimum,
+E2,weak-independent-t0.50-n5000-s2009,2009,5000,0.5,weak,independent,16,64,21053,81323,greedy_ratio,ok,,137702,False,0.004192,,,,,,,138321.7447,138321.74465240643,lp_bound,0.99552
+E2,weak-independent-t0.50-n5000-s2009,2009,5000,0.5,weak,independent,16,64,21053,81323,greedy_scarcity,ok,,138311,False,1.661165,,,,,,,138321.7447,138321.74465240643,lp_bound,0.999922
+E2,weak-independent-t0.50-n5000-s2009,2009,5000,0.5,weak,independent,16,64,21053,81323,local_search,ok,,138306,False,4.572812,,,16,,,,138321.7447,138321.74465240643,lp_bound,0.999886
+E2,weak-independent-t0.50-n5000-s2009,2009,5000,0.5,weak,independent,16,64,21053,81323,branch_and_bound,timeout,,138311,False,10.418006,,24576,,,,,138321.7447,138321.74465240643,lp_bound,0.999922
+E2,weak-independent-t0.50-n5000-s2009,2009,5000,0.5,weak,independent,16,64,21053,81323,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.042182,,,,,,8560977480000,138321.7447,138321.74465240643,lp_bound,
+E2,weak-independent-t0.50-n5000-s2010,2010,5000,0.5,weak,independent,16,64,21415,81317,greedy_ratio,ok,,138899,False,0.004207,,,,,,,139777.7978,139777.79783950618,lp_bound,0.993713
+E2,weak-independent-t0.50-n5000-s2010,2010,5000,0.5,weak,independent,16,64,21415,81317,greedy_scarcity,ok,,139769,False,1.700654,,,,,,,139777.7978,139777.79783950618,lp_bound,0.999937
+E2,weak-independent-t0.50-n5000-s2010,2010,5000,0.5,weak,independent,16,64,21415,81317,local_search,ok,,139748,False,5.587832,,,20,,,,139777.7978,139777.79783950618,lp_bound,0.999787
+E2,weak-independent-t0.50-n5000-s2010,2010,5000,0.5,weak,independent,16,64,21415,81317,branch_and_bound,timeout,,139769,False,10.421035,,22528,,,,,139777.7978,139777.79783950618,lp_bound,0.999937
+E2,weak-independent-t0.50-n5000-s2010,2010,5000,0.5,weak,independent,16,64,21415,81317,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.088696,,,,,,8707531440000,139777.7978,139777.79783950618,lp_bound,
+E2,weak-independent-t0.50-n5000-s2011,2011,5000,0.5,weak,independent,16,64,21465,81407,greedy_ratio,ok,,139953,False,0.004211,,,,,,,139961.9861,139961.98607594936,lp_bound,0.999936
+E2,weak-independent-t0.50-n5000-s2011,2011,5000,0.5,weak,independent,16,64,21465,81407,greedy_scarcity,ok,,139951,False,1.753714,,,,,,,139961.9861,139961.98607594936,lp_bound,0.999922
+E2,weak-independent-t0.50-n5000-s2011,2011,5000,0.5,weak,independent,16,64,21465,81407,local_search,ok,,139961,False,0.683462,,,2,,,,139961.9861,139961.98607594936,lp_bound,0.999993
+E2,weak-independent-t0.50-n5000-s2011,2011,5000,0.5,weak,independent,16,64,21465,81407,branch_and_bound,timeout,,139961,False,10.573863,,22528,,,,,139961.9861,139961.98607594936,lp_bound,0.999993
+E2,weak-independent-t0.50-n5000-s2011,2011,5000,0.5,weak,independent,16,64,21465,81407,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.097795,,,,,,8737520640000,139961.9861,139961.98607594936,lp_bound,
+E2,weak-independent-t0.50-n5000-s2012,2012,5000,0.5,weak,independent,16,64,21092,81687,greedy_ratio,ok,,138185,False,0.004199,,,,,,,138718.1533,138718.15334773218,lp_bound,0.996157
+E2,weak-independent-t0.50-n5000-s2012,2012,5000,0.5,weak,independent,16,64,21092,81687,greedy_scarcity,ok,,138706,False,1.702081,,,,,,,138718.1533,138718.15334773218,lp_bound,0.999912
+E2,weak-independent-t0.50-n5000-s2012,2012,5000,0.5,weak,independent,16,64,21092,81687,local_search,ok,,138703,False,3.652792,,,13,,,,138718.1533,138718.15334773218,lp_bound,0.999891
+E2,weak-independent-t0.50-n5000-s2012,2012,5000,0.5,weak,independent,16,64,21092,81687,branch_and_bound,timeout,,138706,False,10.246261,,24576,,,,,138718.1533,138718.15334773218,lp_bound,0.999912
+E2,weak-independent-t0.50-n5000-s2012,2012,5000,0.5,weak,independent,16,64,21092,81687,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.007455,,,,,,8615224920000,138718.1533,138718.15334773218,lp_bound,
+E2,weak-independent-t0.50-n5000-s2013,2013,5000,0.5,weak,independent,16,64,21334,81096,greedy_ratio,ok,,137742,False,0.004136,,,,,,,139003.4111,139003.4110787172,lp_bound,0.990925
+E2,weak-independent-t0.50-n5000-s2013,2013,5000,0.5,weak,independent,16,64,21334,81096,greedy_scarcity,ok,,138993,False,1.649833,,,,,,,139003.4111,139003.4110787172,lp_bound,0.999925
+E2,weak-independent-t0.50-n5000-s2013,2013,5000,0.5,weak,independent,16,64,21334,81096,local_search,ok,,138952,False,8.394164,,,30,,,,139003.4111,139003.4110787172,lp_bound,0.99963
+E2,weak-independent-t0.50-n5000-s2013,2013,5000,0.5,weak,independent,16,64,21334,81096,branch_and_bound,timeout,,138993,False,10.460867,,22528,,,,,139003.4111,139003.4110787172,lp_bound,0.999925
+E2,weak-independent-t0.50-n5000-s2013,2013,5000,0.5,weak,independent,16,64,21334,81096,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.224169,,,,,,8651022475000,139003.4111,139003.4110787172,lp_bound,
+E2,weak-independent-t0.50-n5000-s2014,2014,5000,0.5,weak,independent,16,64,21041,80996,greedy_ratio,ok,,137380,False,0.004121,,,,,,,137883.3183,137883.31833910034,lp_bound,0.99635
+E2,weak-independent-t0.50-n5000-s2014,2014,5000,0.5,weak,independent,16,64,21041,80996,greedy_scarcity,ok,,137876,False,1.700236,,,,,,,137883.3183,137883.31833910034,lp_bound,0.999947
+E2,weak-independent-t0.50-n5000-s2014,2014,5000,0.5,weak,independent,16,64,21041,80996,local_search,ok,,137861,False,3.877818,,,13,,,,137883.3183,137883.31833910034,lp_bound,0.999838
+E2,weak-independent-t0.50-n5000-s2014,2014,5000,0.5,weak,independent,16,64,21041,80996,branch_and_bound,timeout,,137876,False,10.420558,,24576,,,,,137883.3183,137883.31833910034,lp_bound,0.999947
+E2,weak-independent-t0.50-n5000-s2014,2014,5000,0.5,weak,independent,16,64,21041,80996,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.02392,,,,,,8521694370000,137883.3183,137883.31833910034,lp_bound,
+E2,weak-independent-t0.50-n5000-s2015,2015,5000,0.5,weak,independent,16,64,20968,82160,greedy_ratio,ok,,138283,False,0.38016,,,,,,,139104.2945,139104.2945054945,lp_bound,0.994096
+E2,weak-independent-t0.50-n5000-s2015,2015,5000,0.5,weak,independent,16,64,20968,82160,greedy_scarcity,ok,,139094,False,1.67725,,,,,,,139104.2945,139104.2945054945,lp_bound,0.999926
+E2,weak-independent-t0.50-n5000-s2015,2015,5000,0.5,weak,independent,16,64,20968,82160,local_search,ok,,139075,False,5.613363,,,20,,,,139104.2945,139104.2945054945,lp_bound,0.999789
+E2,weak-independent-t0.50-n5000-s2015,2015,5000,0.5,weak,independent,16,64,20968,82160,branch_and_bound,timeout,,139094,False,10.316599,,24576,,,,,139104.2945,139104.2945054945,lp_bound,0.999926
+E2,weak-independent-t0.50-n5000-s2015,2015,5000,0.5,weak,independent,16,64,20968,82160,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.00881,,,,,,8614170045000,139104.2945,139104.2945054945,lp_bound,
+E2,weak-independent-t0.50-n5000-s2016,2016,5000,0.5,weak,independent,16,64,21260,80656,greedy_ratio,ok,,137907,False,0.004041,,,,,,,138540.4837,138540.4837092732,lp_bound,0.995427
+E2,weak-independent-t0.50-n5000-s2016,2016,5000,0.5,weak,independent,16,64,21260,80656,greedy_scarcity,ok,,138528,False,1.643232,,,,,,,138540.4837,138540.4837092732,lp_bound,0.99991
+E2,weak-independent-t0.50-n5000-s2016,2016,5000,0.5,weak,independent,16,64,21260,80656,local_search,ok,,138522,False,4.199244,,,15,,,,138540.4837,138540.4837092732,lp_bound,0.999867
+E2,weak-independent-t0.50-n5000-s2016,2016,5000,0.5,weak,independent,16,64,21260,80656,branch_and_bound,timeout,,138528,False,10.21382,,24576,,,,,138540.4837,138540.4837092732,lp_bound,0.99991
+E2,weak-independent-t0.50-n5000-s2016,2016,5000,0.5,weak,independent,16,64,21260,80656,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.076929,,,,,,8574242385000,138540.4837,138540.4837092732,lp_bound,
+E2,weak-independent-t0.50-n5000-s2017,2017,5000,0.5,weak,independent,16,64,21374,82082,greedy_ratio,ok,,139383,False,0.004159,,,,,,,139627.2113,139627.21130551817,lp_bound,0.998251
+E2,weak-independent-t0.50-n5000-s2017,2017,5000,0.5,weak,independent,16,64,21374,82082,greedy_scarcity,ok,,139616,False,1.676292,,,,,,,139627.2113,139627.21130551817,lp_bound,0.99992
+E2,weak-independent-t0.50-n5000-s2017,2017,5000,0.5,weak,independent,16,64,21374,82082,local_search,ok,,139621,False,2.050029,,,7,,,,139627.2113,139627.21130551817,lp_bound,0.999956
+E2,weak-independent-t0.50-n5000-s2017,2017,5000,0.5,weak,independent,16,64,21374,82082,branch_and_bound,timeout,,139626,False,10.358028,,28672,,,,,139627.2113,139627.21130551817,lp_bound,0.999991
+E2,weak-independent-t0.50-n5000-s2017,2017,5000,0.5,weak,independent,16,64,21374,82082,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.029289,,,,,,8772620625000,139627.2113,139627.21130551817,lp_bound,
+E2,weak-independent-t0.50-n5000-s2018,2018,5000,0.5,weak,independent,16,64,21343,80660,greedy_ratio,ok,,137925,False,0.003986,,,,,,,138431.4353,138431.43533123028,lp_bound,0.996342
+E2,weak-independent-t0.50-n5000-s2018,2018,5000,0.5,weak,independent,16,64,21343,80660,greedy_scarcity,ok,,138419,False,1.649332,,,,,,,138431.4353,138431.43533123028,lp_bound,0.99991
+E2,weak-independent-t0.50-n5000-s2018,2018,5000,0.5,weak,independent,16,64,21343,80660,local_search,ok,,138422,False,3.647473,,,13,,,,138431.4353,138431.43533123028,lp_bound,0.999932
+E2,weak-independent-t0.50-n5000-s2018,2018,5000,0.5,weak,independent,16,64,21343,80660,branch_and_bound,timeout,,138419,False,10.179939,,24576,,,,,138431.4353,138431.43533123028,lp_bound,0.99991
+E2,weak-independent-t0.50-n5000-s2018,2018,5000,0.5,weak,independent,16,64,21343,80660,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.030183,,,,,,8608141920000,138431.4353,138431.43533123028,lp_bound,
+E2,weak-independent-t0.50-n5000-s2019,2019,5000,0.5,weak,independent,16,64,21218,82338,greedy_ratio,ok,,139614,False,0.004207,,,,,,,139925.4459,139925.44594594595,lp_bound,0.997774
+E2,weak-independent-t0.50-n5000-s2019,2019,5000,0.5,weak,independent,16,64,21218,82338,greedy_scarcity,ok,,139913,False,1.6783,,,,,,,139925.4459,139925.44594594595,lp_bound,0.999911
+E2,weak-independent-t0.50-n5000-s2019,2019,5000,0.5,weak,independent,16,64,21218,82338,local_search,ok,,139916,False,2.278636,,,8,,,,139925.4459,139925.44594594595,lp_bound,0.999932
+E2,weak-independent-t0.50-n5000-s2019,2019,5000,0.5,weak,independent,16,64,21218,82338,branch_and_bound,timeout,,139922,False,10.059781,,24576,,,,,139925.4459,139925.44594594595,lp_bound,0.999975
+E2,weak-independent-t0.50-n5000-s2019,2019,5000,0.5,weak,independent,16,64,21218,82338,dp,out_of_memory,DP Exceeded 1000000 stored states,,,1.151807,,,,,,8735756205000,139925.4459,139925.44594594595,lp_bound,
